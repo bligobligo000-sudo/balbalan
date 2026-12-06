@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-06T07:26:45Z",
+ "diperbarui": "2026-12-06T18:26:00Z",
  "kompetisi": [
   {
    "slug": "liga-indonesia",
@@ -25,13 +25,13 @@
     {
      "posisi": 2,
      "tim": "idn-persita",
-     "main": 11,
+     "main": 12,
      "menang": 7,
      "seri": 3,
-     "kalah": 1,
-     "gm": 23,
-     "gk": 14,
-     "sg": 9,
+     "kalah": 2,
+     "gm": 25,
+     "gk": 17,
+     "sg": 8,
      "poin": 24,
      "form": [],
      "potong_poin": 0
@@ -66,6 +66,20 @@
     },
     {
      "posisi": 5,
+     "tim": "idn-persib-bandung",
+     "main": 12,
+     "menang": 7,
+     "seri": 1,
+     "kalah": 4,
+     "gm": 22,
+     "gk": 14,
+     "sg": 8,
+     "poin": 22,
+     "form": [],
+     "potong_poin": 0
+    },
+    {
+     "posisi": 6,
      "tim": "idn-madura-united",
      "main": 12,
      "menang": 6,
@@ -75,20 +89,6 @@
      "gk": 14,
      "sg": 5,
      "poin": 21,
-     "form": [],
-     "potong_poin": 0
-    },
-    {
-     "posisi": 6,
-     "tim": "idn-persib-bandung",
-     "main": 11,
-     "menang": 6,
-     "seri": 1,
-     "kalah": 4,
-     "gm": 19,
-     "gk": 13,
-     "sg": 6,
-     "poin": 19,
      "form": [],
      "potong_poin": 0
     },
@@ -151,13 +151,13 @@
     {
      "posisi": 11,
      "tim": "idn-persebaya-surabaya",
-     "main": 11,
+     "main": 12,
      "menang": 3,
      "seri": 5,
-     "kalah": 3,
-     "gm": 11,
-     "gk": 10,
-     "sg": 1,
+     "kalah": 4,
+     "gm": 12,
+     "gk": 13,
+     "sg": -1,
      "poin": 14,
      "form": [],
      "potong_poin": 0
@@ -235,14 +235,14 @@
     {
      "posisi": 17,
      "tim": "idn-pss-sleman",
-     "main": 11,
-     "menang": 1,
+     "main": 12,
+     "menang": 2,
      "seri": 2,
      "kalah": 8,
-     "gm": 14,
-     "gk": 24,
-     "sg": -10,
-     "poin": 5,
+     "gm": 17,
+     "gk": 26,
+     "sg": -9,
+     "poin": 8,
      "form": [],
      "potong_poin": 0
     },
@@ -262,123 +262,6 @@
     }
    ],
    "laga": [
-    {
-     "id": "idn-2026-10-24-idn-isenmulang-kalteng-idn-psim-yogyakarta",
-     "waktu": "2026-10-23T17:00:00Z",
-     "jam_pasti": false,
-     "status": "selesai",
-     "kandang": "idn-isenmulang-kalteng",
-     "tamu": "idn-psim-yogyakarta",
-     "skor": [
-      0,
-      0
-     ],
-     "stadion": "Kapten I Wayan Dipta"
-    },
-    {
-     "id": "idn-2026-10-24-idn-persijap-jepara-idn-java-united",
-     "waktu": "2026-10-23T17:00:00Z",
-     "jam_pasti": false,
-     "status": "selesai",
-     "kandang": "idn-persijap-jepara",
-     "tamu": "idn-java-united",
-     "skor": [
-      1,
-      1
-     ],
-     "stadion": "Gelora Bumi Kartini"
-    },
-    {
-     "id": "idn-2026-10-25-idn-persita-idn-bali-united",
-     "waktu": "2026-10-24T17:00:00Z",
-     "jam_pasti": false,
-     "status": "selesai",
-     "kandang": "idn-persita",
-     "tamu": "idn-bali-united",
-     "skor": [
-      1,
-      1
-     ],
-     "stadion": "Banten International Stadium"
-    },
-    {
-     "id": "idn-2026-10-25-idn-arema-idn-dewa-united-banten",
-     "waktu": "2026-10-24T17:00:00Z",
-     "jam_pasti": false,
-     "status": "selesai",
-     "kandang": "idn-arema",
-     "tamu": "idn-dewa-united-banten",
-     "skor": [
-      4,
-      0
-     ],
-     "stadion": "Kanjuruhan"
-    },
-    {
-     "id": "idn-2026-10-25-idn-garudayaksa-idn-persib-bandung",
-     "waktu": "2026-10-24T17:00:00Z",
-     "jam_pasti": false,
-     "status": "selesai",
-     "kandang": "idn-garudayaksa",
-     "tamu": "idn-persib-bandung",
-     "skor": [
-      1,
-      2
-     ],
-     "stadion": "Pakansari"
-    },
-    {
-     "id": "idn-2026-10-26-idn-persebaya-surabaya-idn-madura-united",
-     "waktu": "2026-10-25T17:00:00Z",
-     "jam_pasti": false,
-     "status": "selesai",
-     "kandang": "idn-persebaya-surabaya",
-     "tamu": "idn-madura-united",
-     "skor": [
-      3,
-      1
-     ],
-     "stadion": "Gelora Bung Tomo"
-    },
-    {
-     "id": "idn-2026-10-26-idn-bhayangkara-lampung-idn-psm-makassar",
-     "waktu": "2026-10-25T17:00:00Z",
-     "jam_pasti": false,
-     "status": "selesai",
-     "kandang": "idn-bhayangkara-lampung",
-     "tamu": "idn-psm-makassar",
-     "skor": [
-      0,
-      0
-     ],
-     "stadion": "PKOR Sumpah Pemuda"
-    },
-    {
-     "id": "idn-2026-10-26-idn-persija-jakarta-idn-persik-kediri",
-     "waktu": "2026-10-25T17:00:00Z",
-     "jam_pasti": false,
-     "status": "selesai",
-     "kandang": "idn-persija-jakarta",
-     "tamu": "idn-persik-kediri",
-     "skor": [
-      2,
-      1
-     ],
-     "stadion": "Jakarta International Stadium"
-    },
-    {
-     "id": "idn-2026-10-27-idn-pss-sleman-idn-borneo-fc-samarinda",
-     "waktu": "2026-10-26T17:00:00Z",
-     "jam_pasti": false,
-     "status": "selesai",
-     "kandang": "idn-pss-sleman",
-     "tamu": "idn-borneo-fc-samarinda",
-     "skor": [
-      1,
-      2
-     ],
-     "stadion": "Maguwoharjo"
-    },
     {
      "id": "idn-2026-10-30-idn-java-united-idn-bhayangkara-lampung",
      "waktu": "2026-10-29T17:00:00Z",
@@ -953,22 +836,28 @@
     },
     {
      "id": "idn-2026-12-06-idn-persebaya-surabaya-idn-persib-bandung",
-     "waktu": "2026-12-06T08:30:00Z",
-     "jam_pasti": true,
-     "status": "jadwal",
+     "waktu": "2026-12-05T17:00:00Z",
+     "jam_pasti": false,
+     "status": "selesai",
      "kandang": "idn-persebaya-surabaya",
      "tamu": "idn-persib-bandung",
-     "skor": null,
+     "skor": [
+      1,
+      3
+     ],
      "stadion": "Gelora Bung Tomo"
     },
     {
      "id": "idn-2026-12-06-idn-pss-sleman-idn-persita",
-     "waktu": "2026-12-06T12:00:00Z",
-     "jam_pasti": true,
-     "status": "jadwal",
+     "waktu": "2026-12-05T17:00:00Z",
+     "jam_pasti": false,
+     "status": "selesai",
      "kandang": "idn-pss-sleman",
      "tamu": "idn-persita",
-     "skor": null,
+     "skor": [
+      3,
+      2
+     ],
      "stadion": "Maguwoharjo"
     },
     {
@@ -1140,6 +1029,96 @@
      "tamu": "idn-pss-sleman",
      "skor": null,
      "stadion": "Gelora Bandung Lautan Api"
+    },
+    {
+     "id": "idn-2026-12-16-idn-persija-jakarta-idn-madura-united",
+     "waktu": "2026-12-16T08:30:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "idn-persija-jakarta",
+     "tamu": "idn-madura-united",
+     "skor": null,
+     "stadion": "Jakarta International Stadium"
+    },
+    {
+     "id": "idn-2026-12-17-idn-psm-makassar-idn-garudayaksa",
+     "waktu": "2026-12-17T08:30:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "idn-psm-makassar",
+     "tamu": "idn-garudayaksa",
+     "skor": null,
+     "stadion": "Gelora B. J. Habibie"
+    },
+    {
+     "id": "idn-2026-12-17-idn-dewa-united-banten-idn-isenmulang-kalteng",
+     "waktu": "2026-12-17T12:00:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "idn-dewa-united-banten",
+     "tamu": "idn-isenmulang-kalteng",
+     "skor": null,
+     "stadion": "Banten International Stadium"
+    },
+    {
+     "id": "idn-2026-12-18-idn-persik-kediri-idn-java-united",
+     "waktu": "2026-12-18T08:30:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "idn-persik-kediri",
+     "tamu": "idn-java-united",
+     "skor": null,
+     "stadion": "Brawijaya"
+    },
+    {
+     "id": "idn-2026-12-18-idn-pss-sleman-idn-persijap-jepara",
+     "waktu": "2026-12-18T08:30:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "idn-pss-sleman",
+     "tamu": "idn-persijap-jepara",
+     "skor": null,
+     "stadion": "Maguwoharjo"
+    },
+    {
+     "id": "idn-2026-12-18-idn-persita-idn-persebaya-surabaya",
+     "waktu": "2026-12-18T12:00:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "idn-persita",
+     "tamu": "idn-persebaya-surabaya",
+     "skor": null,
+     "stadion": "Indomilk Arena"
+    },
+    {
+     "id": "idn-2026-12-18-idn-bali-united-idn-psim-yogyakarta",
+     "waktu": "2026-12-18T12:00:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "idn-bali-united",
+     "tamu": "idn-psim-yogyakarta",
+     "skor": null,
+     "stadion": "Kapten I Wayan Dipta"
+    },
+    {
+     "id": "idn-2026-12-20-idn-bhayangkara-lampung-idn-borneo-fc-samarinda",
+     "waktu": "2026-12-20T08:30:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "idn-bhayangkara-lampung",
+     "tamu": "idn-borneo-fc-samarinda",
+     "skor": null,
+     "stadion": "PKOR Sumpah Pemuda"
+    },
+    {
+     "id": "idn-2026-12-20-idn-arema-idn-persib-bandung",
+     "waktu": "2026-12-20T12:00:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "idn-arema",
+     "tamu": "idn-persib-bandung",
+     "skor": null,
+     "stadion": "Kanjuruhan"
     }
    ]
   },
@@ -1153,14 +1132,14 @@
     {
      "posisi": 1,
      "tim": "fd-57",
-     "main": 13,
+     "main": 14,
      "menang": 9,
-     "seri": 3,
+     "seri": 4,
      "kalah": 1,
-     "gm": 20,
-     "gk": 10,
+     "gm": 21,
+     "gk": 11,
      "sg": 10,
-     "poin": 30,
+     "poin": 31,
      "form": [],
      "grup": null
     },
@@ -1279,33 +1258,19 @@
     {
      "posisi": 10,
      "tim": "fd-73",
-     "main": 13,
+     "main": 14,
      "menang": 5,
-     "seri": 4,
+     "seri": 5,
      "kalah": 4,
-     "gm": 15,
-     "gk": 12,
+     "gm": 16,
+     "gk": 13,
      "sg": 3,
-     "poin": 19,
+     "poin": 20,
      "form": [],
      "grup": null
     },
     {
      "posisi": 11,
-     "tim": "fd-67",
-     "main": 13,
-     "menang": 5,
-     "seri": 4,
-     "kalah": 4,
-     "gm": 18,
-     "gk": 19,
-     "sg": -1,
-     "poin": 19,
-     "form": [],
-     "grup": null
-    },
-    {
-     "posisi": 12,
      "tim": "fd-58",
      "main": 14,
      "menang": 4,
@@ -1319,16 +1284,30 @@
      "grup": null
     },
     {
+     "posisi": 12,
+     "tim": "fd-67",
+     "main": 14,
+     "menang": 5,
+     "seri": 4,
+     "kalah": 5,
+     "gm": 18,
+     "gk": 20,
+     "sg": -2,
+     "poin": 19,
+     "form": [],
+     "grup": null
+    },
+    {
      "posisi": 13,
      "tim": "fd-62",
-     "main": 13,
+     "main": 14,
      "menang": 4,
-     "seri": 5,
+     "seri": 6,
      "kalah": 4,
-     "gm": 14,
-     "gk": 17,
+     "gm": 16,
+     "gk": 19,
      "sg": -3,
-     "poin": 17,
+     "poin": 18,
      "form": [],
      "grup": null
     },
@@ -1363,14 +1342,14 @@
     {
      "posisi": 16,
      "tim": "fd-63",
-     "main": 13,
+     "main": 14,
      "menang": 2,
-     "seri": 6,
+     "seri": 7,
      "kalah": 5,
-     "gm": 13,
-     "gk": 16,
+     "gm": 15,
+     "gk": 18,
      "sg": -3,
-     "poin": 12,
+     "poin": 13,
      "form": [],
      "grup": null
     },
@@ -1390,6 +1369,20 @@
     },
     {
      "posisi": 18,
+     "tim": "fd-71",
+     "main": 14,
+     "menang": 3,
+     "seri": 3,
+     "kalah": 8,
+     "gm": 10,
+     "gk": 21,
+     "sg": -11,
+     "poin": 12,
+     "form": [],
+     "grup": null
+    },
+    {
+     "posisi": 19,
      "tim": "fd-66",
      "main": 14,
      "menang": 2,
@@ -1399,20 +1392,6 @@
      "gk": 30,
      "sg": -12,
      "poin": 11,
-     "form": [],
-     "grup": null
-    },
-    {
-     "posisi": 19,
-     "tim": "fd-71",
-     "main": 13,
-     "menang": 2,
-     "seri": 3,
-     "kalah": 8,
-     "gm": 9,
-     "gk": 21,
-     "sg": -12,
-     "poin": 9,
      "form": [],
      "grup": null
     },
@@ -2374,10 +2353,13 @@
      "id": "fd-560675",
      "waktu": "2026-12-06T14:00:00Z",
      "jam_pasti": true,
-     "status": "jadwal",
+     "status": "selesai",
      "kandang": "fd-67",
      "tamu": "fd-71",
-     "skor": null,
+     "skor": [
+      0,
+      1
+     ],
      "stadion": "",
      "pekan": 14
     },
@@ -2385,10 +2367,13 @@
      "id": "fd-560681",
      "waktu": "2026-12-06T14:00:00Z",
      "jam_pasti": true,
-     "status": "jadwal",
+     "status": "selesai",
      "kandang": "fd-62",
      "tamu": "fd-63",
-     "skor": null,
+     "skor": [
+      2,
+      2
+     ],
      "stadion": "",
      "pekan": 14
     },
@@ -2396,10 +2381,13 @@
      "id": "fd-560672",
      "waktu": "2026-12-06T16:30:00Z",
      "jam_pasti": true,
-     "status": "jadwal",
+     "status": "berlangsung",
      "kandang": "fd-73",
      "tamu": "fd-57",
-     "skor": null,
+     "skor": [
+      1,
+      1
+     ],
      "stadion": "",
      "pekan": 14
     },
@@ -2979,14 +2967,14 @@
     {
      "posisi": 2,
      "tim": "fd-86",
-     "main": 15,
+     "main": 16,
      "menang": 12,
-     "seri": 0,
+     "seri": 1,
      "kalah": 3,
-     "gm": 38,
-     "gk": 13,
+     "gm": 39,
+     "gk": 14,
      "sg": 25,
-     "poin": 36,
+     "poin": 37,
      "form": [],
      "grup": null
     },
@@ -3062,6 +3050,20 @@
     },
     {
      "posisi": 8,
+     "tim": "fd-77",
+     "main": 14,
+     "menang": 5,
+     "seri": 5,
+     "kalah": 4,
+     "gm": 20,
+     "gk": 16,
+     "sg": 4,
+     "poin": 20,
+     "form": [],
+     "grup": null
+    },
+    {
+     "posisi": 9,
      "tim": "fd-263",
      "main": 15,
      "menang": 5,
@@ -3075,7 +3077,7 @@
      "grup": null
     },
     {
-     "posisi": 9,
+     "posisi": 10,
      "tim": "fd-5335",
      "main": 15,
      "menang": 6,
@@ -3089,21 +3091,21 @@
      "grup": null
     },
     {
-     "posisi": 10,
-     "tim": "fd-77",
-     "main": 13,
+     "posisi": 11,
+     "tim": "fd-79",
+     "main": 15,
      "menang": 5,
      "seri": 4,
-     "kalah": 4,
-     "gm": 19,
-     "gk": 15,
-     "sg": 4,
+     "kalah": 6,
+     "gm": 16,
+     "gk": 24,
+     "sg": -8,
      "poin": 19,
      "form": [],
      "grup": null
     },
     {
-     "posisi": 11,
+     "posisi": 12,
      "tim": "fd-560",
      "main": 15,
      "menang": 4,
@@ -3117,7 +3119,7 @@
      "grup": null
     },
     {
-     "posisi": 12,
+     "posisi": 13,
      "tim": "fd-87",
      "main": 14,
      "menang": 5,
@@ -3131,7 +3133,7 @@
      "grup": null
     },
     {
-     "posisi": 13,
+     "posisi": 14,
      "tim": "fd-80",
      "main": 15,
      "menang": 4,
@@ -3145,21 +3147,35 @@
      "grup": null
     },
     {
-     "posisi": 14,
-     "tim": "fd-79",
-     "main": 14,
-     "menang": 4,
-     "seri": 4,
-     "kalah": 6,
-     "gm": 14,
-     "gk": 24,
-     "sg": -10,
-     "poin": 16,
+     "posisi": 15,
+     "tim": "fd-95",
+     "main": 15,
+     "menang": 3,
+     "seri": 5,
+     "kalah": 7,
+     "gm": 10,
+     "gk": 21,
+     "sg": -11,
+     "poin": 14,
      "form": [],
      "grup": null
     },
     {
-     "posisi": 15,
+     "posisi": 16,
+     "tim": "fd-82",
+     "main": 15,
+     "menang": 3,
+     "seri": 5,
+     "kalah": 7,
+     "gm": 8,
+     "gk": 21,
+     "sg": -13,
+     "poin": 14,
+     "form": [],
+     "grup": null
+    },
+    {
+     "posisi": 17,
      "tim": "fd-558",
      "main": 15,
      "menang": 2,
@@ -3168,34 +3184,6 @@
      "gm": 13,
      "gk": 18,
      "sg": -5,
-     "poin": 13,
-     "form": [],
-     "grup": null
-    },
-    {
-     "posisi": 16,
-     "tim": "fd-95",
-     "main": 14,
-     "menang": 3,
-     "seri": 4,
-     "kalah": 7,
-     "gm": 10,
-     "gk": 21,
-     "sg": -11,
-     "poin": 13,
-     "form": [],
-     "grup": null
-    },
-    {
-     "posisi": 17,
-     "tim": "fd-82",
-     "main": 14,
-     "menang": 3,
-     "seri": 4,
-     "kalah": 7,
-     "gm": 8,
-     "gk": 21,
-     "sg": -13,
      "poin": 13,
      "form": [],
      "grup": null
@@ -3217,13 +3205,13 @@
     {
      "posisi": 19,
      "tim": "fd-285",
-     "main": 14,
+     "main": 15,
      "menang": 2,
      "seri": 5,
-     "kalah": 7,
+     "kalah": 8,
      "gm": 17,
-     "gk": 24,
-     "sg": -7,
+     "gk": 26,
+     "sg": -9,
      "poin": 11,
      "form": [],
      "grup": null
@@ -4046,10 +4034,13 @@
      "id": "fd-564768",
      "waktu": "2026-12-06T13:00:00Z",
      "jam_pasti": true,
-     "status": "jadwal",
+     "status": "selesai",
      "kandang": "fd-79",
      "tamu": "fd-285",
-     "skor": null,
+     "skor": [
+      2,
+      0
+     ],
      "stadion": "",
      "pekan": 15
     },
@@ -4057,10 +4048,13 @@
      "id": "fd-564775",
      "waktu": "2026-12-06T15:15:00Z",
      "jam_pasti": true,
-     "status": "jadwal",
+     "status": "selesai",
      "kandang": "fd-77",
      "tamu": "fd-86",
-     "skor": null,
+     "skor": [
+      1,
+      1
+     ],
      "stadion": "",
      "pekan": 15
     },
@@ -4068,10 +4062,13 @@
      "id": "fd-564774",
      "waktu": "2026-12-06T17:30:00Z",
      "jam_pasti": true,
-     "status": "jadwal",
+     "status": "berlangsung",
      "kandang": "fd-82",
      "tamu": "fd-95",
-     "skor": null,
+     "skor": [
+      0,
+      0
+     ],
      "stadion": "",
      "pekan": 15
     },
@@ -4453,14 +4450,14 @@
     {
      "posisi": 1,
      "tim": "fd-110",
-     "main": 13,
+     "main": 14,
      "menang": 11,
-     "seri": 2,
+     "seri": 3,
      "kalah": 0,
-     "gm": 30,
-     "gk": 10,
+     "gm": 32,
+     "gk": 12,
      "sg": 20,
-     "poin": 35,
+     "poin": 36,
      "form": [],
      "grup": null
     },
@@ -4536,6 +4533,20 @@
     },
     {
      "posisi": 7,
+     "tim": "fd-109",
+     "main": 14,
+     "menang": 7,
+     "seri": 3,
+     "kalah": 4,
+     "gm": 21,
+     "gk": 15,
+     "sg": 6,
+     "poin": 24,
+     "form": [],
+     "grup": null
+    },
+    {
+     "posisi": 8,
      "tim": "fd-103",
      "main": 14,
      "menang": 6,
@@ -4545,20 +4556,6 @@
      "gk": 15,
      "sg": 3,
      "poin": 22,
-     "form": [],
-     "grup": null
-    },
-    {
-     "posisi": 8,
-     "tim": "fd-109",
-     "main": 13,
-     "menang": 6,
-     "seri": 3,
-     "kalah": 4,
-     "gm": 19,
-     "gk": 15,
-     "sg": 4,
-     "poin": 21,
      "form": [],
      "grup": null
     },
@@ -4579,28 +4576,28 @@
     {
      "posisi": 10,
      "tim": "fd-102",
-     "main": 13,
+     "main": 14,
      "menang": 5,
-     "seri": 3,
+     "seri": 4,
      "kalah": 5,
-     "gm": 23,
-     "gk": 25,
+     "gm": 25,
+     "gk": 27,
      "sg": -2,
-     "poin": 18,
+     "poin": 19,
      "form": [],
      "grup": null
     },
     {
      "posisi": 11,
      "tim": "fd-107",
-     "main": 13,
+     "main": 14,
      "menang": 5,
-     "seri": 1,
+     "seri": 2,
      "kalah": 7,
-     "gm": 13,
-     "gk": 20,
+     "gm": 15,
+     "gk": 22,
      "sg": -7,
-     "poin": 16,
+     "poin": 17,
      "form": [],
      "grup": null
     },
@@ -4621,14 +4618,14 @@
     {
      "posisi": 13,
      "tim": "fd-586",
-     "main": 13,
+     "main": 14,
      "menang": 4,
-     "seri": 2,
+     "seri": 3,
      "kalah": 7,
-     "gm": 16,
-     "gk": 20,
+     "gm": 18,
+     "gk": 22,
      "sg": -4,
-     "poin": 14,
+     "poin": 15,
      "form": [],
      "grup": null
     },
@@ -4677,13 +4674,13 @@
     {
      "posisi": 17,
      "tim": "fd-115",
-     "main": 13,
+     "main": 14,
      "menang": 2,
      "seri": 3,
-     "kalah": 8,
+     "kalah": 9,
      "gm": 14,
-     "gk": 26,
-     "sg": -12,
+     "gk": 28,
+     "sg": -14,
      "poin": 9,
      "form": [],
      "grup": null
@@ -5590,13 +5587,10 @@
      "id": "fd-558507",
      "waktu": "2026-12-05T14:00:00Z",
      "jam_pasti": true,
-     "status": "selesai",
+     "status": "jadwal",
      "kandang": "fd-5911",
      "tamu": "fd-7397",
-     "skor": [
-      2,
-      0
-     ],
+     "skor": null,
      "stadion": "",
      "pekan": 14
     },
@@ -5604,13 +5598,10 @@
      "id": "fd-558501",
      "waktu": "2026-12-05T17:00:00Z",
      "jam_pasti": true,
-     "status": "selesai",
+     "status": "jadwal",
      "kandang": "fd-470",
      "tamu": "fd-108",
-     "skor": [
-      4,
-      4
-     ],
+     "skor": null,
      "stadion": "",
      "pekan": 14
     },
@@ -5618,13 +5609,10 @@
      "id": "fd-558508",
      "waktu": "2026-12-05T19:45:00Z",
      "jam_pasti": true,
-     "status": "selesai",
+     "status": "jadwal",
      "kandang": "fd-113",
      "tamu": "fd-5890",
-     "skor": [
-      0,
-      1
-     ],
+     "skor": null,
      "stadion": "",
      "pekan": 14
     },
@@ -6023,6 +6011,28 @@
      "skor": null,
      "stadion": "",
      "pekan": 17
+    },
+    {
+     "id": "fd-558461",
+     "waktu": "2027-01-05T17:30:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-107",
+     "tamu": "fd-5911",
+     "skor": null,
+     "stadion": "",
+     "pekan": 18
+    },
+    {
+     "id": "fd-558462",
+     "waktu": "2027-01-05T17:30:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-454",
+     "tamu": "fd-100",
+     "skor": null,
+     "stadion": "",
+     "pekan": 18
     }
    ]
   },
@@ -6035,6 +6045,20 @@
    "klasemen": [
     {
      "posisi": 1,
+     "tim": "fd-4",
+     "main": 12,
+     "menang": 8,
+     "seri": 3,
+     "kalah": 1,
+     "gm": 19,
+     "gk": 9,
+     "sg": 10,
+     "poin": 27,
+     "form": [],
+     "grup": null
+    },
+    {
+     "posisi": 2,
      "tim": "fd-5",
      "main": 12,
      "menang": 7,
@@ -6048,7 +6072,7 @@
      "grup": null
     },
     {
-     "posisi": 2,
+     "posisi": 3,
      "tim": "fd-3",
      "main": 12,
      "menang": 8,
@@ -6062,7 +6086,7 @@
      "grup": null
     },
     {
-     "posisi": 3,
+     "posisi": 4,
      "tim": "fd-17",
      "main": 12,
      "menang": 7,
@@ -6071,20 +6095,6 @@
      "gm": 24,
      "gk": 13,
      "sg": 11,
-     "poin": 24,
-     "form": [],
-     "grup": null
-    },
-    {
-     "posisi": 4,
-     "tim": "fd-4",
-     "main": 11,
-     "menang": 7,
-     "seri": 3,
-     "kalah": 1,
-     "gm": 18,
-     "gk": 9,
-     "sg": 9,
      "poin": 24,
      "form": [],
      "grup": null
@@ -6161,6 +6171,20 @@
     },
     {
      "posisi": 10,
+     "tim": "fd-719",
+     "main": 12,
+     "menang": 5,
+     "seri": 1,
+     "kalah": 6,
+     "gm": 22,
+     "gk": 26,
+     "sg": -4,
+     "poin": 16,
+     "form": [],
+     "grup": null
+    },
+    {
+     "posisi": 11,
      "tim": "fd-7",
      "main": 12,
      "menang": 5,
@@ -6174,21 +6198,21 @@
      "grup": null
     },
     {
-     "posisi": 11,
+     "posisi": 12,
      "tim": "fd-10",
-     "main": 11,
+     "main": 12,
      "menang": 4,
      "seri": 2,
-     "kalah": 5,
-     "gm": 17,
-     "gk": 17,
-     "sg": 0,
+     "kalah": 6,
+     "gm": 19,
+     "gk": 22,
+     "sg": -3,
      "poin": 14,
      "form": [],
      "grup": null
     },
     {
-     "posisi": 12,
+     "posisi": 13,
      "tim": "fd-1",
      "main": 12,
      "menang": 3,
@@ -6202,7 +6226,7 @@
      "grup": null
     },
     {
-     "posisi": 12,
+     "posisi": 13,
      "tim": "fd-29",
      "main": 12,
      "menang": 3,
@@ -6216,7 +6240,7 @@
      "grup": null
     },
     {
-     "posisi": 14,
+     "posisi": 15,
      "tim": "fd-2",
      "main": 12,
      "menang": 4,
@@ -6230,29 +6254,15 @@
      "grup": null
     },
     {
-     "posisi": 15,
-     "tim": "fd-719",
-     "main": 11,
-     "menang": 4,
-     "seri": 1,
-     "kalah": 6,
-     "gm": 17,
-     "gk": 24,
-     "sg": -7,
-     "poin": 13,
-     "form": [],
-     "grup": null
-    },
-    {
      "posisi": 16,
      "tim": "fd-6",
-     "main": 11,
+     "main": 12,
      "menang": 1,
      "seri": 4,
-     "kalah": 6,
+     "kalah": 7,
      "gm": 6,
-     "gk": 19,
-     "sg": -13,
+     "gk": 20,
+     "sg": -14,
      "poin": 7,
      "form": [],
      "grup": null
@@ -7019,10 +7029,13 @@
      "id": "fd-565876",
      "waktu": "2026-12-06T14:30:00Z",
      "jam_pasti": true,
-     "status": "jadwal",
+     "status": "selesai",
      "kandang": "fd-6",
      "tamu": "fd-4",
-     "skor": null,
+     "skor": [
+      0,
+      1
+     ],
      "stadion": "",
      "pekan": 12
     },
@@ -7030,10 +7043,13 @@
      "id": "fd-565880",
      "waktu": "2026-12-06T16:30:00Z",
      "jam_pasti": true,
-     "status": "jadwal",
+     "status": "berlangsung",
      "kandang": "fd-719",
      "tamu": "fd-10",
-     "skor": null,
+     "skor": [
+      5,
+      2
+     ],
      "stadion": "",
      "pekan": 12
     },
