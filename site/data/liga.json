@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-06T00:02:51Z",
+ "diperbarui": "2026-12-06T07:26:45Z",
  "kompetisi": [
   {
    "slug": "liga-indonesia",
@@ -1029,7 +1029,7 @@
      "kandang": "idn-bhayangkara-lampung",
      "tamu": "idn-garudayaksa",
      "skor": null,
-     "stadion": "PKOR Sumpah Pemuda"
+     "stadion": "Gelora Sriwijaya Jakabaring"
     },
     {
      "id": "idn-2026-12-09-idn-persebaya-surabaya-idn-dewa-united-banten",
@@ -2276,21 +2276,13 @@
      "id": "fd-560676",
      "waktu": "2026-12-05T12:30:00Z",
      "jam_pasti": true,
-     "status": "jadwal",
+     "status": "selesai",
      "kandang": "fd-61",
      "tamu": "fd-64",
-     "skor": null,
-     "stadion": "",
-     "pekan": 14
-    },
-    {
-     "id": "fd-560673",
-     "waktu": "2026-12-05T15:00:00Z",
-     "jam_pasti": true,
-     "status": "jadwal",
-     "kandang": "fd-66",
-     "tamu": "fd-1076",
-     "skor": null,
+     "skor": [
+      3,
+      0
+     ],
      "stadion": "",
      "pekan": 14
     },
@@ -2298,10 +2290,13 @@
      "id": "fd-560674",
      "waktu": "2026-12-05T15:00:00Z",
      "jam_pasti": true,
-     "status": "jadwal",
+     "status": "selesai",
      "kandang": "fd-341",
      "tamu": "fd-349",
-     "skor": null,
+     "skor": [
+      2,
+      1
+     ],
      "stadion": "",
      "pekan": 14
     },
@@ -2309,10 +2304,13 @@
      "id": "fd-560678",
      "waktu": "2026-12-05T15:00:00Z",
      "jam_pasti": true,
-     "status": "jadwal",
+     "status": "selesai",
      "kandang": "fd-1044",
      "tamu": "fd-322",
-     "skor": null,
+     "skor": [
+      0,
+      2
+     ],
      "stadion": "",
      "pekan": 14
     },
@@ -2320,10 +2318,27 @@
      "id": "fd-560679",
      "waktu": "2026-12-05T15:00:00Z",
      "jam_pasti": true,
-     "status": "jadwal",
+     "status": "selesai",
      "kandang": "fd-58",
      "tamu": "fd-354",
-     "skor": null,
+     "skor": [
+      3,
+      3
+     ],
+     "stadion": "",
+     "pekan": 14
+    },
+    {
+     "id": "fd-560673",
+     "waktu": "2026-12-05T16:35:00Z",
+     "jam_pasti": true,
+     "status": "selesai",
+     "kandang": "fd-66",
+     "tamu": "fd-1076",
+     "skor": [
+      3,
+      1
+     ],
      "stadion": "",
      "pekan": 14
     },
@@ -2331,10 +2346,13 @@
      "id": "fd-560680",
      "waktu": "2026-12-05T17:30:00Z",
      "jam_pasti": true,
-     "status": "jadwal",
+     "status": "selesai",
      "kandang": "fd-351",
      "tamu": "fd-397",
-     "skor": null,
+     "skor": [
+      0,
+      0
+     ],
      "stadion": "",
      "pekan": 14
     },
@@ -2342,10 +2360,13 @@
      "id": "fd-560677",
      "waktu": "2026-12-05T20:00:00Z",
      "jam_pasti": true,
-     "status": "jadwal",
+     "status": "selesai",
      "kandang": "fd-402",
      "tamu": "fd-65",
-     "skor": null,
+     "skor": [
+      1,
+      1
+     ],
      "stadion": "",
      "pekan": 14
     },
