@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-07T23:10:43Z",
+ "diperbarui": "2026-12-08T11:14:05Z",
  "kompetisi": [
   {
    "slug": "liga-indonesia",
@@ -150,6 +150,20 @@
     },
     {
      "posisi": 11,
+     "tim": "idn-psm-makassar",
+     "main": 13,
+     "menang": 3,
+     "seri": 6,
+     "kalah": 4,
+     "gm": 14,
+     "gk": 20,
+     "sg": -6,
+     "poin": 15,
+     "form": [],
+     "potong_poin": 0
+    },
+    {
+     "posisi": 12,
      "tim": "idn-persebaya-surabaya",
      "main": 12,
      "menang": 3,
@@ -163,21 +177,21 @@
      "potong_poin": 0
     },
     {
-     "posisi": 12,
+     "posisi": 13,
      "tim": "idn-persik-kediri",
-     "main": 12,
+     "main": 13,
      "menang": 4,
      "seri": 2,
-     "kalah": 6,
-     "gm": 17,
-     "gk": 21,
-     "sg": -4,
+     "kalah": 7,
+     "gm": 18,
+     "gk": 23,
+     "sg": -5,
      "poin": 14,
      "form": [],
      "potong_poin": 0
     },
     {
-     "posisi": 13,
+     "posisi": 14,
      "tim": "idn-garudayaksa",
      "main": 12,
      "menang": 4,
@@ -187,20 +201,6 @@
      "gk": 23,
      "sg": -9,
      "poin": 14,
-     "form": [],
-     "potong_poin": 0
-    },
-    {
-     "posisi": 14,
-     "tim": "idn-psm-makassar",
-     "main": 12,
-     "menang": 2,
-     "seri": 6,
-     "kalah": 4,
-     "gm": 12,
-     "gk": 19,
-     "sg": -7,
-     "poin": 12,
      "form": [],
      "potong_poin": 0
     },
@@ -862,12 +862,15 @@
     },
     {
      "id": "idn-2026-12-08-idn-psm-makassar-idn-persik-kediri",
-     "waktu": "2026-12-08T08:30:00Z",
-     "jam_pasti": true,
-     "status": "jadwal",
+     "waktu": "2026-12-07T17:00:00Z",
+     "jam_pasti": false,
+     "status": "selesai",
      "kandang": "idn-psm-makassar",
      "tamu": "idn-persik-kediri",
-     "skor": null,
+     "skor": [
+      2,
+      1
+     ],
      "stadion": "Gelora B. J. Habibie"
     },
     {
