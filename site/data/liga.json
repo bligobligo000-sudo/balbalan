@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-08T23:52:54Z",
+ "diperbarui": "2026-12-09T11:31:47Z",
  "kompetisi": [
   {
    "slug": "liga-indonesia",
@@ -95,27 +95,27 @@
     {
      "posisi": 7,
      "tim": "idn-java-united",
-     "main": 12,
-     "menang": 5,
+     "main": 13,
+     "menang": 6,
      "seri": 5,
      "kalah": 2,
-     "gm": 18,
+     "gm": 21,
      "gk": 14,
-     "sg": 4,
-     "poin": 18,
+     "sg": 7,
+     "poin": 21,
      "form": [],
      "potong_poin": 2
     },
     {
      "posisi": 8,
      "tim": "idn-arema",
-     "main": 12,
+     "main": 13,
      "menang": 5,
      "seri": 3,
-     "kalah": 4,
+     "kalah": 5,
      "gm": 25,
-     "gk": 22,
-     "sg": 3,
+     "gk": 25,
+     "sg": 0,
      "poin": 18,
      "form": [],
      "potong_poin": 0
@@ -221,27 +221,27 @@
     {
      "posisi": 16,
      "tim": "idn-psim-yogyakarta",
-     "main": 12,
-     "menang": 2,
+     "main": 13,
+     "menang": 3,
      "seri": 3,
      "kalah": 7,
-     "gm": 10,
-     "gk": 18,
-     "sg": -8,
-     "poin": 9,
+     "gm": 12,
+     "gk": 19,
+     "sg": -7,
+     "poin": 12,
      "form": [],
      "potong_poin": 0
     },
     {
      "posisi": 17,
      "tim": "idn-pss-sleman",
-     "main": 12,
+     "main": 13,
      "menang": 2,
      "seri": 2,
-     "kalah": 8,
-     "gm": 17,
-     "gk": 26,
-     "sg": -9,
+     "kalah": 9,
+     "gm": 18,
+     "gk": 28,
+     "sg": -10,
      "poin": 8,
      "form": [],
      "potong_poin": 0
@@ -901,22 +901,28 @@
     },
     {
      "id": "idn-2026-12-09-idn-arema-idn-java-united",
-     "waktu": "2026-12-09T08:30:00Z",
-     "jam_pasti": true,
-     "status": "jadwal",
+     "waktu": "2026-12-08T17:00:00Z",
+     "jam_pasti": false,
+     "status": "selesai",
      "kandang": "idn-arema",
      "tamu": "idn-java-united",
-     "skor": null,
+     "skor": [
+      0,
+      3
+     ],
      "stadion": "Kanjuruhan"
     },
     {
      "id": "idn-2026-12-09-idn-psim-yogyakarta-idn-pss-sleman",
-     "waktu": "2026-12-09T08:30:00Z",
-     "jam_pasti": true,
-     "status": "jadwal",
+     "waktu": "2026-12-08T17:00:00Z",
+     "jam_pasti": false,
+     "status": "selesai",
      "kandang": "idn-psim-yogyakarta",
      "tamu": "idn-pss-sleman",
-     "skor": null,
+     "skor": [
+      2,
+      1
+     ],
      "stadion": "Sultan Agung"
     },
     {
@@ -1017,7 +1023,7 @@
      "kandang": "idn-persita",
      "tamu": "idn-bhayangkara-lampung",
      "skor": null,
-     "stadion": "Indomilk Arena"
+     "stadion": "Banten International Stadium"
     },
     {
      "id": "idn-2026-12-14-idn-persik-kediri-idn-persijap-jepara",
@@ -1097,7 +1103,7 @@
      "kandang": "idn-persita",
      "tamu": "idn-persebaya-surabaya",
      "skor": null,
-     "stadion": "Indomilk Arena"
+     "stadion": "Banten International Stadium"
     },
     {
      "id": "idn-2026-12-18-idn-bali-united-idn-psim-yogyakarta",
@@ -4714,20 +4720,6 @@
     }
    ],
    "laga": [
-    {
-     "id": "fd-558563",
-     "waktu": "2026-10-25T11:30:00Z",
-     "jam_pasti": true,
-     "status": "selesai",
-     "kandang": "fd-108",
-     "tamu": "fd-99",
-     "skor": [
-      2,
-      1
-     ],
-     "stadion": "",
-     "pekan": 8
-    },
     {
      "id": "fd-558562",
      "waktu": "2026-10-25T14:00:00Z",
