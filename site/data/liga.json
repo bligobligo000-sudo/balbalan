@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-09T11:31:47Z",
+ "diperbarui": "2026-12-10T03:21:21Z",
  "kompetisi": [
   {
    "slug": "liga-indonesia",
@@ -10,6 +10,20 @@
    "klasemen": [
     {
      "posisi": 1,
+     "tim": "idn-dewa-united-banten",
+     "main": 13,
+     "menang": 8,
+     "seri": 3,
+     "kalah": 2,
+     "gm": 23,
+     "gk": 14,
+     "sg": 9,
+     "poin": 27,
+     "form": [],
+     "potong_poin": 0
+    },
+    {
+     "posisi": 2,
      "tim": "idn-persija-jakarta",
      "main": 13,
      "menang": 8,
@@ -23,7 +37,7 @@
      "potong_poin": 0
     },
     {
-     "posisi": 2,
+     "posisi": 3,
      "tim": "idn-persita",
      "main": 12,
      "menang": 7,
@@ -37,7 +51,7 @@
      "potong_poin": 0
     },
     {
-     "posisi": 3,
+     "posisi": 4,
      "tim": "idn-madura-united",
      "main": 13,
      "menang": 7,
@@ -46,20 +60,6 @@
      "gm": 21,
      "gk": 14,
      "sg": 7,
-     "poin": 24,
-     "form": [],
-     "potong_poin": 0
-    },
-    {
-     "posisi": 4,
-     "tim": "idn-dewa-united-banten",
-     "main": 12,
-     "menang": 7,
-     "seri": 3,
-     "kalah": 2,
-     "gm": 20,
-     "gk": 14,
-     "sg": 6,
      "poin": 24,
      "form": [],
      "potong_poin": 0
@@ -108,6 +108,20 @@
     },
     {
      "posisi": 8,
+     "tim": "idn-bhayangkara-lampung",
+     "main": 13,
+     "menang": 4,
+     "seri": 7,
+     "kalah": 2,
+     "gm": 15,
+     "gk": 15,
+     "sg": 0,
+     "poin": 19,
+     "form": [],
+     "potong_poin": 0
+    },
+    {
+     "posisi": 9,
      "tim": "idn-arema",
      "main": 13,
      "menang": 5,
@@ -121,7 +135,7 @@
      "potong_poin": 0
     },
     {
-     "posisi": 9,
+     "posisi": 10,
      "tim": "idn-borneo-fc-samarinda",
      "main": 12,
      "menang": 5,
@@ -131,20 +145,6 @@
      "gk": 15,
      "sg": 0,
      "poin": 17,
-     "form": [],
-     "potong_poin": 0
-    },
-    {
-     "posisi": 10,
-     "tim": "idn-bhayangkara-lampung",
-     "main": 12,
-     "menang": 3,
-     "seri": 7,
-     "kalah": 2,
-     "gm": 13,
-     "gk": 15,
-     "sg": -2,
-     "poin": 16,
      "form": [],
      "potong_poin": 0
     },
@@ -165,13 +165,13 @@
     {
      "posisi": 12,
      "tim": "idn-persebaya-surabaya",
-     "main": 12,
+     "main": 13,
      "menang": 3,
      "seri": 5,
-     "kalah": 4,
+     "kalah": 5,
      "gm": 12,
-     "gk": 13,
-     "sg": -1,
+     "gk": 16,
+     "sg": -4,
      "poin": 14,
      "form": [],
      "potong_poin": 0
@@ -193,13 +193,13 @@
     {
      "posisi": 14,
      "tim": "idn-garudayaksa",
-     "main": 12,
+     "main": 13,
      "menang": 4,
      "seri": 2,
-     "kalah": 6,
+     "kalah": 7,
      "gm": 14,
-     "gk": 23,
-     "sg": -9,
+     "gk": 25,
+     "sg": -11,
      "poin": 14,
      "form": [],
      "potong_poin": 0
@@ -927,22 +927,28 @@
     },
     {
      "id": "idn-2026-12-09-idn-bhayangkara-lampung-idn-garudayaksa",
-     "waktu": "2026-12-09T12:00:00Z",
-     "jam_pasti": true,
-     "status": "jadwal",
+     "waktu": "2026-12-08T17:00:00Z",
+     "jam_pasti": false,
+     "status": "selesai",
      "kandang": "idn-bhayangkara-lampung",
      "tamu": "idn-garudayaksa",
-     "skor": null,
+     "skor": [
+      2,
+      0
+     ],
      "stadion": "Gelora Sriwijaya Jakabaring"
     },
     {
      "id": "idn-2026-12-09-idn-persebaya-surabaya-idn-dewa-united-banten",
-     "waktu": "2026-12-09T12:00:00Z",
-     "jam_pasti": true,
-     "status": "jadwal",
+     "waktu": "2026-12-08T17:00:00Z",
+     "jam_pasti": false,
+     "status": "selesai",
      "kandang": "idn-persebaya-surabaya",
      "tamu": "idn-dewa-united-banten",
-     "skor": null,
+     "skor": [
+      0,
+      3
+     ],
      "stadion": "Gelora Bung Tomo"
     },
     {
@@ -1426,76 +1432,6 @@
     }
    ],
    "laga": [
-    {
-     "id": "fd-560612",
-     "waktu": "2026-10-25T14:00:00Z",
-     "jam_pasti": true,
-     "status": "selesai",
-     "kandang": "fd-64",
-     "tamu": "fd-397",
-     "skor": [
-      2,
-      0
-     ],
-     "stadion": "",
-     "pekan": 8
-    },
-    {
-     "id": "fd-560613",
-     "waktu": "2026-10-25T14:00:00Z",
-     "jam_pasti": true,
-     "status": "selesai",
-     "kandang": "fd-354",
-     "tamu": "fd-67",
-     "skor": [
-      0,
-      2
-     ],
-     "stadion": "",
-     "pekan": 8
-    },
-    {
-     "id": "fd-560615",
-     "waktu": "2026-10-25T14:00:00Z",
-     "jam_pasti": true,
-     "status": "selesai",
-     "kandang": "fd-66",
-     "tamu": "fd-1044",
-     "skor": [
-      0,
-      3
-     ],
-     "stadion": "",
-     "pekan": 8
-    },
-    {
-     "id": "fd-560619",
-     "waktu": "2026-10-25T14:00:00Z",
-     "jam_pasti": true,
-     "status": "selesai",
-     "kandang": "fd-322",
-     "tamu": "fd-402",
-     "skor": [
-      1,
-      1
-     ],
-     "stadion": "",
-     "pekan": 8
-    },
-    {
-     "id": "fd-560621",
-     "waktu": "2026-10-25T16:30:00Z",
-     "jam_pasti": true,
-     "status": "selesai",
-     "kandang": "fd-71",
-     "tamu": "fd-341",
-     "skor": [
-      0,
-      0
-     ],
-     "stadion": "",
-     "pekan": 8
-    },
     {
      "id": "fd-560626",
      "waktu": "2026-10-31T12:30:00Z",
@@ -3077,6 +3013,20 @@
     },
     {
      "posisi": 6,
+     "tim": "fd-77",
+     "main": 15,
+     "menang": 6,
+     "seri": 5,
+     "kalah": 4,
+     "gm": 25,
+     "gk": 16,
+     "sg": 9,
+     "poin": 23,
+     "form": [],
+     "grup": null
+    },
+    {
+     "posisi": 7,
      "tim": "fd-92",
      "main": 16,
      "menang": 7,
@@ -3090,7 +3040,7 @@
      "grup": null
     },
     {
-     "posisi": 7,
+     "posisi": 8,
      "tim": "fd-94",
      "main": 15,
      "menang": 6,
@@ -3100,20 +3050,6 @@
      "gk": 20,
      "sg": 4,
      "poin": 21,
-     "form": [],
-     "grup": null
-    },
-    {
-     "posisi": 8,
-     "tim": "fd-77",
-     "main": 14,
-     "menang": 5,
-     "seri": 5,
-     "kalah": 4,
-     "gm": 20,
-     "gk": 16,
-     "sg": 4,
-     "poin": 20,
      "form": [],
      "grup": null
     },
@@ -3176,13 +3112,13 @@
     {
      "posisi": 13,
      "tim": "fd-87",
-     "main": 14,
+     "main": 15,
      "menang": 5,
      "seri": 3,
-     "kalah": 6,
+     "kalah": 7,
      "gm": 18,
-     "gk": 23,
-     "sg": -5,
+     "gk": 28,
+     "sg": -10,
      "poin": 18,
      "form": [],
      "grup": null
@@ -3287,62 +3223,6 @@
     }
    ],
    "laga": [
-    {
-     "id": "fd-564720",
-     "waktu": "2026-10-25T13:00:00Z",
-     "jam_pasti": true,
-     "status": "selesai",
-     "kandang": "fd-77",
-     "tamu": "fd-82",
-     "skor": [
-      4,
-      0
-     ],
-     "stadion": "",
-     "pekan": 10
-    },
-    {
-     "id": "fd-564725",
-     "waktu": "2026-10-25T15:15:00Z",
-     "jam_pasti": true,
-     "status": "selesai",
-     "kandang": "fd-558",
-     "tamu": "fd-90",
-     "skor": [
-      0,
-      0
-     ],
-     "stadion": "",
-     "pekan": 10
-    },
-    {
-     "id": "fd-564726",
-     "waktu": "2026-10-25T17:30:00Z",
-     "jam_pasti": true,
-     "status": "selesai",
-     "kandang": "fd-92",
-     "tamu": "fd-88",
-     "skor": [
-      2,
-      1
-     ],
-     "stadion": "",
-     "pekan": 10
-    },
-    {
-     "id": "fd-564723",
-     "waktu": "2026-10-25T20:00:00Z",
-     "jam_pasti": true,
-     "status": "selesai",
-     "kandang": "fd-81",
-     "tamu": "fd-86",
-     "skor": [
-      1,
-      2
-     ],
-     "stadion": "",
-     "pekan": 10
-    },
     {
      "id": "fd-564721",
      "waktu": "2026-10-26T20:00:00Z",
@@ -4089,12 +3969,12 @@
      "id": "fd-564698",
      "waktu": "2026-12-09T19:00:00Z",
      "jam_pasti": true,
-     "status": "jadwal",
+     "status": "selesai",
      "kandang": "fd-87",
      "tamu": "fd-77",
      "skor": [
       0,
-      0
+      5
      ],
      "stadion": "",
      "pekan": 8
@@ -4720,62 +4600,6 @@
     }
    ],
    "laga": [
-    {
-     "id": "fd-558562",
-     "waktu": "2026-10-25T14:00:00Z",
-     "jam_pasti": true,
-     "status": "selesai",
-     "kandang": "fd-102",
-     "tamu": "fd-470",
-     "skor": [
-      4,
-      4
-     ],
-     "stadion": "",
-     "pekan": 8
-    },
-    {
-     "id": "fd-558568",
-     "waktu": "2026-10-25T14:00:00Z",
-     "jam_pasti": true,
-     "status": "selesai",
-     "kandang": "fd-107",
-     "tamu": "fd-454",
-     "skor": [
-      1,
-      0
-     ],
-     "stadion": "",
-     "pekan": 8
-    },
-    {
-     "id": "fd-558566",
-     "waktu": "2026-10-25T17:00:00Z",
-     "jam_pasti": true,
-     "status": "selesai",
-     "kandang": "fd-5890",
-     "tamu": "fd-109",
-     "skor": [
-      0,
-      2
-     ],
-     "stadion": "",
-     "pekan": 8
-    },
-    {
-     "id": "fd-558559",
-     "waktu": "2026-10-25T19:45:00Z",
-     "jam_pasti": true,
-     "status": "selesai",
-     "kandang": "fd-115",
-     "tamu": "fd-98",
-     "skor": [
-      0,
-      2
-     ],
-     "stadion": "",
-     "pekan": 8
-    },
     {
      "id": "fd-558556",
      "waktu": "2026-10-27T17:30:00Z",
@@ -6320,34 +6144,6 @@
    ],
    "laga": [
     {
-     "id": "fd-565835",
-     "waktu": "2026-10-25T14:30:00Z",
-     "jam_pasti": true,
-     "status": "selesai",
-     "kandang": "fd-2",
-     "tamu": "fd-3",
-     "skor": [
-      3,
-      0
-     ],
-     "stadion": "",
-     "pekan": 7
-    },
-    {
-     "id": "fd-565836",
-     "waktu": "2026-10-25T16:30:00Z",
-     "jam_pasti": true,
-     "status": "selesai",
-     "kandang": "fd-17",
-     "tamu": "fd-5",
-     "skor": [
-      1,
-      3
-     ],
-     "stadion": "",
-     "pekan": 7
-    },
-    {
      "id": "fd-565846",
      "waktu": "2026-10-30T19:30:00Z",
      "jam_pasti": true,
@@ -7174,6 +6970,17 @@
      "skor": null,
      "stadion": "",
      "pekan": 14
+    },
+    {
+     "id": "fd-565908",
+     "waktu": "2027-01-08T19:30:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-4",
+     "tamu": "fd-15",
+     "skor": null,
+     "stadion": "",
+     "pekan": 15
     }
    ]
   },
@@ -7186,6 +6993,20 @@
    "klasemen": [
     {
      "posisi": 1,
+     "tim": "fd-86",
+     "main": 6,
+     "menang": 6,
+     "seri": 0,
+     "kalah": 0,
+     "gm": 22,
+     "gk": 10,
+     "sg": 12,
+     "poin": 18,
+     "form": [],
+     "grup": null
+    },
+    {
+     "posisi": 2,
      "tim": "fd-81",
      "main": 6,
      "menang": 5,
@@ -7194,20 +7015,6 @@
      "gm": 20,
      "gk": 8,
      "sg": 12,
-     "poin": 15,
-     "form": [],
-     "grup": null
-    },
-    {
-     "posisi": 2,
-     "tim": "fd-86",
-     "main": 5,
-     "menang": 5,
-     "seri": 0,
-     "kalah": 0,
-     "gm": 18,
-     "gk": 8,
-     "sg": 10,
      "poin": 15,
      "form": [],
      "grup": null
@@ -7229,56 +7036,56 @@
     {
      "posisi": 4,
      "tim": "fd-7397",
-     "main": 5,
+     "main": 6,
      "menang": 4,
-     "seri": 0,
+     "seri": 1,
      "kalah": 1,
      "gm": 20,
      "gk": 6,
      "sg": 14,
-     "poin": 12,
+     "poin": 13,
      "form": [],
      "grup": null
     },
     {
      "posisi": 5,
-     "tim": "fd-64",
-     "main": 5,
+     "tim": "fd-90",
+     "main": 6,
      "menang": 4,
-     "seri": 0,
+     "seri": 1,
      "kalah": 1,
-     "gm": 17,
-     "gk": 10,
-     "sg": 7,
-     "poin": 12,
+     "gm": 10,
+     "gk": 6,
+     "sg": 4,
+     "poin": 13,
      "form": [],
      "grup": null
     },
     {
      "posisi": 6,
-     "tim": "fd-90",
-     "main": 5,
+     "tim": "fd-4",
+     "main": 6,
      "menang": 4,
-     "seri": 0,
+     "seri": 1,
      "kalah": 1,
      "gm": 10,
-     "gk": 6,
-     "sg": 4,
-     "poin": 12,
+     "gk": 7,
+     "sg": 3,
+     "poin": 13,
      "form": [],
      "grup": null
     },
     {
      "posisi": 7,
-     "tim": "fd-57",
-     "main": 5,
-     "menang": 3,
-     "seri": 2,
-     "kalah": 0,
-     "gm": 9,
-     "gk": 4,
-     "sg": 5,
-     "poin": 11,
+     "tim": "fd-64",
+     "main": 6,
+     "menang": 4,
+     "seri": 0,
+     "kalah": 2,
+     "gm": 18,
+     "gk": 12,
+     "sg": 6,
+     "poin": 12,
      "form": [],
      "grup": null
     },
@@ -7298,6 +7105,20 @@
     },
     {
      "posisi": 9,
+     "tim": "fd-57",
+     "main": 6,
+     "menang": 3,
+     "seri": 2,
+     "kalah": 1,
+     "gm": 11,
+     "gk": 8,
+     "sg": 3,
+     "poin": 11,
+     "form": [],
+     "grup": null
+    },
+    {
+     "posisi": 10,
      "tim": "fd-58",
      "main": 6,
      "menang": 3,
@@ -7311,7 +7132,7 @@
      "grup": null
     },
     {
-     "posisi": 10,
+     "posisi": 11,
      "tim": "fd-65",
      "main": 6,
      "menang": 3,
@@ -7320,20 +7141,6 @@
      "gm": 15,
      "gk": 11,
      "sg": 4,
-     "poin": 10,
-     "form": [],
-     "grup": null
-    },
-    {
-     "posisi": 11,
-     "tim": "fd-4",
-     "main": 5,
-     "menang": 3,
-     "seri": 1,
-     "kalah": 1,
-     "gm": 8,
-     "gk": 6,
-     "sg": 2,
      "poin": 10,
      "form": [],
      "grup": null
@@ -7355,19 +7162,33 @@
     {
      "posisi": 13,
      "tim": "fd-108",
-     "main": 5,
+     "main": 6,
      "menang": 3,
      "seri": 0,
-     "kalah": 2,
-     "gm": 10,
-     "gk": 6,
-     "sg": 4,
+     "kalah": 3,
+     "gm": 11,
+     "gk": 8,
+     "sg": 3,
      "poin": 9,
      "form": [],
      "grup": null
     },
     {
      "posisi": 14,
+     "tim": "fd-503",
+     "main": 6,
+     "menang": 3,
+     "seri": 0,
+     "kalah": 3,
+     "gm": 9,
+     "gk": 8,
+     "sg": 1,
+     "poin": 9,
+     "form": [],
+     "grup": null
+    },
+    {
+     "posisi": 15,
      "tim": "fd-851",
      "main": 6,
      "menang": 3,
@@ -7381,7 +7202,7 @@
      "grup": null
     },
     {
-     "posisi": 15,
+     "posisi": 16,
      "tim": "fd-94",
      "main": 6,
      "menang": 3,
@@ -7395,7 +7216,21 @@
      "grup": null
     },
     {
-     "posisi": 16,
+     "posisi": 17,
+     "tim": "fd-613",
+     "main": 6,
+     "menang": 2,
+     "seri": 3,
+     "kalah": 1,
+     "gm": 9,
+     "gk": 13,
+     "sg": -4,
+     "poin": 9,
+     "form": [],
+     "grup": null
+    },
+    {
+     "posisi": 18,
      "tim": "fd-5",
      "main": 6,
      "menang": 2,
@@ -7409,7 +7244,21 @@
      "grup": null
     },
     {
-     "posisi": 17,
+     "posisi": 19,
+     "tim": "fd-78",
+     "main": 6,
+     "menang": 2,
+     "seri": 2,
+     "kalah": 2,
+     "gm": 7,
+     "gk": 6,
+     "sg": 1,
+     "poin": 8,
+     "form": [],
+     "grup": null
+    },
+    {
+     "posisi": 20,
      "tim": "fd-66",
      "main": 6,
      "menang": 2,
@@ -7423,49 +7272,49 @@
      "grup": null
     },
     {
-     "posisi": 18,
-     "tim": "fd-613",
-     "main": 5,
-     "menang": 2,
-     "seri": 2,
-     "kalah": 1,
-     "gm": 7,
-     "gk": 11,
-     "sg": -4,
-     "poin": 8,
-     "form": [],
-     "grup": null
-    },
-    {
-     "posisi": 19,
-     "tim": "fd-10",
-     "main": 5,
-     "menang": 2,
-     "seri": 1,
-     "kalah": 2,
-     "gm": 7,
-     "gk": 6,
-     "sg": 1,
-     "poin": 7,
-     "form": [],
-     "grup": null
-    },
-    {
-     "posisi": 20,
-     "tim": "fd-78",
-     "main": 5,
-     "menang": 2,
-     "seri": 1,
-     "kalah": 2,
-     "gm": 6,
-     "gk": 5,
-     "sg": 1,
-     "poin": 7,
-     "form": [],
-     "grup": null
-    },
-    {
      "posisi": 21,
+     "tim": "fd-1887",
+     "main": 6,
+     "menang": 2,
+     "seri": 1,
+     "kalah": 3,
+     "gm": 7,
+     "gk": 5,
+     "sg": 2,
+     "poin": 7,
+     "form": [],
+     "grup": null
+    },
+    {
+     "posisi": 22,
+     "tim": "fd-2016",
+     "main": 6,
+     "menang": 2,
+     "seri": 1,
+     "kalah": 3,
+     "gm": 12,
+     "gk": 12,
+     "sg": 0,
+     "poin": 7,
+     "form": [],
+     "grup": null
+    },
+    {
+     "posisi": 23,
+     "tim": "fd-10",
+     "main": 6,
+     "menang": 2,
+     "seri": 1,
+     "kalah": 3,
+     "gm": 7,
+     "gk": 7,
+     "sg": 0,
+     "poin": 7,
+     "form": [],
+     "grup": null
+    },
+    {
+     "posisi": 24,
      "tim": "fd-5720",
      "main": 6,
      "menang": 2,
@@ -7479,7 +7328,7 @@
      "grup": null
     },
     {
-     "posisi": 22,
+     "posisi": 25,
      "tim": "fd-113",
      "main": 6,
      "menang": 2,
@@ -7493,7 +7342,7 @@
      "grup": null
     },
     {
-     "posisi": 23,
+     "posisi": 26,
      "tim": "fd-721",
      "main": 6,
      "menang": 2,
@@ -7507,21 +7356,35 @@
      "grup": null
     },
     {
-     "posisi": 24,
-     "tim": "fd-5721",
-     "main": 5,
+     "posisi": 27,
+     "tim": "fd-521",
+     "main": 6,
      "menang": 2,
      "seri": 1,
-     "kalah": 2,
-     "gm": 5,
-     "gk": 9,
+     "kalah": 3,
+     "gm": 7,
+     "gk": 11,
      "sg": -4,
      "poin": 7,
      "form": [],
      "grup": null
     },
     {
-     "posisi": 25,
+     "posisi": 28,
+     "tim": "fd-5721",
+     "main": 6,
+     "menang": 2,
+     "seri": 1,
+     "kalah": 3,
+     "gm": 5,
+     "gk": 13,
+     "sg": -8,
+     "poin": 7,
+     "form": [],
+     "grup": null
+    },
+    {
+     "posisi": 29,
      "tim": "fd-100",
      "main": 6,
      "menang": 1,
@@ -7535,49 +7398,35 @@
      "grup": null
     },
     {
-     "posisi": 26,
-     "tim": "fd-2016",
-     "main": 5,
+     "posisi": 30,
+     "tim": "fd-546",
+     "main": 6,
      "menang": 2,
      "seri": 0,
-     "kalah": 3,
-     "gm": 10,
-     "gk": 10,
-     "sg": 0,
+     "kalah": 4,
+     "gm": 9,
+     "gk": 19,
+     "sg": -10,
      "poin": 6,
      "form": [],
      "grup": null
     },
     {
-     "posisi": 27,
-     "tim": "fd-503",
-     "main": 5,
-     "menang": 2,
-     "seri": 0,
-     "kalah": 3,
-     "gm": 7,
-     "gk": 7,
-     "sg": 0,
-     "poin": 6,
-     "form": [],
-     "grup": null
-    },
-    {
-     "posisi": 28,
-     "tim": "fd-1887",
-     "main": 5,
+     "posisi": 31,
+     "tim": "fd-674",
+     "main": 6,
      "menang": 1,
-     "seri": 1,
+     "seri": 2,
      "kalah": 3,
-     "gm": 4,
-     "gk": 5,
-     "sg": -1,
-     "poin": 4,
+     "gm": 5,
+     "gk": 10,
+     "sg": -5,
+     "poin": 5,
      "form": [],
      "grup": null
     },
     {
-     "posisi": 29,
+     "posisi": 32,
      "tim": "fd-930",
      "main": 6,
      "menang": 1,
@@ -7591,35 +7440,7 @@
      "grup": null
     },
     {
-     "posisi": 30,
-     "tim": "fd-521",
-     "main": 5,
-     "menang": 1,
-     "seri": 1,
-     "kalah": 3,
-     "gm": 6,
-     "gk": 11,
-     "sg": -5,
-     "poin": 4,
-     "form": [],
-     "grup": null
-    },
-    {
-     "posisi": 31,
-     "tim": "fd-674",
-     "main": 5,
-     "menang": 1,
-     "seri": 1,
-     "kalah": 3,
-     "gm": 4,
-     "gk": 9,
-     "sg": -5,
-     "poin": 4,
-     "form": [],
-     "grup": null
-    },
-    {
-     "posisi": 32,
+     "posisi": 33,
      "tim": "fd-1899",
      "main": 6,
      "menang": 1,
@@ -7633,7 +7454,7 @@
      "grup": null
     },
     {
-     "posisi": 33,
+     "posisi": 34,
      "tim": "fd-675",
      "main": 6,
      "menang": 1,
@@ -7647,7 +7468,7 @@
      "grup": null
     },
     {
-     "posisi": 34,
+     "posisi": 35,
      "tim": "fd-10233",
      "main": 6,
      "menang": 1,
@@ -7661,29 +7482,15 @@
      "grup": null
     },
     {
-     "posisi": 35,
-     "tim": "fd-546",
-     "main": 5,
-     "menang": 1,
-     "seri": 0,
-     "kalah": 4,
-     "gm": 5,
-     "gk": 19,
-     "sg": -14,
-     "poin": 3,
-     "form": [],
-     "grup": null
-    },
-    {
      "posisi": 36,
      "tim": "fd-7509",
-     "main": 5,
+     "main": 6,
      "menang": 0,
      "seri": 0,
-     "kalah": 5,
+     "kalah": 6,
      "gm": 1,
-     "gk": 19,
-     "sg": -18,
+     "gk": 22,
+     "sg": -21,
      "poin": 0,
      "form": [],
      "grup": null
@@ -8324,10 +8131,13 @@
      "id": "fd-575422",
      "waktu": "2026-12-09T17:45:00Z",
      "jam_pasti": true,
-     "status": "jadwal",
+     "status": "selesai",
      "kandang": "fd-90",
      "tamu": "fd-7397",
-     "skor": null,
+     "skor": [
+      0,
+      0
+     ],
      "stadion": "",
      "pekan": 6
     },
@@ -8335,10 +8145,13 @@
      "id": "fd-575423",
      "waktu": "2026-12-09T17:45:00Z",
      "jam_pasti": true,
-     "status": "jadwal",
+     "status": "selesai",
      "kandang": "fd-7509",
      "tamu": "fd-1887",
-     "skor": null,
+     "skor": [
+      0,
+      3
+     ],
      "stadion": "",
      "pekan": 6
     },
@@ -8346,10 +8159,13 @@
      "id": "fd-575280",
      "waktu": "2026-12-09T20:00:00Z",
      "jam_pasti": true,
-     "status": "jadwal",
+     "status": "selesai",
      "kandang": "fd-57",
      "tamu": "fd-86",
-     "skor": null,
+     "skor": [
+      2,
+      4
+     ],
      "stadion": "",
      "pekan": 6
     },
@@ -8357,10 +8173,13 @@
      "id": "fd-575286",
      "waktu": "2026-12-09T20:00:00Z",
      "jam_pasti": true,
-     "status": "jadwal",
+     "status": "selesai",
      "kandang": "fd-4",
      "tamu": "fd-108",
-     "skor": null,
+     "skor": [
+      2,
+      1
+     ],
      "stadion": "",
      "pekan": 6
     },
@@ -8368,10 +8187,13 @@
      "id": "fd-575290",
      "waktu": "2026-12-09T20:00:00Z",
      "jam_pasti": true,
-     "status": "jadwal",
+     "status": "selesai",
      "kandang": "fd-674",
      "tamu": "fd-78",
-     "skor": null,
+     "skor": [
+      1,
+      1
+     ],
      "stadion": "",
      "pekan": 6
     },
@@ -8379,10 +8201,13 @@
      "id": "fd-575295",
      "waktu": "2026-12-09T20:00:00Z",
      "jam_pasti": true,
-     "status": "jadwal",
+     "status": "selesai",
      "kandang": "fd-64",
      "tamu": "fd-503",
-     "skor": null,
+     "skor": [
+      1,
+      2
+     ],
      "stadion": "",
      "pekan": 6
     },
@@ -8390,10 +8215,13 @@
      "id": "fd-575315",
      "waktu": "2026-12-09T20:00:00Z",
      "jam_pasti": true,
-     "status": "jadwal",
+     "status": "selesai",
      "kandang": "fd-546",
      "tamu": "fd-5721",
-     "skor": null,
+     "skor": [
+      4,
+      0
+     ],
      "stadion": "",
      "pekan": 6
     },
@@ -8401,10 +8229,13 @@
      "id": "fd-575317",
      "waktu": "2026-12-09T20:00:00Z",
      "jam_pasti": true,
-     "status": "jadwal",
+     "status": "selesai",
      "kandang": "fd-2016",
      "tamu": "fd-613",
-     "skor": null,
+     "skor": [
+      2,
+      2
+     ],
      "stadion": "",
      "pekan": 6
     },
@@ -8412,10 +8243,13 @@
      "id": "fd-575322",
      "waktu": "2026-12-09T20:00:00Z",
      "jam_pasti": true,
-     "status": "jadwal",
+     "status": "selesai",
      "kandang": "fd-10",
      "tamu": "fd-521",
-     "skor": null,
+     "skor": [
+      0,
+      1
+     ],
      "stadion": "",
      "pekan": 6
     }
