@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-11T09:36:11Z",
+ "diperbarui": "2026-12-12T02:47:17Z",
  "kompetisi": [
   {
    "slug": "liga-indonesia",
@@ -2976,14 +2976,14 @@
     {
      "posisi": 5,
      "tim": "fd-559",
-     "main": 15,
+     "main": 16,
      "menang": 7,
-     "seri": 4,
+     "seri": 5,
      "kalah": 4,
      "gm": 28,
      "gk": 23,
      "sg": 5,
-     "poin": 25,
+     "poin": 26,
      "form": [],
      "grup": null
     },
@@ -3172,14 +3172,14 @@
     {
      "posisi": 19,
      "tim": "fd-285",
-     "main": 15,
+     "main": 16,
      "menang": 2,
-     "seri": 5,
+     "seri": 6,
      "kalah": 8,
      "gm": 17,
      "gk": 26,
      "sg": -9,
-     "poin": 11,
+     "poin": 12,
      "form": [],
      "grup": null
     },
@@ -4463,14 +4463,14 @@
     {
      "posisi": 6,
      "tim": "fd-470",
-     "main": 14,
-     "menang": 7,
+     "main": 15,
+     "menang": 8,
      "seri": 3,
      "kalah": 4,
-     "gm": 32,
-     "gk": 24,
-     "sg": 8,
-     "poin": 24,
+     "gm": 35,
+     "gk": 26,
+     "sg": 9,
+     "poin": 27,
      "form": [],
      "grup": null
     },
@@ -4645,13 +4645,13 @@
     {
      "posisi": 19,
      "tim": "fd-115",
-     "main": 14,
+     "main": 15,
      "menang": 2,
      "seri": 3,
-     "kalah": 9,
-     "gm": 14,
-     "gk": 30,
-     "sg": -16,
+     "kalah": 10,
+     "gm": 16,
+     "gk": 33,
+     "sg": -17,
      "poin": 9,
      "form": [],
      "grup": null
@@ -4672,48 +4672,6 @@
     }
    ],
    "laga": [
-    {
-     "id": "fd-558556",
-     "waktu": "2026-10-27T17:30:00Z",
-     "jam_pasti": true,
-     "status": "selesai",
-     "kandang": "fd-471",
-     "tamu": "fd-110",
-     "skor": [
-      2,
-      6
-     ],
-     "stadion": "",
-     "pekan": 9
-    },
-    {
-     "id": "fd-558555",
-     "waktu": "2026-10-27T19:45:00Z",
-     "jam_pasti": true,
-     "status": "selesai",
-     "kandang": "fd-100",
-     "tamu": "fd-104",
-     "skor": [
-      4,
-      2
-     ],
-     "stadion": "",
-     "pekan": 9
-    },
-    {
-     "id": "fd-558557",
-     "waktu": "2026-10-27T19:45:00Z",
-     "jam_pasti": true,
-     "status": "selesai",
-     "kandang": "fd-586",
-     "tamu": "fd-7397",
-     "skor": [
-      1,
-      3
-     ],
-     "stadion": "",
-     "pekan": 9
-    },
     {
      "id": "fd-558549",
      "waktu": "2026-10-28T17:30:00Z",
@@ -5984,6 +5942,61 @@
      "skor": null,
      "stadion": "",
      "pekan": 19
+    },
+    {
+     "id": "fd-558457",
+     "waktu": "2027-01-10T11:30:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-7397",
+     "tamu": "fd-110",
+     "skor": null,
+     "stadion": "",
+     "pekan": 19
+    },
+    {
+     "id": "fd-558449",
+     "waktu": "2027-01-10T14:00:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-99",
+     "tamu": "fd-5890",
+     "skor": null,
+     "stadion": "",
+     "pekan": 19
+    },
+    {
+     "id": "fd-558454",
+     "waktu": "2027-01-10T14:00:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-112",
+     "tamu": "fd-454",
+     "skor": null,
+     "stadion": "",
+     "pekan": 19
+    },
+    {
+     "id": "fd-558451",
+     "waktu": "2027-01-10T17:00:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-586",
+     "tamu": "fd-102",
+     "skor": null,
+     "stadion": "",
+     "pekan": 19
+    },
+    {
+     "id": "fd-558453",
+     "waktu": "2027-01-10T19:45:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-108",
+     "tamu": "fd-109",
+     "skor": null,
+     "stadion": "",
+     "pekan": 19
     }
    ]
   },
@@ -6137,13 +6150,13 @@
     {
      "posisi": 11,
      "tim": "fd-7",
-     "main": 12,
+     "main": 13,
      "menang": 5,
      "seri": 1,
-     "kalah": 6,
-     "gm": 12,
-     "gk": 25,
-     "sg": -13,
+     "kalah": 7,
+     "gm": 13,
+     "gk": 28,
+     "sg": -15,
      "poin": 16,
      "form": [],
      "grup": null
@@ -6207,14 +6220,14 @@
     {
      "posisi": 16,
      "tim": "fd-6",
-     "main": 12,
-     "menang": 1,
+     "main": 13,
+     "menang": 2,
      "seri": 4,
      "kalah": 7,
-     "gm": 6,
-     "gk": 20,
-     "sg": -14,
-     "poin": 7,
+     "gm": 9,
+     "gk": 21,
+     "sg": -12,
+     "poin": 10,
      "form": [],
      "grup": null
     },
@@ -7149,6 +7162,28 @@
      "status": "jadwal",
      "kandang": "fd-18",
      "tamu": "fd-5",
+     "skor": null,
+     "stadion": "",
+     "pekan": 15
+    },
+    {
+     "id": "fd-565909",
+     "waktu": "2027-01-10T14:30:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-12",
+     "tamu": "fd-28",
+     "skor": null,
+     "stadion": "",
+     "pekan": 15
+    },
+    {
+     "id": "fd-565903",
+     "waktu": "2027-01-10T16:30:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-7",
+     "tamu": "fd-3",
      "skor": null,
      "stadion": "",
      "pekan": 15
