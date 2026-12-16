@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-15T15:54:16Z",
+ "diperbarui": "2026-12-16T09:00:15Z",
  "kompetisi": [
   {
    "slug": "liga-indonesia",
@@ -1409,34 +1409,6 @@
    ],
    "laga": [
     {
-     "id": "fd-560627",
-     "waktu": "2026-10-31T17:30:00Z",
-     "jam_pasti": true,
-     "status": "selesai",
-     "kandang": "fd-73",
-     "tamu": "fd-354",
-     "skor": [
-      2,
-      0
-     ],
-     "stadion": "",
-     "pekan": 9
-    },
-    {
-     "id": "fd-560628",
-     "waktu": "2026-10-31T20:00:00Z",
-     "jam_pasti": true,
-     "status": "selesai",
-     "kandang": "fd-58",
-     "tamu": "fd-63",
-     "skor": [
-      1,
-      1
-     ],
-     "stadion": "",
-     "pekan": 9
-    },
-    {
      "id": "fd-560631",
      "waktu": "2026-11-01T16:30:00Z",
      "jam_pasti": true,
@@ -2294,10 +2266,13 @@
      "id": "fd-560684",
      "waktu": "2026-12-14T20:00:00Z",
      "jam_pasti": true,
-     "status": "jadwal",
+     "status": "selesai",
      "kandang": "fd-322",
      "tamu": "fd-73",
-     "skor": null,
+     "skor": [
+      2,
+      0
+     ],
      "stadion": "",
      "pekan": 15
     },
@@ -3142,34 +3117,6 @@
     }
    ],
    "laga": [
-    {
-     "id": "fd-564736",
-     "waktu": "2026-10-31T17:30:00Z",
-     "jam_pasti": true,
-     "status": "selesai",
-     "kandang": "fd-90",
-     "tamu": "fd-84",
-     "skor": [
-      2,
-      1
-     ],
-     "stadion": "",
-     "pekan": 11
-    },
-    {
-     "id": "fd-564732",
-     "waktu": "2026-10-31T20:00:00Z",
-     "jam_pasti": true,
-     "status": "selesai",
-     "kandang": "fd-81",
-     "tamu": "fd-263",
-     "skor": [
-      6,
-      1
-     ],
-     "stadion": "",
-     "pekan": 11
-    },
     {
      "id": "fd-564733",
      "waktu": "2026-11-01T13:00:00Z",
@@ -4604,34 +4551,6 @@
    ],
    "laga": [
     {
-     "id": "fd-558542",
-     "waktu": "2026-10-31T17:00:00Z",
-     "jam_pasti": true,
-     "status": "selesai",
-     "kandang": "fd-115",
-     "tamu": "fd-100",
-     "skor": [
-      2,
-      5
-     ],
-     "stadion": "",
-     "pekan": 10
-    },
-    {
-     "id": "fd-558548",
-     "waktu": "2026-10-31T19:45:00Z",
-     "jam_pasti": true,
-     "status": "selesai",
-     "kandang": "fd-98",
-     "tamu": "fd-108",
-     "skor": [
-      3,
-      1
-     ],
-     "stadion": "",
-     "pekan": 10
-    },
-    {
      "id": "fd-558543",
      "waktu": "2026-11-01T11:30:00Z",
      "jam_pasti": true,
@@ -5405,10 +5324,13 @@
      "id": "fd-558497",
      "waktu": "2026-12-14T17:30:00Z",
      "jam_pasti": true,
-     "status": "jadwal",
+     "status": "selesai",
      "kandang": "fd-102",
      "tamu": "fd-107",
-     "skor": null,
+     "skor": [
+      3,
+      0
+     ],
      "stadion": "",
      "pekan": 15
     },
@@ -5416,10 +5338,13 @@
      "id": "fd-558496",
      "waktu": "2026-12-14T19:45:00Z",
      "jam_pasti": true,
-     "status": "jadwal",
+     "status": "selesai",
      "kandang": "fd-109",
      "tamu": "fd-5911",
-     "skor": null,
+     "skor": [
+      1,
+      2
+     ],
      "stadion": "",
      "pekan": 15
     },
@@ -6126,20 +6051,6 @@
     }
    ],
    "laga": [
-    {
-     "id": "fd-565845",
-     "waktu": "2026-10-31T17:30:00Z",
-     "jam_pasti": true,
-     "status": "selesai",
-     "kandang": "fd-5",
-     "tamu": "fd-4",
-     "skor": [
-      2,
-      2
-     ],
-     "stadion": "",
-     "pekan": 8
-    },
     {
      "id": "fd-565841",
      "waktu": "2026-11-01T14:30:00Z",
@@ -7080,6 +6991,17 @@
      "status": "jadwal",
      "kandang": "fd-5",
      "tamu": "fd-3",
+     "skor": null,
+     "stadion": "",
+     "pekan": 16
+    },
+    {
+     "id": "fd-565913",
+     "waktu": "2027-01-14T19:30:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-6",
+     "tamu": "fd-12",
      "skor": null,
      "stadion": "",
      "pekan": 16
