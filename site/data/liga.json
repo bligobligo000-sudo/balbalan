@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-17T17:55:46Z",
+ "diperbarui": "2026-12-17T22:00:46Z",
  "kompetisi": [
   {
    "slug": "liga-indonesia",
@@ -1417,20 +1417,6 @@
     }
    ],
    "laga": [
-    {
-     "id": "fd-560622",
-     "waktu": "2026-11-02T20:00:00Z",
-     "jam_pasti": true,
-     "status": "selesai",
-     "kandang": "fd-67",
-     "tamu": "fd-62",
-     "skor": [
-      0,
-      1
-     ],
-     "stadion": "",
-     "pekan": 9
-    },
     {
      "id": "fd-560634",
      "waktu": "2026-11-06T20:00:00Z",
@@ -3190,20 +3176,6 @@
    ],
    "laga": [
     {
-     "id": "fd-564731",
-     "waktu": "2026-11-02T20:00:00Z",
-     "jam_pasti": true,
-     "status": "selesai",
-     "kandang": "fd-560",
-     "tamu": "fd-79",
-     "skor": [
-      2,
-      1
-     ],
-     "stadion": "",
-     "pekan": 11
-    },
-    {
      "id": "fd-564740",
      "waktu": "2026-11-06T20:00:00Z",
      "jam_pasti": true,
@@ -4567,20 +4539,6 @@
    ],
    "laga": [
     {
-     "id": "fd-558545",
-     "waktu": "2026-11-02T19:45:00Z",
-     "jam_pasti": true,
-     "status": "selesai",
-     "kandang": "fd-102",
-     "tamu": "fd-112",
-     "skor": [
-      0,
-      3
-     ],
-     "stadion": "",
-     "pekan": 10
-    },
-    {
      "id": "fd-558537",
      "waktu": "2026-11-06T19:45:00Z",
      "jam_pasti": true,
@@ -5760,6 +5718,17 @@
      "status": "jadwal",
      "kandang": "fd-110",
      "tamu": "fd-103",
+     "skor": null,
+     "stadion": "",
+     "pekan": 20
+    },
+    {
+     "id": "fd-558445",
+     "waktu": "2027-01-16T19:45:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-113",
+     "tamu": "fd-99",
      "skor": null,
      "stadion": "",
      "pekan": 20
