@@ -1,15 +1,15 @@
 {
- "diperbarui": "2026-12-19T19:05:40Z",
+ "diperbarui": "2026-12-19T23:51:29Z",
  "sumber": [
   {
    "nama": "detikSport",
-   "ok": true,
-   "jumlah": 100
+   "ok": false,
+   "jumlah": 0
   },
   {
    "nama": "Liputan6",
    "ok": true,
-   "jumlah": 46
+   "jumlah": 45
   },
   {
    "nama": "VIVA",
@@ -24,10 +24,122 @@
   {
    "nama": "SINDOnews",
    "ok": true,
-   "jumlah": 11
+   "jumlah": 12
   }
  ],
  "berita": [
+  {
+   "judul": "Hasil Lengkap Liga Inggris: Manchester City Menang, Bayangi Arsenal di Puncak Klasemen",
+   "link": "https://sports.sindonews.com/read/1785327/11/hasil-lengkap-liga-inggris-manchester-city-menang-bayangi-arsenal-di-puncak-klasemen-1797721945",
+   "sumber": "SINDOnews",
+   "waktu": "2026-12-19T23:23:55Z",
+   "ringkasan": "Manchester City menjaga persaingan dalam perebutan posisi teratas klasemen Liga Inggris 2026/2027.",
+   "gambar": "https://pict.sindonews.com/dyn/850/pena/news/2026/12/20/11/1785327/hasil-lengkap-liga-inggris-manchester-city-menang-bayangi-arsenal-di-puncak-klasemen-fry.jpg",
+   "id": "5cbacba1e883",
+   "kategori": [
+    "Liga Inggris"
+   ],
+   "gambar_besar": "https://pict.sindonews.com/dyn/850/pena/news/2026/12/20/11/1785327/hasil-lengkap-liga-inggris-manchester-city-menang-bayangi-arsenal-di-puncak-klasemen-fry.jpg",
+   "penulis": null
+  },
+  {
+   "judul": "Lazio Menggila di Liga Italia, Rekor 42 Poin Jadi Sinyal Kuat Menuju Scudetto",
+   "link": "https://www.inews.id/sport/soccer/lazio-menggila-di-liga-italia-rekor-42-poin-jadi-sinyal-kuat-menuju-scudetto",
+   "sumber": "iNews",
+   "waktu": "2026-12-19T23:00:00Z",
+   "ringkasan": "Lazio mengalahkan Frosinone 6-2 dan mengoleksi 42 poin dari 16 laga Serie A.",
+   "gambar": "https://img.inews.id/media/600/files/inews_new/2026/12/19/lazio.jpg",
+   "id": "3decc297e946",
+   "kategori": [
+    "Liga Italia"
+   ],
+   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/12/19/lazio.jpg",
+   "penulis": "Reynaldi Hermawan"
+  },
+  {
+   "judul": "Juventus Rusak Rekor Sempurna Roma di Kandang",
+   "link": "https://www.liputan6.com/bola/read/8357257/juventus-rusak-rekor-sempurna-roma-di-kandang",
+   "sumber": "Liputan6",
+   "waktu": "2026-12-19T22:55:02Z",
+   "ringkasan": "Juventus menjadi tim pertama yang bisa menang di kandang Roma pada Liga Italia di tahun 2026 ini.",
+   "gambar": "https://cdn1-production-images-kly.akamaized.net/xG8hDqlSnKCmpNmqSmMKzisrRYw=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9422933/original/039390500_1797720918-AP26353739609623.jpg",
+   "id": "897e99499edc",
+   "kategori": [
+    "Liga Italia"
+   ],
+   "gambar_besar": "https://cdn1-production-images-kly.akamaized.net/vRsSfseddk6m8iVYCar7HiQfgBk=/0x72:1024x649/1200x675/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9422933/original/039390500_1797720918-AP26353739609623.jpg",
+   "penulis": null
+  },
+  {
+   "judul": "Infografis: Arsenal vs Manchester United Masih Bergengsi?",
+   "link": "https://www.liputan6.com/bola/read/8356860/infografis-arsenal-vs-manchester-united-masih-bergengsi",
+   "sumber": "Liputan6",
+   "waktu": "2026-12-19T22:30:00Z",
+   "ringkasan": "Arsenal vs Manchester United mempertemukan dua tim yang berada di sisi berbeda klasemen Liga Inggris.",
+   "gambar": "https://cdn1-production-images-kly.akamaized.net/QQ58AHla0xXxz3C5cWTbQUlM-Uc=/0x327:5810x3602/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/5483304/original/026386700_1769361896-AP26025604357780.jpg",
+   "id": "950e715663e2",
+   "kategori": [
+    "Liga Inggris"
+   ],
+   "gambar_besar": "https://cdn1-production-images-kly.akamaized.net/zSiKSSQy-BbOV27ySTM6uAO40O8=/0x327:5810x3602/1200x675/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/5483304/original/026386700_1769361896-AP26025604357780.jpg",
+   "penulis": null
+  },
+  {
+   "judul": "Baru Lawan JDT, Persib Sudah Ditunggu Arema, Marc Klok: Itu Normal bagi Kami",
+   "link": "https://www.viva.co.id/bola/1951677-baru-lawan-jdt-persib-sudah-ditunggu-arema-marc-klok-itu-normal-bagi-kami",
+   "sumber": "VIVA",
+   "waktu": "2026-12-19T22:30:00Z",
+   "ringkasan": "Marc Klok menyebut jadwal padat Persib sudah menjadi hal normal. Baru menghadapi JDT, Maung Bandung kini membidik tiga poin saat bertandang ke markas Arema FC.",
+   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/05/20/6a0d8bbb2f4e4-pemain-persib-bandung-marc-klok_gemini_665_374.jpg",
+   "id": "468d83a7bd7a",
+   "kategori": [
+    "Liga Indonesia"
+   ],
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/05/20/6a0d8bbb2f4e4-pemain-persib-bandung-marc-klok_gemini_1265_711.jpg",
+   "penulis": "Surya Aditiya"
+  },
+  {
+   "judul": "Dua Gol Cody Gakpo Antar Liverpool Tekuk Tottenham Hotspur 2-1",
+   "link": "https://www.viva.co.id/bola/1951695-dua-gol-cody-gakpo-antar-liverpool-tekuk-tottenham-hotspur-2-1",
+   "sumber": "VIVA",
+   "waktu": "2026-12-19T22:18:19Z",
+   "ringkasan": "Dua gol Cody Gakpo menjadi penentu kemenangan Liverpool saat taklukan Tottenham Hotspur dalam laga Liga Inggris yang berkesudahan 2-1 di Stadion Anfield",
+   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2023/02/10/63e5f0484d531-striker-liverpool-cody-gakpo_665_374.jpg",
+   "id": "33056af99ca1",
+   "kategori": [
+    "Liga Inggris"
+   ],
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2023/02/10/63e5f0484d531-striker-liverpool-cody-gakpo_1265_711.jpg",
+   "penulis": "Bajo Winarno"
+  },
+  {
+   "judul": "Jadwal Siaran Langsung Arema FC Vs Persib di Super League Hari Ini, Kick Off Jam Berapa?",
+   "link": "https://www.inews.id/sport/soccer/jadwal-siaran-langsung-arema-fc-vs-persib-di-super-league-hari-ini-kick-off-jam-berapa",
+   "sumber": "iNews",
+   "waktu": "2026-12-19T22:00:00Z",
+   "ringkasan": "Jadwal Arema FC vs Persib Bandung pekan ke-15 Super League 2026-2027",
+   "gambar": "https://img.inews.id/media/600/files/inews_new/2026/11/25/persib.jpg",
+   "id": "27f0206a0fb8",
+   "kategori": [
+    "Liga Indonesia"
+   ],
+   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/11/25/persib.jpg",
+   "penulis": "Reynaldi Hermawan"
+  },
+  {
+   "judul": "Cetak Dua Gol, Erling Haaland Bintang Kemenangan Manchester City Saat Taklukkan Hull City",
+   "link": "https://www.viva.co.id/bola/1951694-cetak-dua-gol-erling-haaland-bintang-kemenangan-manchester-city-saat-taklukkan-hull-city",
+   "sumber": "VIVA",
+   "waktu": "2026-12-19T21:56:39Z",
+   "ringkasan": "Setelah mencetak dua gol, Erling Haaland menjadi bintang kemenangan The Citizens saat Manchester City menang tipis 2-1 atas Hull City di Etihad Stadium.",
+   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/03/6b10e9d40ab51-erling-haaland_gemini_665_374.jpg",
+   "id": "78387ba916d8",
+   "kategori": [
+    "Liga Inggris"
+   ],
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/03/6b10e9d40ab51-erling-haaland_gemini_1265_711.jpg",
+   "penulis": "Bajo Winarno"
+  },
   {
    "judul": "Gakpo Bawa Liverpool Ungguli Spurs di Babak Pertama",
    "link": "https://sport.detik.com/sepakbola/liga-inggris/d-8805634/gakpo-bawa-liverpool-ungguli-spurs-di-babak-pertama",
@@ -49,12 +161,12 @@
    "waktu": "2026-12-19T17:16:00Z",
    "ringkasan": "Marc Klok menyoroti jadwal padat Persib Bandung yang telah memainkan 32 pertandingan dalam lima bulan. Dia menilai tidak ada klub lain yang menjalani agenda serupa.",
    "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/09/06/6a9d075e0a31c-pemain-persib-bandung-marc-klok_gemini_665_374.jpg",
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/09/06/6a9d075e0a31c-pemain-persib-bandung-marc-klok_gemini_1265_711.jpg",
+   "penulis": "Surya Aditiya",
    "id": "f51674c7c552",
    "kategori": [
     "Liga Indonesia"
-   ],
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/09/06/6a9d075e0a31c-pemain-persib-bandung-marc-klok_gemini_1265_711.jpg",
-   "penulis": "Surya Aditiya"
+   ]
   },
   {
    "judul": "Infografis: Statistik Gila Erling Haaland di Manchester City",
@@ -63,12 +175,12 @@
    "waktu": "2026-12-19T17:13:42Z",
    "ringkasan": "Erling Haaland baru saja memborong gol kemenangan Manchester City atas Hull City.",
    "gambar": "https://cdn0-production-images-kly.akamaized.net/JYAy6hWWC-jYyI--hb8LDuCv_wo=/0x0:4583x2583/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9331675/original/069290400_1787558288-000_C6BR33V.jpg",
+   "gambar_besar": "https://cdn0-production-images-kly.akamaized.net/LQUE_M5TwQ-_3qKHX0PptV6mMXU=/0x0:4583x2583/1200x675/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9331675/original/069290400_1787558288-000_C6BR33V.jpg",
+   "penulis": null,
    "id": "80d0c2377cc6",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": "https://cdn0-production-images-kly.akamaized.net/LQUE_M5TwQ-_3qKHX0PptV6mMXU=/0x0:4583x2583/1200x675/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9331675/original/069290400_1787558288-000_C6BR33V.jpg",
-   "penulis": null
+   ]
   },
   {
    "judul": "Sumbang Assist, Segini Rating Jay Idzes usai Sassuolo Gilas Parma 4-1 di Serie A",
@@ -77,13 +189,13 @@
    "waktu": "2026-12-19T17:06:00Z",
    "ringkasan": "Jay Idzes tampil impresif saat Sassuolo menggilas Parma 4-1. Selain solid di lini pertahanan, bek Timnas Indonesia itu juga menyumbang assist untuk gol Kristian Thorstved",
    "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/08/6b176d37131ec-bek-sassuolo-jay-idzes_gemini_665_374.jpg",
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/08/6b176d37131ec-bek-sassuolo-jay-idzes_gemini_1265_711.jpg",
+   "penulis": "Surya Aditiya",
    "id": "d5ae068fc8c8",
    "kategori": [
     "Timnas",
     "Liga Italia"
-   ],
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/08/6b176d37131ec-bek-sassuolo-jay-idzes_gemini_1265_711.jpg",
-   "penulis": "Surya Aditiya"
+   ]
   },
   {
    "judul": "Man City Vs Hull City: Dua Gol Haaland Menangkan The Citizens",
@@ -106,13 +218,13 @@
    "waktu": "2026-12-19T17:04:00Z",
    "ringkasan": "Terpopuler VIVA Bola membahas calon pelatih Timnas Indonesia U-23, Mitchell Baker yang dilirik Eropa, Emil Audero, Persib, hingga Kualifikasi Piala Dunia 2030.",
    "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/10/02/6abe98a922347-pelatih-timnas-indonesia-john-herdman-bersama-mitchell-baker-usai-mengalahkan-bangladesh-9-2-di-fifa-asean-cup-2026_gemini_665_374.jpg",
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/10/02/6abe98a922347-pelatih-timnas-indonesia-john-herdman-bersama-mitchell-baker-usai-mengalahkan-bangladesh-9-2-di-fifa-asean-cup-2026_gemini_1265_711.jpg",
+   "penulis": "Surya Aditiya",
    "id": "283ad292706c",
    "kategori": [
     "Timnas",
     "Liga Indonesia"
-   ],
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/10/02/6abe98a922347-pelatih-timnas-indonesia-john-herdman-bersama-mitchell-baker-usai-mengalahkan-bangladesh-9-2-di-fifa-asean-cup-2026_gemini_1265_711.jpg",
-   "penulis": "Surya Aditiya"
+   ]
   },
   {
    "judul": "The Jakmania Gelar Tasyakuran Milad ke-29 di Masjid Istiqlal",
@@ -149,13 +261,13 @@
    "waktu": "2026-12-19T16:00:30Z",
    "ringkasan": "Sassuolo meraih kemenangan meyakinkan saat menjamu Parma dalam lanjutan Serie A 2026/2027. Sempat tertinggal lebih dulu, tim yang diperkuat bek Timnas Indonesia Jay Idzes",
    "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/09/14/6aa7397a60135-selebrasi-pemain-sassuolo-termasuk-jay-idzes-usai-mengalahkan-juventus-3-2_gemini_665_374.jpg",
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/09/14/6aa7397a60135-selebrasi-pemain-sassuolo-termasuk-jay-idzes-usai-mengalahkan-juventus-3-2_gemini_1265_711.jpg",
+   "penulis": "Surya Aditiya",
    "id": "01252244c55b",
    "kategori": [
     "Timnas",
     "Liga Italia"
-   ],
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/09/14/6aa7397a60135-selebrasi-pemain-sassuolo-termasuk-jay-idzes-usai-mengalahkan-juventus-3-2_gemini_1265_711.jpg",
-   "penulis": "Surya Aditiya"
+   ]
   },
   {
    "judul": "Masa Depan Luciano Spalletti di Juventus Terancam, 4 Laga Berat Jadi Penentu",
@@ -164,12 +276,12 @@
    "waktu": "2026-12-19T16:00:00Z",
    "ringkasan": "Luciano Spalletti tertekan setelah Juventus terpuruk di Serie A.",
    "gambar": "https://img.inews.id/media/600/files/inews_new/2026/11/02/luciano_spalletti.jpg",
+   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/11/02/luciano_spalletti.jpg",
+   "penulis": "Reynaldi Hermawan",
    "id": "c71ccd1e1aa1",
    "kategori": [
     "Liga Italia"
-   ],
-   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/11/02/luciano_spalletti.jpg",
-   "penulis": "Reynaldi Hermawan"
+   ]
   },
   {
    "judul": "Man City Vs Hull City: The Citizens Unggul 1-0 di Babak Pertama",
@@ -192,10 +304,10 @@
    "waktu": "2026-12-19T15:40:40Z",
    "ringkasan": "Zeynep Mestan mencatat prestasi membanggakan usai dipercaya menjadi pelatih klub Turki.",
    "gambar": "https://cdn0-production-images-kly.akamaized.net/S6knEmtBmrqnI4_74mEE9LSlODI=/0x26:650x392/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9422890/original/046458700_1797692825-zeyep_2.jpg",
-   "id": "32f37d7ef8d1",
-   "kategori": [],
    "gambar_besar": "https://cdn0-production-images-kly.akamaized.net/YIeRMGMK9VbNjDEwVjY5qFtzpdg=/0x26:650x392/1200x675/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9422890/original/046458700_1797692825-zeyep_2.jpg",
-   "penulis": null
+   "penulis": null,
+   "id": "32f37d7ef8d1",
+   "kategori": []
   },
   {
    "judul": "Mikel Arteta Sebut Alasan Manchester United Tidak Bakal Degradasi",
@@ -204,12 +316,12 @@
    "waktu": "2026-12-19T15:40:27Z",
    "ringkasan": "Jelang lawan Manchester United, manajer Mikel Arteta nilai Setan Merah tetap sangat berbahaya.",
    "gambar": "https://cdn0-production-images-kly.akamaized.net/giKrLRcdDFNRhB7wuziPPTvVOOE=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9417207/original/031532100_1796948112-AP26341613560262fix.jpg",
+   "gambar_besar": "https://cdn0-production-images-kly.akamaized.net/-xVK817WD_NR9EtkyKOgTmKzEIk=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9417207/original/031532100_1796948112-AP26341613560262fix.jpg",
+   "penulis": null,
    "id": "b128e288d116",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": "https://cdn0-production-images-kly.akamaized.net/-xVK817WD_NR9EtkyKOgTmKzEIk=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9417207/original/031532100_1796948112-AP26341613560262fix.jpg",
-   "penulis": null
+   ]
   },
   {
    "judul": "Jadwal Padat Tak Jadi Alasan, Igor Tolic Optimis Persib Raih 3 Poin di Kandang Arema",
@@ -218,12 +330,12 @@
    "waktu": "2026-12-19T15:17:30Z",
    "ringkasan": "Persib Bandung membidik tiga poin saat menghadapi Arema FC di Kanjuruhan, Minggu (20/12/2026). Igor Tolic menyiapkan tim di tengah jadwal padat sepanjang musim 2026/27.",
    "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/08/6af0a58eba60c-pelatih-persib-bandung-igor-tolic_gemini_665_374.jpg",
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/08/6af0a58eba60c-pelatih-persib-bandung-igor-tolic_gemini_1265_711.jpg",
+   "penulis": "Surya Aditiya",
    "id": "085947082495",
    "kategori": [
     "Liga Indonesia"
-   ],
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/08/6af0a58eba60c-pelatih-persib-bandung-igor-tolic_gemini_1265_711.jpg",
-   "penulis": "Surya Aditiya"
+   ]
   },
   {
    "judul": "Jelang Hadapi Persib, Pelatih Arema FC Kirim Ancaman: Semua Akan Dilakukan untuk Menang!",
@@ -232,12 +344,12 @@
    "waktu": "2026-12-19T15:01:39Z",
    "ringkasan": "Arema FC membidik kemenangan saat menjamu Persib Bandung di Kanjuruhan, Minggu (20/12/2026). Andre Caldas meminta pemain tampil maksimal demi tiga poin.",
    "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/29/6b0ba324c7a5d-pelatih-arema-fc-andre-caldas_gemini_665_374.jpg",
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/29/6b0ba324c7a5d-pelatih-arema-fc-andre-caldas_gemini_1265_711.jpg",
+   "penulis": "Surya Aditiya",
    "id": "50f93e8eaedc",
    "kategori": [
     "Liga Indonesia"
-   ],
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/29/6b0ba324c7a5d-pelatih-arema-fc-andre-caldas_gemini_1265_711.jpg",
-   "penulis": "Surya Aditiya"
+   ]
   },
   {
    "judul": "Liverpool Mau Belanja? Eks Pemainnya Ada yang Tak Setuju",
@@ -260,12 +372,12 @@
    "waktu": "2026-12-19T15:00:00Z",
    "ringkasan": "Persib Bandung memburu kemenangan atas Arema FC di Kanjuruhan",
    "gambar": "https://img.inews.id/media/600/files/inews_new/2026/11/23/pelatih_persib_bandung_igor_tolic_foto_persib.jpg",
+   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/11/23/pelatih_persib_bandung_igor_tolic_foto_persib.jpg",
+   "penulis": "Reynaldi Hermawan",
    "id": "b8486963e514",
    "kategori": [
     "Liga Indonesia"
-   ],
-   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/11/23/pelatih_persib_bandung_igor_tolic_foto_persib.jpg",
-   "penulis": "Reynaldi Hermawan"
+   ]
   },
   {
    "judul": "Mikel Arteta Yakin Manchester United Tidak Bakal Degradasi",
@@ -4829,172 +4941,6 @@
    "penulis": "Bajo Winarno",
    "id": "8a81889ab403",
    "kategori": []
-  },
-  {
-   "judul": "Susul Manchester City dan Crystal Palace, Liverpool ke Semifinal Piala Liga Inggris",
-   "link": "https://www.viva.co.id/bola/1951205-susul-manchester-city-dan-crystal-palace-liverpool-ke-semifinal-piala-liga-inggris",
-   "sumber": "VIVA",
-   "waktu": "2026-12-16T23:32:54Z",
-   "ringkasan": "Setelah mengalahkan Bournemouth dengan skor 4-2 di Stadion Anfield, Liverpool memastikan satu tempat di semifinal Piala Liga Inggris (Carabao Cup) 2026/2027.",
-   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2024/02/22/65d69b060d55f-pemain-muda-liverpool-james-mcconnell_665_374.jpg",
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2024/02/22/65d69b060d55f-pemain-muda-liverpool-james-mcconnell_1265_711.jpg",
-   "penulis": "Bajo Winarno",
-   "id": "81e1c24e9bc0",
-   "kategori": [
-    "Liga Inggris"
-   ]
-  },
-  {
-   "judul": "Maaf, Real Madrid Mau Pertahankan Endrick",
-   "link": "https://sport.detik.com/sepakbola/liga-spanyol/d-8801590/maaf-real-madrid-mau-pertahankan-endrick",
-   "sumber": "detikSport",
-   "waktu": "2026-12-16T23:30:30Z",
-   "ringkasan": "Penggawa Real Madrid Endrick dirumorkan mau hengkang ke klub lain. Los Merengues menegaskan niat untuk mempertahankan pemain asal Brasil itu.",
-   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/10/19/endrick-1792393839149_169.jpeg?w=640&q=90",
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/10/19/endrick-1792393839149_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Bayu Baskoro",
-   "id": "a22da9ab2205",
-   "kategori": [
-    "Liga Spanyol"
-   ]
-  },
-  {
-   "judul": "Taklukan Sundowns 2-0, PSG Pertahankan Gelar Piala Interkontinental",
-   "link": "https://www.viva.co.id/bola/1951204-taklukan-sundowns-2-0-psg-pertahankan-gelar-piala-interkontinental",
-   "sumber": "VIVA",
-   "waktu": "2026-12-16T23:07:52Z",
-   "ringkasan": "Mengalahkan wakil dari Afrika Selatan Mamelodi Sundowns dengan skor 2-0, Paris Saint-Germain (PSG) akhirnya mempertahankan gelar Piala Interkontinental FIFA.",
-   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/17/6b231550e2543-paris-saint-germain-psg-mempertahankan-gelar-juara-piala-interkontinental-fifa-2026_gemini_665_374.jpg",
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/17/6b231550e2543-paris-saint-germain-psg-mempertahankan-gelar-juara-piala-interkontinental-fifa-2026_gemini_1265_711.jpg",
-   "penulis": "Bajo Winarno",
-   "id": "bd80f9e14ae4",
-   "kategori": []
-  },
-  {
-   "judul": "Jadwal Seram MU di Januari",
-   "link": "https://sport.detik.com/sepakbola/liga-inggris/d-8801588/jadwal-seram-mu-di-januari",
-   "sumber": "detikSport",
-   "waktu": "2026-12-16T23:00:10Z",
-   "ringkasan": "Manchester United betul-betul terdesak untuk segera menemukan momentum bangkit. Kalau tidak, mereka bakal dihantam oleh jadwal keras di Januari.",
-   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/amad-diallo-1797203017015_169.jpeg?w=640&q=90",
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/14/amad-diallo-1797203017015_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Rifqi Ardita Widianto",
-   "id": "95e0c3731f35",
-   "kategori": [
-    "Liga Inggris"
-   ]
-  },
-  {
-   "judul": "Dua Kemenangan Beruntun di JIS, Shin Tae-yong Puji Mentalitas Pemain Persija",
-   "link": "https://www.viva.co.id/bola/1951170-dua-kemenangan-beruntun-di-jis-shin-tae-yong-puji-mentalitas-pemain-persija",
-   "sumber": "VIVA",
-   "waktu": "2026-12-16T22:28:00Z",
-   "ringkasan": "Pelatih Shin Tae-yong memuji mentalitas pemain Persija Jakarta setelah meraih dua kemenangan beruntun di JIS, termasuk saat menaklukkan Madura United 1-0.",
-   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/16/6b22b734dfdc8-pelatih-persija-jakarta-shin-tae-yong_gemini_665_374.jpg",
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/16/6b22b734dfdc8-pelatih-persija-jakarta-shin-tae-yong_gemini_1265_711.jpg",
-   "penulis": "Surya Aditiya",
-   "id": "206675708fc1",
-   "kategori": [
-    "Liga Indonesia"
-   ]
-  },
-  {
-   "judul": "Napoli Vs Fiorentina: Partenopei Tersingkir Lewat Adu Penalti",
-   "link": "https://sport.detik.com/sepakbola/liga-italia/d-8801586/napoli-vs-fiorentina-partenopei-tersingkir-lewat-adu-penalti",
-   "sumber": "detikSport",
-   "waktu": "2026-12-16T22:24:38Z",
-   "ringkasan": "Dua kartu merah & adu penalti, Napoli disingkirkan Fiorentina di 16 besar Coppa Italia. Fiorentina menang 5-4 di babak tos-tosan usai seri 1-1 selama 90 menit.",
-   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/17/napoli-fiorentina-1797459844196_169.jpeg?w=640&q=90",
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/17/napoli-fiorentina-1797459844196_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Rifqi Ardita Widianto",
-   "id": "3eff3720e970",
-   "kategori": [
-    "Liga Italia"
-   ]
-  },
-  {
-   "judul": "Akhiri Keterpurukan, Liverpool Melenggang ke Semifinal Carabao Cup",
-   "link": "https://www.liputan6.com/bola/read/8355594/akhiri-keterpurukan-liverpool-melenggang-ke-semifinal-carabao-cup",
-   "sumber": "Liputan6",
-   "waktu": "2026-12-16T22:14:17Z",
-   "ringkasan": "Liverpool mengakhiri tiga laga tanpa kemenangan dengan berpesta empat gol ke gawang Bournemouth di perempat final Carabao Cup atau Piala Liga Inggris.",
-   "gambar": "https://cdn1-production-images-kly.akamaized.net/iVV-eRqKZHHhwvNTZMTWa1wIjq0=/0x105:1024x682/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9421012/original/052269700_1797459268-AP26350768046003.jpg",
-   "gambar_besar": "https://cdn1-production-images-kly.akamaized.net/2SRmNwzOHyMSBp4dzT6E8EDORsg=/0x105:1024x682/1200x675/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9421012/original/052269700_1797459268-AP26350768046003.jpg",
-   "penulis": null,
-   "id": "d59ff1b53e48",
-   "kategori": [
-    "Liga Inggris"
-   ]
-  },
-  {
-   "judul": "Arosa Vs Atletico Madrid: Los Colchoneros Pesta Gol 5-0",
-   "link": "https://sport.detik.com/sepakbola/liga-spanyol/d-8801581/arosa-vs-atletico-madrid-los-colchoneros-pesta-gol-5-0",
-   "sumber": "detikSport",
-   "waktu": "2026-12-16T22:00:07Z",
-   "ringkasan": "Atletico Madrid meraih kemenangan telak 5-0 atas tim divisi 4 Spanyol Arosa di laga Copa del Rey. Arnau Ortiz jadi bintang dengan 4 golnya.",
-   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/17/arnau-ortiz-1797458316390_169.jpeg?w=640&q=90",
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/17/arnau-ortiz-1797458316390_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Bayu Baskoro",
-   "id": "1dbc119c64bd",
-   "kategori": [
-    "Liga Spanyol"
-   ]
-  },
-  {
-   "judul": "Liverpool Vs Bournemouth: The Reds ke Semifinal Carabao Cup",
-   "link": "https://sport.detik.com/sepakbola/liga-inggris/d-8801580/liverpool-vs-bournemouth-the-reds-ke-semifinal-carabao-cup",
-   "sumber": "detikSport",
-   "waktu": "2026-12-16T22:00:00Z",
-   "ringkasan": "Liverpool melaju ke Semifinal Carabao Cup 2026/2027. Kelolosan itu didapat usai The Reds mengalahkan Bournemouth 4-2.",
-   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/17/liverpool-vs-bournemouth-1797458347703_169.jpeg?w=640&q=90",
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/17/liverpool-vs-bournemouth-1797458347703_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Mohammad Resha Pratama",
-   "id": "ee3ac35ca97e",
-   "kategori": [
-    "Liga Inggris"
-   ]
-  },
-  {
-   "judul": "Live RCTI! Jadwal Siaran Langsung Persib Vs JDT di Shopee Cup Malam Ini",
-   "link": "https://www.inews.id/sport/soccer/live-rcti-jadwal-siaran-langsung-persib-vs-jdt-di-shopee-cup-malam-ini",
-   "sumber": "iNews",
-   "waktu": "2026-12-16T22:00:00Z",
-   "ringkasan": "Jadwal Persib vs JDT di Shopee Cup 2026/2027 berlangsung Kamis 17 Desember",
-   "gambar": "https://img.inews.id/media/600/files/inews_new/2026/12/10/persib_bandung.jpg",
-   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/12/10/persib_bandung.jpg",
-   "penulis": "Reynaldi Hermawan",
-   "id": "80b8f0cd95b1",
-   "kategori": [
-    "Liga Indonesia"
-   ]
-  },
-  {
-   "judul": "Eks MU: Jangan Pergi Amad, Tetaplah Berjuang di Old Trafford",
-   "link": "https://sport.detik.com/sepakbola/liga-inggris/d-8801220/eks-mu-jangan-pergi-amad-tetaplah-berjuang-di-old-trafford",
-   "sumber": "detikSport",
-   "waktu": "2026-12-16T21:00:40Z",
-   "ringkasan": "Quinton Fortune berharap Amad Diallo tak hengkang dari Manchester United. Ia meminta winger Pantai Gading itu berjuang merebut tempat di tim.",
-   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/10/20/amad-diallomanchester-unitedman-unitedman-utdmuleeds-united-vs-man-united-1792456683217_169.jpeg?w=640&q=90",
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/10/20/amad-diallomanchester-unitedman-unitedman-utdmuleeds-united-vs-man-united-1792456683217_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Kris FW",
-   "id": "de376c544d41",
-   "kategori": [
-    "Liga Inggris"
-   ]
-  },
-  {
-   "judul": "Persib Vs JDT: Tolic Tak Pandang Kompetisi",
-   "link": "https://sport.detik.com/sepakbola/liga-indonesia/d-8801282/persib-vs-jdt-tolic-tak-pandang-kompetisi",
-   "sumber": "detikSport",
-   "waktu": "2026-12-16T20:00:01Z",
-   "ringkasan": "Pelatih Persib Bandung, Igor Tolic, menaruh prioritas yang sama di semua kompetisi yang dijalani. Ia ingin Maung Bandung tampil terbaik di semua ajang.",
-   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/pelatih-persib-igor-tolic-dan-kapten-persib-marc-klok-jelang-laga-persib-vs-jdt-1797400760961_169.jpeg?w=640&q=90",
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/16/pelatih-persib-igor-tolic-dan-kapten-persib-marc-klok-jelang-laga-persib-vs-jdt-1797400760961_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Putra Rusdi K",
-   "id": "ab307fb5925a",
-   "kategori": [
-    "Liga Indonesia"
-   ]
   }
  ]
 }
