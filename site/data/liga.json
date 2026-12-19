@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-18T20:22:51Z",
+ "diperbarui": "2026-12-19T00:31:24Z",
  "kompetisi": [
   {
    "slug": "liga-indonesia",
@@ -4421,9 +4421,9 @@
      "menang": 11,
      "seri": 4,
      "kalah": 1,
-     "gm": 45,
-     "gk": 24,
-     "sg": 21,
+     "gm": 48,
+     "gk": 25,
+     "sg": 23,
      "poin": 37,
      "form": [],
      "grup": null
@@ -4603,9 +4603,9 @@
      "menang": 4,
      "seri": 1,
      "kalah": 11,
-     "gm": 14,
-     "gk": 30,
-     "sg": -16,
+     "gm": 15,
+     "gk": 33,
+     "sg": -18,
      "poin": 13,
      "form": [],
      "grup": null
@@ -5400,12 +5400,12 @@
      "id": "fd-558486",
      "waktu": "2026-12-18T19:45:00Z",
      "jam_pasti": true,
-     "status": "berlangsung",
+     "status": "selesai",
      "kandang": "fd-5890",
      "tamu": "fd-108",
      "skor": [
-      0,
-      2
+      1,
+      5
      ],
      "stadion": "",
      "pekan": 16
@@ -5957,9 +5957,9 @@
      "menang": 8,
      "seri": 5,
      "kalah": 1,
-     "gm": 33,
+     "gm": 34,
      "gk": 13,
-     "sg": 20,
+     "sg": 21,
      "poin": 29,
      "form": [],
      "grup": null
@@ -6028,8 +6028,8 @@
      "seri": 4,
      "kalah": 5,
      "gm": 25,
-     "gk": 24,
-     "sg": 1,
+     "gk": 25,
+     "sg": 0,
      "poin": 19,
      "form": [],
      "grup": null
@@ -6824,11 +6824,11 @@
      "id": "fd-565894",
      "waktu": "2026-12-18T19:30:00Z",
      "jam_pasti": true,
-     "status": "berlangsung",
+     "status": "selesai",
      "kandang": "fd-5",
      "tamu": "fd-12",
      "skor": [
-      1,
+      2,
       0
      ],
      "stadion": "",
