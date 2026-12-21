@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-21T06:00:12Z",
+ "diperbarui": "2026-12-21T15:21:26Z",
  "kompetisi": [
   {
    "slug": "liga-indonesia",
@@ -150,6 +150,20 @@
     },
     {
      "posisi": 11,
+     "tim": "idn-psm-makassar",
+     "main": 16,
+     "menang": 4,
+     "seri": 7,
+     "kalah": 5,
+     "gm": 19,
+     "gk": 25,
+     "sg": -6,
+     "poin": 19,
+     "form": [],
+     "potong_poin": 0
+    },
+    {
+     "posisi": 12,
      "tim": "idn-arema",
      "main": 15,
      "menang": 5,
@@ -163,21 +177,21 @@
      "potong_poin": 0
     },
     {
-     "posisi": 12,
-     "tim": "idn-psm-makassar",
-     "main": 15,
-     "menang": 4,
-     "seri": 6,
-     "kalah": 5,
-     "gm": 17,
-     "gk": 23,
-     "sg": -6,
-     "poin": 18,
+     "posisi": 13,
+     "tim": "idn-isenmulang-kalteng",
+     "main": 16,
+     "menang": 5,
+     "seri": 4,
+     "kalah": 7,
+     "gm": 15,
+     "gk": 26,
+     "sg": -11,
+     "poin": 17,
      "form": [],
-     "potong_poin": 0
+     "potong_poin": 2
     },
     {
-     "posisi": 13,
+     "posisi": 14,
      "tim": "idn-garudayaksa",
      "main": 15,
      "menang": 5,
@@ -189,20 +203,6 @@
      "poin": 17,
      "form": [],
      "potong_poin": 0
-    },
-    {
-     "posisi": 14,
-     "tim": "idn-isenmulang-kalteng",
-     "main": 15,
-     "menang": 5,
-     "seri": 3,
-     "kalah": 7,
-     "gm": 13,
-     "gk": 24,
-     "sg": -11,
-     "poin": 16,
-     "form": [],
-     "potong_poin": 2
     },
     {
      "posisi": 15,
@@ -849,12 +849,15 @@
     },
     {
      "id": "idn-2026-12-21-idn-isenmulang-kalteng-idn-psm-makassar",
-     "waktu": "2026-12-21T08:30:00Z",
-     "jam_pasti": true,
-     "status": "jadwal",
+     "waktu": "2026-12-20T17:00:00Z",
+     "jam_pasti": false,
+     "status": "selesai",
      "kandang": "idn-isenmulang-kalteng",
      "tamu": "idn-psm-makassar",
-     "skor": null,
+     "skor": [
+      2,
+      2
+     ],
      "stadion": "Tuah Pahoe"
     },
     {
