@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-22T23:31:48Z",
+ "diperbarui": "2026-12-23T05:55:52Z",
  "kompetisi": [
   {
    "slug": "liga-indonesia",
@@ -4143,17 +4143,6 @@
      "pekan": 19
     },
     {
-     "id": "fd-564817",
-     "waktu": "2027-01-09T17:30:00Z",
-     "jam_pasti": true,
-     "status": "jadwal",
-     "kandang": "fd-95",
-     "tamu": "fd-84",
-     "skor": null,
-     "stadion": "",
-     "pekan": 19
-    },
-    {
      "id": "fd-564810",
      "waktu": "2027-01-09T20:00:00Z",
      "jam_pasti": true,
@@ -4182,6 +4171,17 @@
      "status": "jadwal",
      "kandang": "fd-80",
      "tamu": "fd-90",
+     "skor": null,
+     "stadion": "",
+     "pekan": 19
+    },
+    {
+     "id": "fd-564817",
+     "waktu": "2027-01-10T15:15:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-95",
+     "tamu": "fd-84",
      "skor": null,
      "stadion": "",
      "pekan": 19
