@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-24T10:25:33Z",
+ "diperbarui": "2026-12-24T18:54:30Z",
  "kompetisi": [
   {
    "slug": "liga-indonesia",
@@ -108,6 +108,20 @@
     },
     {
      "posisi": 8,
+     "tim": "idn-borneo-fc-samarinda",
+     "main": 15,
+     "menang": 7,
+     "seri": 2,
+     "kalah": 6,
+     "gm": 20,
+     "gk": 16,
+     "sg": 4,
+     "poin": 23,
+     "form": [],
+     "potong_poin": 0
+    },
+    {
+     "posisi": 9,
      "tim": "idn-persik-kediri",
      "main": 16,
      "menang": 7,
@@ -121,7 +135,7 @@
      "potong_poin": 0
     },
     {
-     "posisi": 9,
+     "posisi": 10,
      "tim": "idn-java-united",
      "main": 16,
      "menang": 6,
@@ -133,20 +147,6 @@
      "poin": 22,
      "form": [],
      "potong_poin": 2
-    },
-    {
-     "posisi": 10,
-     "tim": "idn-borneo-fc-samarinda",
-     "main": 14,
-     "menang": 6,
-     "seri": 2,
-     "kalah": 6,
-     "gm": 16,
-     "gk": 16,
-     "sg": 0,
-     "poin": 20,
-     "form": [],
-     "potong_poin": 0
     },
     {
      "posisi": 11,
@@ -179,13 +179,13 @@
     {
      "posisi": 13,
      "tim": "idn-arema",
-     "main": 15,
+     "main": 16,
      "menang": 5,
      "seri": 3,
-     "kalah": 7,
+     "kalah": 8,
      "gm": 28,
-     "gk": 33,
-     "sg": -5,
+     "gk": 37,
+     "sg": -9,
      "poin": 18,
      "form": [],
      "potong_poin": 0
@@ -262,136 +262,6 @@
     }
    ],
    "laga": [
-    {
-     "id": "idn-2026-11-26-idn-borneo-fc-samarinda-idn-persita",
-     "waktu": "2026-11-25T17:00:00Z",
-     "jam_pasti": false,
-     "status": "selesai",
-     "kandang": "idn-borneo-fc-samarinda",
-     "tamu": "idn-persita",
-     "skor": [
-      2,
-      3
-     ],
-     "stadion": "Segiri"
-    },
-    {
-     "id": "idn-2026-11-28-idn-isenmulang-kalteng-idn-pss-sleman",
-     "waktu": "2026-11-27T17:00:00Z",
-     "jam_pasti": false,
-     "status": "selesai",
-     "kandang": "idn-isenmulang-kalteng",
-     "tamu": "idn-pss-sleman",
-     "skor": [
-      4,
-      2
-     ],
-     "stadion": "Tuah Pahoe"
-    },
-    {
-     "id": "idn-2026-11-28-idn-psm-makassar-idn-dewa-united-banten",
-     "waktu": "2026-11-27T17:00:00Z",
-     "jam_pasti": false,
-     "status": "selesai",
-     "kandang": "idn-psm-makassar",
-     "tamu": "idn-dewa-united-banten",
-     "skor": [
-      0,
-      3
-     ],
-     "stadion": "Gelora B. J. Habibie"
-    },
-    {
-     "id": "idn-2026-11-28-idn-psim-yogyakarta-idn-persijap-jepara",
-     "waktu": "2026-11-27T17:00:00Z",
-     "jam_pasti": false,
-     "status": "selesai",
-     "kandang": "idn-psim-yogyakarta",
-     "tamu": "idn-persijap-jepara",
-     "skor": [
-      2,
-      1
-     ],
-     "stadion": "Sultan Agung"
-    },
-    {
-     "id": "idn-2026-11-28-idn-bali-united-idn-bhayangkara-lampung",
-     "waktu": "2026-11-27T17:00:00Z",
-     "jam_pasti": false,
-     "status": "selesai",
-     "kandang": "idn-bali-united",
-     "tamu": "idn-bhayangkara-lampung",
-     "skor": [
-      4,
-      0
-     ],
-     "stadion": "Kapten I Wayan Dipta"
-    },
-    {
-     "id": "idn-2026-11-28-idn-persija-jakarta-idn-garudayaksa",
-     "waktu": "2026-11-27T17:00:00Z",
-     "jam_pasti": false,
-     "status": "selesai",
-     "kandang": "idn-persija-jakarta",
-     "tamu": "idn-garudayaksa",
-     "skor": [
-      5,
-      1
-     ],
-     "stadion": "Patriot Chandra Bhaga"
-    },
-    {
-     "id": "idn-2026-11-28-idn-madura-united-idn-java-united",
-     "waktu": "2026-11-27T17:00:00Z",
-     "jam_pasti": false,
-     "status": "selesai",
-     "kandang": "idn-madura-united",
-     "tamu": "idn-java-united",
-     "skor": [
-      2,
-      2
-     ],
-     "stadion": "Gelora Madura Ratu Pamelingan"
-    },
-    {
-     "id": "idn-2026-11-29-idn-arema-idn-persebaya-surabaya",
-     "waktu": "2026-11-28T17:00:00Z",
-     "jam_pasti": false,
-     "status": "selesai",
-     "kandang": "idn-arema",
-     "tamu": "idn-persebaya-surabaya",
-     "skor": [
-      1,
-      0
-     ],
-     "stadion": "Kapten I Wayan Dipta"
-    },
-    {
-     "id": "idn-2026-11-29-idn-persita-idn-persib-bandung",
-     "waktu": "2026-11-28T17:00:00Z",
-     "jam_pasti": false,
-     "status": "selesai",
-     "kandang": "idn-persita",
-     "tamu": "idn-persib-bandung",
-     "skor": [
-      2,
-      1
-     ],
-     "stadion": "Banten International Stadium"
-    },
-    {
-     "id": "idn-2026-11-29-idn-borneo-fc-samarinda-idn-persik-kediri",
-     "waktu": "2026-11-28T17:00:00Z",
-     "jam_pasti": false,
-     "status": "selesai",
-     "kandang": "idn-borneo-fc-samarinda",
-     "tamu": "idn-persik-kediri",
-     "skor": [
-      3,
-      2
-     ],
-     "stadion": "Segiri"
-    },
     {
      "id": "idn-2026-12-04-idn-persik-kediri-idn-isenmulang-kalteng",
      "waktu": "2026-12-03T17:00:00Z",
@@ -1153,6 +1023,66 @@
      "tamu": "idn-borneo-fc-samarinda",
      "skor": null,
      "stadion": "Gelora B. J. Habibie"
+    },
+    {
+     "id": "idn-2027-01-22-idn-java-united-idn-persija-jakarta",
+     "waktu": "2027-01-22T08:30:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "idn-java-united",
+     "tamu": "idn-persija-jakarta",
+     "skor": null,
+     "stadion": "Jatidiri"
+    },
+    {
+     "id": "idn-2027-01-22-idn-garudayaksa-idn-bhayangkara-lampung",
+     "waktu": "2027-01-22T12:00:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "idn-garudayaksa",
+     "tamu": "idn-bhayangkara-lampung",
+     "skor": null,
+     "stadion": "Pakansari"
+    },
+    {
+     "id": "idn-2027-01-23-idn-persita-idn-dewa-united-banten",
+     "waktu": "2027-01-23T08:30:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "idn-persita",
+     "tamu": "idn-dewa-united-banten",
+     "skor": null,
+     "stadion": "Indomilk Arena"
+    },
+    {
+     "id": "idn-2027-01-23-idn-persib-bandung-idn-madura-united",
+     "waktu": "2027-01-23T08:30:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "idn-persib-bandung",
+     "tamu": "idn-madura-united",
+     "skor": null,
+     "stadion": "Gelora Bandung Lautan Api"
+    },
+    {
+     "id": "idn-2027-01-23-idn-isenmulang-kalteng-idn-bali-united",
+     "waktu": "2027-01-23T08:30:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "idn-isenmulang-kalteng",
+     "tamu": "idn-bali-united",
+     "skor": null,
+     "stadion": "Tuah Pahoe"
+    },
+    {
+     "id": "idn-2027-01-23-idn-borneo-fc-samarinda-idn-persijap-jepara",
+     "waktu": "2027-01-23T12:00:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "idn-borneo-fc-samarinda",
+     "tamu": "idn-persijap-jepara",
+     "skor": null,
+     "stadion": "Segiri"
     }
    ]
   },
@@ -2834,6 +2764,39 @@
      "skor": null,
      "stadion": "",
      "pekan": 21
+    },
+    {
+     "id": "fd-560752",
+     "waktu": "2027-01-23T15:00:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-349",
+     "tamu": "fd-322",
+     "skor": null,
+     "stadion": "",
+     "pekan": 22
+    },
+    {
+     "id": "fd-560758",
+     "waktu": "2027-01-23T15:00:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-63",
+     "tamu": "fd-58",
+     "skor": null,
+     "stadion": "",
+     "pekan": 22
+    },
+    {
+     "id": "fd-560756",
+     "waktu": "2027-01-23T17:30:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-57",
+     "tamu": "fd-67",
+     "skor": null,
+     "stadion": "",
+     "pekan": 22
     }
    ]
   },
@@ -5639,6 +5602,39 @@
      "skor": null,
      "stadion": "",
      "pekan": 21
+    },
+    {
+     "id": "fd-558429",
+     "waktu": "2027-01-23T14:00:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-5890",
+     "tamu": "fd-586",
+     "skor": null,
+     "stadion": "",
+     "pekan": 21
+    },
+    {
+     "id": "fd-558432",
+     "waktu": "2027-01-23T14:00:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-99",
+     "tamu": "fd-471",
+     "skor": null,
+     "stadion": "",
+     "pekan": 21
+    },
+    {
+     "id": "fd-558431",
+     "waktu": "2027-01-23T17:00:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-108",
+     "tamu": "fd-454",
+     "skor": null,
+     "stadion": "",
+     "pekan": 21
     }
    ]
   },
@@ -6837,6 +6833,61 @@
      "status": "jadwal",
      "kandang": "fd-12",
      "tamu": "fd-17",
+     "skor": null,
+     "stadion": "",
+     "pekan": 18
+    },
+    {
+     "id": "fd-565931",
+     "waktu": "2027-01-23T14:30:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-29",
+     "tamu": "fd-15",
+     "skor": null,
+     "stadion": "",
+     "pekan": 18
+    },
+    {
+     "id": "fd-565932",
+     "waktu": "2027-01-23T14:30:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-6",
+     "tamu": "fd-16",
+     "skor": null,
+     "stadion": "",
+     "pekan": 18
+    },
+    {
+     "id": "fd-565934",
+     "waktu": "2027-01-23T14:30:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-10",
+     "tamu": "fd-5",
+     "skor": null,
+     "stadion": "",
+     "pekan": 18
+    },
+    {
+     "id": "fd-565935",
+     "waktu": "2027-01-23T14:30:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-18",
+     "tamu": "fd-721",
+     "skor": null,
+     "stadion": "",
+     "pekan": 18
+    },
+    {
+     "id": "fd-565930",
+     "waktu": "2027-01-23T17:30:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-7",
+     "tamu": "fd-4",
      "skor": null,
      "stadion": "",
      "pekan": 18
