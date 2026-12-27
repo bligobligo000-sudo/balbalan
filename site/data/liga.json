@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-27T05:45:32Z",
+ "diperbarui": "2026-12-27T13:14:56Z",
  "kompetisi": [
   {
    "slug": "liga-indonesia",
@@ -80,6 +80,20 @@
     },
     {
      "posisi": 6,
+     "tim": "idn-bhayangkara-lampung",
+     "main": 17,
+     "menang": 6,
+     "seri": 9,
+     "kalah": 2,
+     "gm": 19,
+     "gk": 16,
+     "sg": 3,
+     "poin": 27,
+     "form": [],
+     "potong_poin": 0
+    },
+    {
+     "posisi": 7,
      "tim": "idn-madura-united",
      "main": 16,
      "menang": 7,
@@ -89,20 +103,6 @@
      "gk": 17,
      "sg": 5,
      "poin": 25,
-     "form": [],
-     "potong_poin": 0
-    },
-    {
-     "posisi": 7,
-     "tim": "idn-bhayangkara-lampung",
-     "main": 16,
-     "menang": 5,
-     "seri": 9,
-     "kalah": 2,
-     "gm": 17,
-     "gk": 16,
-     "sg": 1,
-     "poin": 24,
      "form": [],
      "potong_poin": 0
     },
@@ -123,13 +123,13 @@
     {
      "posisi": 9,
      "tim": "idn-persik-kediri",
-     "main": 16,
+     "main": 17,
      "menang": 7,
      "seri": 2,
-     "kalah": 7,
+     "kalah": 8,
      "gm": 26,
-     "gk": 25,
-     "sg": 1,
+     "gk": 27,
+     "sg": -1,
      "poin": 23,
      "form": [],
      "potong_poin": 0
@@ -901,12 +901,15 @@
     },
     {
      "id": "idn-2026-12-27-idn-bhayangkara-lampung-idn-persik-kediri",
-     "waktu": "2026-12-27T08:30:00Z",
-     "jam_pasti": true,
-     "status": "jadwal",
+     "waktu": "2026-12-26T17:00:00Z",
+     "jam_pasti": false,
+     "status": "selesai",
      "kandang": "idn-bhayangkara-lampung",
      "tamu": "idn-persik-kediri",
-     "skor": null,
+     "skor": [
+      2,
+      0
+     ],
      "stadion": "PKOR Sumpah Pemuda"
     },
     {
