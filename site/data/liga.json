@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-27T13:14:56Z",
+ "diperbarui": "2026-12-27T19:51:18Z",
  "kompetisi": [
   {
    "slug": "liga-indonesia",
@@ -52,6 +52,20 @@
     },
     {
      "posisi": 4,
+     "tim": "idn-persib-bandung",
+     "main": 16,
+     "menang": 9,
+     "seri": 3,
+     "kalah": 4,
+     "gm": 32,
+     "gk": 19,
+     "sg": 13,
+     "poin": 30,
+     "form": [],
+     "potong_poin": 0
+    },
+    {
+     "posisi": 5,
      "tim": "idn-bali-united",
      "main": 17,
      "menang": 9,
@@ -61,20 +75,6 @@
      "gk": 20,
      "sg": 20,
      "poin": 30,
-     "form": [],
-     "potong_poin": 0
-    },
-    {
-     "posisi": 5,
-     "tim": "idn-persib-bandung",
-     "main": 15,
-     "menang": 9,
-     "seri": 2,
-     "kalah": 4,
-     "gm": 32,
-     "gk": 19,
-     "sg": 13,
-     "poin": 29,
      "form": [],
      "potong_poin": 0
     },
@@ -179,14 +179,14 @@
     {
      "posisi": 13,
      "tim": "idn-psim-yogyakarta",
-     "main": 16,
+     "main": 17,
      "menang": 5,
-     "seri": 3,
+     "seri": 4,
      "kalah": 8,
      "gm": 19,
      "gk": 23,
      "sg": -4,
-     "poin": 18,
+     "poin": 19,
      "form": [],
      "potong_poin": 0
     },
@@ -914,12 +914,15 @@
     },
     {
      "id": "idn-2026-12-27-idn-persib-bandung-idn-psim-yogyakarta",
-     "waktu": "2026-12-27T12:00:00Z",
-     "jam_pasti": true,
-     "status": "jadwal",
+     "waktu": "2026-12-26T17:00:00Z",
+     "jam_pasti": false,
+     "status": "selesai",
      "kandang": "idn-persib-bandung",
      "tamu": "idn-psim-yogyakarta",
-     "skor": null,
+     "skor": [
+      0,
+      0
+     ],
      "stadion": "Gelora Bandung Lautan Api"
     },
     {
@@ -1144,14 +1147,14 @@
     {
      "posisi": 1,
      "tim": "fd-57",
-     "main": 16,
+     "main": 17,
      "menang": 11,
-     "seri": 4,
+     "seri": 5,
      "kalah": 1,
      "gm": 28,
      "gk": 14,
      "sg": 14,
-     "poin": 37,
+     "poin": 38,
      "form": [],
      "grup": null
     },
@@ -1241,6 +1244,20 @@
     },
     {
      "posisi": 8,
+     "tim": "fd-61",
+     "main": 17,
+     "menang": 8,
+     "seri": 2,
+     "kalah": 7,
+     "gm": 33,
+     "gk": 30,
+     "sg": 3,
+     "poin": 26,
+     "form": [],
+     "grup": null
+    },
+    {
+     "posisi": 9,
      "tim": "fd-322",
      "main": 17,
      "menang": 6,
@@ -1254,7 +1271,7 @@
      "grup": null
     },
     {
-     "posisi": 9,
+     "posisi": 10,
      "tim": "fd-67",
      "main": 17,
      "menang": 7,
@@ -1264,20 +1281,6 @@
      "gk": 23,
      "sg": 3,
      "poin": 25,
-     "form": [],
-     "grup": null
-    },
-    {
-     "posisi": 10,
-     "tim": "fd-61",
-     "main": 16,
-     "menang": 7,
-     "seri": 2,
-     "kalah": 7,
-     "gm": 30,
-     "gk": 29,
-     "sg": 1,
-     "poin": 23,
      "form": [],
      "grup": null
     },
@@ -1312,13 +1315,13 @@
     {
      "posisi": 13,
      "tim": "fd-351",
-     "main": 16,
+     "main": 17,
      "menang": 4,
      "seri": 6,
-     "kalah": 6,
+     "kalah": 7,
      "gm": 17,
-     "gk": 21,
-     "sg": -4,
+     "gk": 23,
+     "sg": -6,
      "poin": 18,
      "form": [],
      "grup": null
@@ -1354,19 +1357,33 @@
     {
      "posisi": 16,
      "tim": "fd-1076",
-     "main": 16,
+     "main": 17,
      "menang": 5,
      "seri": 1,
-     "kalah": 10,
-     "gm": 17,
-     "gk": 34,
-     "sg": -17,
+     "kalah": 11,
+     "gm": 18,
+     "gk": 37,
+     "sg": -19,
      "poin": 16,
      "form": [],
      "grup": null
     },
     {
      "posisi": 17,
+     "tim": "fd-66",
+     "main": 17,
+     "menang": 3,
+     "seri": 5,
+     "kalah": 9,
+     "gm": 23,
+     "gk": 35,
+     "sg": -12,
+     "poin": 14,
+     "form": [],
+     "grup": null
+    },
+    {
+     "posisi": 18,
      "tim": "fd-63",
      "main": 17,
      "menang": 2,
@@ -1380,7 +1397,21 @@
      "grup": null
     },
     {
-     "posisi": 18,
+     "posisi": 19,
+     "tim": "fd-354",
+     "main": 17,
+     "menang": 3,
+     "seri": 4,
+     "kalah": 10,
+     "gm": 22,
+     "gk": 38,
+     "sg": -16,
+     "poin": 13,
+     "form": [],
+     "grup": null
+    },
+    {
+     "posisi": 20,
      "tim": "fd-349",
      "main": 17,
      "menang": 3,
@@ -1390,34 +1421,6 @@
      "gk": 35,
      "sg": -17,
      "poin": 13,
-     "form": [],
-     "grup": null
-    },
-    {
-     "posisi": 19,
-     "tim": "fd-354",
-     "main": 16,
-     "menang": 3,
-     "seri": 3,
-     "kalah": 10,
-     "gm": 22,
-     "gk": 38,
-     "sg": -16,
-     "poin": 12,
-     "form": [],
-     "grup": null
-    },
-    {
-     "posisi": 20,
-     "tim": "fd-66",
-     "main": 16,
-     "menang": 2,
-     "seri": 5,
-     "kalah": 9,
-     "gm": 21,
-     "gk": 35,
-     "sg": -14,
-     "poin": 11,
      "form": [],
      "grup": null
     }
