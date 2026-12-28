@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-28T11:17:08Z",
+ "diperbarui": "2026-12-28T22:22:22Z",
  "sumber": [
   {
    "nama": "detikSport",
@@ -9,7 +9,7 @@
   {
    "nama": "Liputan6",
    "ok": true,
-   "jumlah": 46
+   "jumlah": 47
   },
   {
    "nama": "VIVA",
@@ -19,7 +19,7 @@
   {
    "nama": "iNews",
    "ok": true,
-   "jumlah": 45
+   "jumlah": 44
   },
   {
    "nama": "SINDOnews",
@@ -29,18 +29,801 @@
  ],
  "berita": [
   {
+   "judul": "Ronaldo: Cetak 1.000 Gol Lebih Berkesan daripada Ballon d'Or",
+   "link": "https://sport.detik.com/sepakbola/bola-dunia/d-8817660/ronaldo-cetak-1-000-gol-lebih-berkesan-daripada-ballon-dor",
+   "sumber": "detikSport",
+   "waktu": "2026-12-28T22:00:42Z",
+   "ringkasan": "Cristiano Ronaldo tak malu-malu mengutarakan mimpinya meraih 1.000 gol. Baginya pencapaian itu bakal lebih berkesan ketimbang menang Ballon d'Or.",
+   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/11/05/cristiano-ronaldo-1793866646912_169.jpeg?w=640&q=90",
+   "id": "105c0a3cdc80",
+   "kategori": [],
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/11/05/cristiano-ronaldo-1793866646912_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Bayu Baskoro"
+  },
+  {
+   "judul": "4 Mantan Bintang MU dan Legenda Real Madrid Nganggur, Bisa Direkrut Gratis!",
+   "link": "https://www.inews.id/sport/soccer/4-mantan-bintang-mu-dan-legenda-real-madrid-nganggur-bisa-direkrut-gratis",
+   "sumber": "iNews",
+   "waktu": "2026-12-28T22:00:00Z",
+   "ringkasan": "Empat mantan pemain Manchester United dan legenda Real Madrid bisa direkrut gratis",
+   "gambar": "https://img.inews.id/media/600/files/inews_new/2020/01/28/Sergio_Ramos___5.jpg",
+   "id": "244911bd1b8b",
+   "kategori": [
+    "Liga Inggris",
+    "Liga Spanyol"
+   ],
+   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2020/01/28/Sergio_Ramos___5.jpg",
+   "penulis": "Reynaldi Hermawan"
+  },
+  {
+   "judul": "Arteta: Arsenal Mesti Berhenti Kasih Lawan Harapan",
+   "link": "https://sport.detik.com/sepakbola/liga-inggris/d-8817662/arteta-arsenal-mesti-berhenti-kasih-lawan-harapan",
+   "sumber": "detikSport",
+   "waktu": "2026-12-28T21:00:17Z",
+   "ringkasan": "Mikel Arteta mengakui Arsenal seringkali tak sepenuhnya mengontrol pertandingan meski menguasai bola. Timnya masih kerap kasih lawan harapan.",
+   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/mikel-arteta-1798424312974_169.jpeg?w=640&q=90",
+   "id": "49ada6185cdd",
+   "kategori": [
+    "Liga Inggris"
+   ],
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/mikel-arteta-1798424312974_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Rifqi Ardita Widianto"
+  },
+  {
+   "judul": "Ayo Lagi, Rashford!",
+   "link": "https://sport.detik.com/sepakbola/liga-inggris/d-8817661/ayo-lagi-rashford",
+   "sumber": "detikSport",
+   "waktu": "2026-12-28T20:00:31Z",
+   "ringkasan": "Manchester United menemukan momentum lewat kemenangan atas Nottingham Forest. Marcus Rashford diharapkan memimpin kebangkitan Setan Merah.",
+   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/marcus-rashford-1798395860660_169.jpeg?w=640&q=90",
+   "id": "cb6351b92e7e",
+   "kategori": [
+    "Liga Inggris"
+   ],
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/marcus-rashford-1798395860660_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Rifqi Ardita Widianto"
+  },
+  {
+   "judul": "Klasemen Super League 2026/27 Akhir Tahun: Persija Membayangi Dewa United, Persib Punya Tabungan Laga",
+   "link": "https://www.viva.co.id/bola/1953757-klasemen-super-league-202627-akhir-tahun-persija-membayangi-dewa-united-persib-punya-tabungan-laga",
+   "sumber": "VIVA",
+   "waktu": "2026-12-28T19:30:00Z",
+   "ringkasan": "Klasemen Super League 2026/2027 akhir tahun menempatkan Dewa United di puncak, Persija membayangi, Persita mengejutkan, dan Persib punya tabungan laga.",
+   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/10/31/6ae5f21e5be53-pemain-dewa-united-myeong-seok-go-denilson-jr-dan-taisei-marukawa_gemini_665_374.jpg",
+   "id": "adb43b1b1e8c",
+   "kategori": [
+    "Liga Indonesia"
+   ],
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/10/31/6ae5f21e5be53-pemain-dewa-united-myeong-seok-go-denilson-jr-dan-taisei-marukawa_gemini_1265_711.jpg",
+   "penulis": "Abdul Aziz Masindo"
+  },
+  {
+   "judul": "John Herdman Siapkan Persaingan Baru di Timnas Indonesia, Pemain Muda Berpeluang Masuk",
+   "link": "https://www.viva.co.id/bola/1953756-john-herdman-siapkan-persaingan-baru-di-timnas-indonesia-pemain-muda-berpeluang-masuk",
+   "sumber": "VIVA",
+   "waktu": "2026-12-28T19:12:27Z",
+   "ringkasan": "John Herdman siapkan 25 pemain Timnas Indonesia untuk TC Januari 2027 di Bali. Talenta muda dan pemain Eropa berpeluang masuk skuad Garuda menghadapi agenda besar.",
+   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/07/28/6a684b5331119-pelatih-timnas-indonesia-john-herdman_gemini_665_374.jpg",
+   "id": "71b0117b6f2b",
+   "kategori": [
+    "Timnas"
+   ],
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/07/28/6a684b5331119-pelatih-timnas-indonesia-john-herdman_gemini_1265_711.jpg",
+   "penulis": "Abdul Aziz Masindo"
+  },
+  {
+   "judul": "Ronaldo Raih Penghargaan The Greatest Dubai d'Or 2026",
+   "link": "https://sport.detik.com/sepakbola/bola-dunia/d-8817656/ronaldo-raih-penghargaan-the-greatest-dubai-dor-2026",
+   "sumber": "detikSport",
+   "waktu": "2026-12-28T19:00:21Z",
+   "ringkasan": "Cristiano Ronaldo mendapat penghargaan di acara Dubai d'Or alias Globe Soccer Awards. CR7 dinobatkan sebagai The Greatest tahun 2026.",
+   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/08/24/cristiano-ronaldo-1787549264987_169.jpeg?w=640&q=90",
+   "id": "3faf33bbfd54",
+   "kategori": [],
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/08/24/cristiano-ronaldo-1787549264987_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Bayu Baskoro"
+  },
+  {
+   "judul": "Terpopuler: 7 Pemain Baru yang Dibawa John Herdman ke Timnas Indonesia, Prediksi 25 Pemain yang TC ke Bali",
+   "link": "https://www.viva.co.id/bola/1953755-terpopuler-7-pemain-baru-yang-dibawa-john-herdman-ke-timnas-indonesia-prediksi-25-pemain-yang-tc-ke-bali",
+   "sumber": "VIVA",
+   "waktu": "2026-12-28T18:37:01Z",
+   "ringkasan": "Terpopuler VIVA Bola 28/12/2026: 7 pemain debutan John Herdman, ranking FIFA Indonesia, tuntutan Jakmania, prediksi skuad TC Bali, dan format kualifikasi Piala Dunia 2030",
+   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/05/27/6a16df3b29c4b-pelatih-timnas-indonesia-john-herdman-dan-witan-sulaeman_gemini_665_374.jpg",
+   "id": "500377e14a94",
+   "kategori": [
+    "Timnas",
+    "Liga Indonesia"
+   ],
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/05/27/6a16df3b29c4b-pelatih-timnas-indonesia-john-herdman-dan-witan-sulaeman_gemini_1265_711.jpg",
+   "penulis": "Abdul Aziz Masindo"
+  },
+  {
+   "judul": "Balde Gak Jadi Tinggalkan Barcelona",
+   "link": "https://sport.detik.com/sepakbola/liga-inggris/d-8817655/balde-gak-jadi-tinggalkan-barcelona",
+   "sumber": "detikSport",
+   "waktu": "2026-12-28T18:25:39Z",
+   "ringkasan": "Liverpool harus gigit jari karena upaya mendatangkan Alejandro Balde gagal. Sebab, si pemain mau bertahan di Barcelona sampai akhir musim.",
+   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/alejandro-balde-1798476727981_169.jpeg?w=640&q=90",
+   "id": "17d41c1eb429",
+   "kategori": [
+    "Liga Inggris",
+    "Liga Spanyol"
+   ],
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/alejandro-balde-1798476727981_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Mohammad Resha Pratama"
+  },
+  {
+   "judul": "Kontrak Diperpanjang 2,5 Tahun, Ini Alasan Persib Pertahankan Teja Paku Alam",
+   "link": "https://www.viva.co.id/bola/1953734-kontrak-diperpanjang-25-tahun-ini-alasan-persib-pertahankan-teja-paku-alam",
+   "sumber": "VIVA",
+   "waktu": "2026-12-28T17:20:00Z",
+   "ringkasan": "Teja Paku Alam resmi memperpanjang kontrak bersama Persib Bandung selama 2,5 tahun. Kiper Maung Bandung itu bertekad menjaga konsistensi dan mengejar prestasi di Asia.",
+   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/05/31/6a1c2f5a6a26f-teja-paku-alam_gemini_665_374.jpg",
+   "id": "139f99fe63f3",
+   "kategori": [
+    "Liga Indonesia"
+   ],
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/05/31/6a1c2f5a6a26f-teja-paku-alam_gemini_1265_711.jpg",
+   "penulis": "Surya Aditiya"
+  },
+  {
+   "judul": "Ada yang Sudah Serahkan Dokumen, Ini Perkembangan 3 Calon Pemain Naturalisasi Timnas Indonesia",
+   "link": "https://www.viva.co.id/bola/1953726-ada-yang-sudah-serahkan-dokumen-ini-perkembangan-3-calon-pemain-naturalisasi-timnas-indonesia",
+   "sumber": "VIVA",
+   "waktu": "2026-12-28T17:16:00Z",
+   "ringkasan": "Nasib tiga calon pemain naturalisasi Timnas Indonesia, Taisei Marukawa, Jordy Wehrmann, dan Noah Adnan, memiliki perkembangan berbeda menuju FIFA Matchday 2027.",
+   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/18/6afdc363895a6-skuad-timnas-indonesia-saat-tc-bali-9-17-november-2026_gemini_665_374.jpg",
+   "id": "b8804a8b28d2",
+   "kategori": [
+    "Timnas"
+   ],
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/18/6afdc363895a6-skuad-timnas-indonesia-saat-tc-bali-9-17-november-2026_gemini_1265_711.jpg",
+   "penulis": "Surya Aditiya"
+  },
+  {
+   "judul": "Menuju TC Timnas Indonesia di Bali, 5 Talenta Lokal Ini Bisa Masuk Radar John Herdman",
+   "link": "https://www.viva.co.id/bola/1953721-menuju-tc-timnas-indonesia-di-bali-5-talenta-lokal-ini-bisa-masuk-radar-john-herdman",
+   "sumber": "VIVA",
+   "waktu": "2026-12-28T17:08:00Z",
+   "ringkasan": "Pelatih Timnas Indonesia John Herdman berpeluang melirik lima pemain muda lokal untuk Skuad Garuda. Hugo Samir, Hokky Caraka hingga Rayhan Hannan patut dipantau.",
+   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/09/27/6ab940a6e7cb5-pelatih-timnas-indonesia-john-herdman_gemini_665_374.jpg",
+   "id": "9f20c20ddfa5",
+   "kategori": [
+    "Timnas"
+   ],
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/09/27/6ab940a6e7cb5-pelatih-timnas-indonesia-john-herdman_gemini_1265_711.jpg",
+   "penulis": "Surya Aditiya"
+  },
+  {
+   "judul": "2 Negara yang Berhasil Kalahkan Timnas Indonesia asuhan John Herdman Sepanjang 2026",
+   "link": "https://www.viva.co.id/bola/1953730-2-negara-yang-berhasil-kalahkan-timnas-indonesia-asuhan-john-herdman-sepanjang-2026",
+   "sumber": "VIVA",
+   "waktu": "2026-12-28T17:04:00Z",
+   "ringkasan": "Timnas Indonesia asuhan John Herdman hanya kalah dua kali dari 12 pertandingan sepanjang 2026. Bulgaria dan Vietnam menjadi dua negara yang menumbangkan skuad Garuda.",
+   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/03/31/69cb701b9ecf2-pemain-timnas-indonesia-calvin-verdonk-berduel-dengan-pemain-bulgaria-di-fifa-series-2026_gemini_665_374.jpg",
+   "id": "854044c08cbf",
+   "kategori": [
+    "Timnas"
+   ],
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/03/31/69cb701b9ecf2-pemain-timnas-indonesia-calvin-verdonk-berduel-dengan-pemain-bulgaria-di-fifa-series-2026_gemini_1265_711.jpg",
+   "penulis": "Surya Aditiya"
+  },
+  {
+   "judul": "John Herdman Mulai Bangun Generasi Baru Timnas Indonesia",
+   "link": "https://www.viva.co.id/bola/1953716-john-herdman-mulai-bangun-generasi-baru-timnas-indonesia",
+   "sumber": "VIVA",
+   "waktu": "2026-12-28T17:02:00Z",
+   "ringkasan": "John Herdman mulai membangun generasi baru Timnas Indonesia. Tujuh pemain mendapat kesempatan debut sepanjang 2026, termasuk Mitchell Baker dan Luke Vickery.",
+   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/07/25/6a64c28b9c1aa-pelatih-timnas-indonesia-john-herdman_gemini_665_374.jpg",
+   "id": "e2ae17d19213",
+   "kategori": [
+    "Timnas"
+   ],
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/07/25/6a64c28b9c1aa-pelatih-timnas-indonesia-john-herdman_gemini_1265_711.jpg",
+   "penulis": "Surya Aditiya"
+  },
+  {
+   "judul": "Joao Pedro: Tenang, Saya Gak Cedera Kok",
+   "link": "https://sport.detik.com/sepakbola/liga-inggris/d-8817591/joao-pedro-tenang-saya-gak-cedera-kok",
+   "sumber": "detikSport",
+   "waktu": "2026-12-28T17:00:40Z",
+   "ringkasan": "Joao Pedro menenangkan fans Chelsea yang panik melihat kondisinya akhir pekan kemarin. Pedro cuma kelelahan sehingga diganti, bukan karena cedera.",
+   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/joao-pedro-1798470937380_169.jpeg?w=640&q=90",
+   "id": "682a0c061849",
+   "kategori": [
+    "Liga Inggris"
+   ],
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/joao-pedro-1798470937380_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Mohammad Resha Pratama"
+  },
+  {
+   "judul": "Dimarco Cedera Paha, Absen Perkuat Inter Lawan Lazio",
+   "link": "https://sport.detik.com/sepakbola/liga-italia/d-8817492/dimarco-cedera-paha-absen-perkuat-inter-lawan-lazio",
+   "sumber": "detikSport",
+   "waktu": "2026-12-28T16:00:57Z",
+   "ringkasan": "Inter Milan diterpa kabar tak sedap jelang momen penting. Bek kiri andalan Inter, Federico Dimarco mesti absen sementara waktu setelah dibekap cedera paha.",
+   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/2311357569-1798464212034_169.jpeg?w=640&q=90",
+   "id": "2e3f3cb076a1",
+   "kategori": [
+    "Liga Italia"
+   ],
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/2311357569-1798464212034_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Okdwitya Karina Sari"
+  },
+  {
+   "judul": "Fakta Boxing Day di Balik Kemenangan 2-0 MU Vs Nottingham, Pemain ini Akhiri Mandul 756 Hari",
+   "link": "https://enamplus.liputan6.com/bola/read/8361223/fakta-boxing-day-di-balik-kemenangan-2-0-mu-vs-nottingham-pemain-ini-akhiri-mandul-756-hari",
+   "sumber": "Liputan6",
+   "waktu": "2026-12-28T16:00:00Z",
+   "ringkasan": "Manchester United akhirnya meraih kemenangan penting atas Nottingham Forest dengan skor 2-0. Hasil di Old Trafford ini bukan cuma mengakhiri rentetan catatan buruk Setan Merah, tetapi juga menjadi momen spesial bagi Marcus Rashford yang berhasil mengakhiri puasa gol selama 756 hari. Ada lima fakta menarik di balik kemenangan tersebut, mulai dari clean sheet pertama Manchester United di Premier…",
+   "gambar": "https://cdn0-production-images-kly.akamaized.net/ouzQQFHn5iQrkCY-2lAWJHg8WW0=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/thumbnails/9427927/original/062673000_1798450760-1228-king-emyu-is-back-2bee99.png",
+   "id": "2c8b0c2a363f",
+   "kategori": [
+    "Liga Inggris"
+   ],
+   "gambar_besar": null,
+   "penulis": null
+  },
+  {
+   "judul": "Inter Milan Buang John Stones, Cristian Chivu Cari Bek Tengah Baru",
+   "link": "https://www.inews.id/sport/soccer/inter-milan-buang-john-stones-cristian-chivu-cari-bek-tengah-baru",
+   "sumber": "iNews",
+   "waktu": "2026-12-28T16:00:00Z",
+   "ringkasan": "John Stones berpeluang meninggalkan Inter Milan pada Januari 2027.",
+   "gambar": "https://img.inews.id/media/600/files/inews_new/2026/11/19/bek_inter_milan_john_stones.jpg",
+   "id": "b41bd65f1a46",
+   "kategori": [
+    "Liga Italia"
+   ],
+   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/11/19/bek_inter_milan_john_stones.jpg",
+   "penulis": "Reynaldi Hermawan"
+  },
+  {
+   "judul": "Hasil Super League: Borneo FC Bungkam Madura United di Stadion Segiri",
+   "link": "https://www.inews.id/sport/soccer/hasil-super-league-borneo-fc-bungkam-madura-united-di-stadion-segiri",
+   "sumber": "iNews",
+   "waktu": "2026-12-28T15:48:00Z",
+   "ringkasan": "Borneo FC mengalahkan Madura United 2-0 pada pekan ke-17 Super League",
+   "gambar": "https://img.inews.id/media/600/files/inews_new/2026/12/28/borneo_fc.jpg",
+   "id": "bf4d53c54d5d",
+   "kategori": [
+    "Liga Indonesia"
+   ],
+   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/12/28/borneo_fc.jpg",
+   "penulis": "Reynaldi Hermawan"
+  },
+  {
+   "judul": "'Arsenal Sedang Tak Baik-baik Saja'",
+   "link": "https://sport.detik.com/sepakbola/liga-inggris/d-8817423/arsenal-sedang-tak-baik-baik-saja",
+   "sumber": "detikSport",
+   "waktu": "2026-12-28T15:40:15Z",
+   "ringkasan": "Arsenal terpeleset saat melawat ke markas Crystal Palace dalam lanjutan Liga Inggris. The Gunners dinilai sedang tidak baik-baik saja.",
+   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/arsenal-1798427520445_169.jpeg?w=640&q=90",
+   "id": "8641887b57dc",
+   "kategori": [
+    "Liga Inggris"
+   ],
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/arsenal-1798427520445_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Lucas Aditya"
+  },
+  {
+   "judul": "Xabi Alonso: Minta Maaflah, Fofana!",
+   "link": "https://sport.detik.com/sepakbola/liga-inggris/d-8817421/xabi-alonso-minta-maaflah-fofana",
+   "sumber": "detikSport",
+   "waktu": "2026-12-28T15:20:25Z",
+   "ringkasan": "Bek Chelsea Wesley Fofana jadi sasaran kemarahan suporternya sendiri dalam kemenangan atas Coventry City 3-1. Xabi Alonso mendesak Fofana minta maaf pada fans.",
+   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/2311933629-1798448575445_169.jpeg?w=640&q=90",
+   "id": "ba8a28892d80",
+   "kategori": [
+    "Liga Inggris"
+   ],
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/2311933629-1798448575445_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Okdwitya Karina Sari"
+  },
+  {
+   "judul": "Tim Rekrutmen Manchester United Putuskan Kejar Eks Liverpool",
+   "link": "https://www.liputan6.com/bola/read/8360827/tim-rekrutmen-manchester-united-putuskan-kejar-eks-liverpool",
+   "sumber": "Liputan6",
+   "waktu": "2026-12-28T15:00:59Z",
+   "ringkasan": "Manchester United nilai bek timnas Inggris rekrutan sempurna untuk paruh kedua musim 2026/2027.",
+   "gambar": "https://cdn0-production-images-kly.akamaized.net/tNfGAmmrXZE4Qh1tqKSzmNiNG9A=/0x0:3235x1823/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9289269/original/089484000_1783396770-000_B9C94LX.jpg",
+   "id": "e6edeb26cede",
+   "kategori": [
+    "Liga Inggris"
+   ],
+   "gambar_besar": "https://cdn0-production-images-kly.akamaized.net/kUQ_w7zNbewUqFGzcneNQyl_dUc=/0x0:3235x1823/1200x675/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9289269/original/089484000_1783396770-000_B9C94LX.jpg",
+   "penulis": null
+  },
+  {
+   "judul": "Gary Neville Dukung Rashford Dilego ke Bayern Munich",
+   "link": "https://sport.detik.com/sepakbola/liga-jerman/d-8817420/gary-neville-dukung-rashford-dilego-ke-bayern-munich",
+   "sumber": "detikSport",
+   "waktu": "2026-12-28T15:00:35Z",
+   "ringkasan": "Eks bintang Manchester United Gary Neville meyakini, kepindahan Marcus Rashford ke Bayern Munich masuk akal. Karier Rashford di MU disebut sudah lama tamat.",
+   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/marcus-rashford-1797832201089_169.jpeg?w=640&q=90",
+   "id": "4b86eed8065e",
+   "kategori": [
+    "Liga Inggris",
+    "Liga Jerman"
+   ],
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/21/marcus-rashford-1797832201089_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Okdwitya Karina Sari"
+  },
+  {
+   "judul": "Persib dan Persija Minat Bajak Juan Villa, Borneo FC Pasang Tembok",
+   "link": "https://www.viva.co.id/bola/1953715-persib-dan-persija-minat-bajak-juan-villa-borneo-fc-pasang-tembok",
+   "sumber": "VIVA",
+   "waktu": "2026-12-28T15:00:00Z",
+   "ringkasan": "Juan Villa dikaitkan dengan Persib Bandung dan Persija Jakarta jelang bursa transfer Super League 2026/2027. Borneo FC menegaskan kontraknya masih berlaku hingga 2028.",
+   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/25/6b2e1dcfe7a72-pemain-borneo-fc-juan-villa_gemini_665_374.jpg",
+   "id": "902ef593e34d",
+   "kategori": [
+    "Liga Indonesia"
+   ],
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/25/6b2e1dcfe7a72-pemain-borneo-fc-juan-villa_gemini_1265_711.jpg",
+   "penulis": "Abdul Aziz Masindo"
+  },
+  {
+   "judul": "Mateo Kovacic Dikaitkan dengan AC Milan, Luka Modric Disebut Beri Respons Positif",
+   "link": "https://www.inews.id/sport/soccer/mateo-kovacic-dikaitkan-dengan-ac-milan-luka-modric-disebut-beri-respons-positif",
+   "sumber": "iNews",
+   "waktu": "2026-12-28T15:00:00Z",
+   "ringkasan": "Mateo Kovacic diprediksi meninggalkan Manchester City pada 2027",
+   "gambar": "https://img.inews.id/media/600/files/inews_new/2023/12/20/manchester_city_mateo_kovacic.jpg",
+   "id": "cd001133c859",
+   "kategori": [
+    "Liga Inggris",
+    "Liga Italia"
+   ],
+   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2023/12/20/manchester_city_mateo_kovacic.jpg",
+   "penulis": "Reynaldi Hermawan"
+  },
+  {
+   "judul": "Persiraja Datangkan Bek Brasil, 7 Pemain Lokal dan 2 Legiun Asing Tersingkir",
+   "link": "https://www.viva.co.id/bola/1953713-persiraja-datangkan-bek-brasil-7-pemain-lokal-dan-2-legiun-asing-tersingkir",
+   "sumber": "VIVA",
+   "waktu": "2026-12-28T14:46:05Z",
+   "ringkasan": "Persiraja Banda Aceh datangkan bek Brasil Marcos Arthur untuk menggantikan Daniel Alemao. Lantak Laju rombak hampir 70 persen skuad jelang putaran kedua.",
+   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/28/6b3275f671d81-pemain-asing-baru-persiraja-banda-aceh-asal-brazil-marcos-arthur_gemini_665_374.jpg",
+   "id": "abd42dbd5272",
+   "kategori": [],
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/28/6b3275f671d81-pemain-asing-baru-persiraja-banda-aceh-asal-brazil-marcos-arthur_gemini_1265_711.jpg",
+   "penulis": "Abdul Aziz Masindo"
+  },
+  {
+   "judul": "Inter Buka Peluang Belanja Bek di Januari",
+   "link": "https://sport.detik.com/sepakbola/liga-italia/d-8817365/inter-buka-peluang-belanja-bek-di-januari",
+   "sumber": "detikSport",
+   "waktu": "2026-12-28T14:40:25Z",
+   "ringkasan": "CEO Inter Milan Beppe Marotta tak menutup peluang belanja pemain belakang di bursa musim dingin. Inter sedang bermasalah dengan lini pertahanan.",
+   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/23/inter-milan-1797983855963_169.jpeg?w=640&q=90",
+   "id": "bb1e7b3cce3c",
+   "kategori": [
+    "Liga Italia"
+   ],
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/23/inter-milan-1797983855963_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Okdwitya Karina Sari"
+  },
+  {
+   "judul": "Rooney: Donnarumma Terlalu Sering Blunder, Perlu Diparkir",
+   "link": "https://sport.detik.com/sepakbola/liga-inggris/d-8817362/rooney-donnarumma-terlalu-sering-blunder-perlu-diparkir",
+   "sumber": "detikSport",
+   "waktu": "2026-12-28T14:20:30Z",
+   "ringkasan": "Wayne Rooney menyarankan Manchester City agar mengistirahatkan Gianluigi Donnarumma. Kiper Italia itu sedang terlalu sering bikin blunder.",
+   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/27/2311822097-1798326974984_169.jpeg?w=640&q=90",
+   "id": "e0d9274d6fa4",
+   "kategori": [
+    "Liga Inggris"
+   ],
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/27/2311822097-1798326974984_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Novitasari Dewi Salusi"
+  },
+  {
+   "judul": "Hasil Borneo FC Vs Madura United 2-0: Pesut Etam Bangkit, Posisi Madura United Terancam",
+   "link": "https://www.viva.co.id/bola/1953706-hasil-borneo-fc-vs-madura-united-2-0-pesut-etam-bangkit-posisi-madura-united-terancam",
+   "sumber": "VIVA",
+   "waktu": "2026-12-28T14:19:24Z",
+   "ringkasan": "Hasil Borneo FC vs Madura United berakhir 2-0 di pekan ke-17 Super League 2026/27. Juan Villa dan Rodrigo Varanda bawa Pesut Etam menang beruntun dan naik ke peringkat 7",
+   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/28/6b326ef4c806f-laga-borneo-fc-vs-madura-united_gemini_665_374.jpg",
+   "id": "78927e9d74ed",
+   "kategori": [
+    "Liga Indonesia"
+   ],
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/28/6b326ef4c806f-laga-borneo-fc-vs-madura-united_gemini_1265_711.jpg",
+   "penulis": "Abdul Aziz Masindo"
+  },
+  {
+   "judul": "PSG dan Arsenal Berebut Kenan Yildiz, Juventus Minta Rp1,97 Triliun",
+   "link": "https://www.viva.co.id/bola/1953701-psg-dan-arsenal-berebut-kenan-yildiz-juventus-minta-rp197-triliun",
+   "sumber": "VIVA",
+   "waktu": "2026-12-28T14:00:39Z",
+   "ringkasan": "PSG dan Arsenal dikabarkan mendekati Kenan Yildiz pada bursa transfer Januari 2026. Juventus siap melepas winger Turki itu dengan harga 100 juta euro atau Rp1,97 triliun.",
+   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/28/6b326b4ca5846-penyerang-juventus-bernomor-punggung-10-kenan-yildiz_gemini_665_374.jpg",
+   "id": "42978e7cd79a",
+   "kategori": [
+    "Liga Inggris",
+    "Liga Italia"
+   ],
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/28/6b326b4ca5846-penyerang-juventus-bernomor-punggung-10-kenan-yildiz_gemini_1265_711.jpg",
+   "penulis": "Abdul Aziz Masindo"
+  },
+  {
+   "judul": "Hasil Super League: Borneo FC Libas Madura United 2-0",
+   "link": "https://sport.detik.com/sepakbola/liga-indonesia/d-8817537/hasil-super-league-borneo-fc-libas-madura-united-2-0",
+   "sumber": "detikSport",
+   "waktu": "2026-12-28T14:00:29Z",
+   "ringkasan": "Borneo FC memetik tiga poin dalam lanjutan Super League. Melakoni laga kandang kontra Madura United, Borneo FC menang mudah dengan skor 2-0.",
+   "gambar": "https://akcdn.detik.net.id/community/media/visual/2025/08/30/logo-bri-superleague-1756516350813_169.jpeg?w=640&q=90",
+   "id": "5a4644f0aeca",
+   "kategori": [
+    "Liga Indonesia"
+   ],
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2025/08/30/logo-bri-superleague-1756516350813_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Okdwitya Karina Sari"
+  },
+  {
+   "judul": "Cahya Supriadi Buka Peluang Gabung Persib, tapi...",
+   "link": "https://www.inews.id/sport/soccer/cahya-supriadi-buka-peluang-gabung-persib-tapi",
+   "sumber": "iNews",
+   "waktu": "2026-12-28T14:00:00Z",
+   "ringkasan": "Kiper PSIM Cahya Supriadi mengaku bermimpi memperkuat Persib Bandung.",
+   "gambar": "https://img.inews.id/media/600/files/inews_new/2022/11/04/profil_cahya_supriadi.jpg",
+   "id": "8d14253ac2f2",
+   "kategori": [
+    "Liga Indonesia"
+   ],
+   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2022/11/04/profil_cahya_supriadi.jpg",
+   "penulis": "Reynaldi Hermawan"
+  },
+  {
+   "judul": "2026 Tahunnya Timnas Indonesia",
+   "link": "https://www.liputan6.com/bola/read/8361095/2026-tahunnya-timnas-indonesia",
+   "sumber": "Liputan6",
+   "waktu": "2026-12-28T13:58:11Z",
+   "ringkasan": "Timnas Indonesia mengukir sejarah di tahun 2026. Indonesia negara pertama yang juara FIFA ASEAN Cup.",
+   "gambar": "https://cdn1-production-images-kly.akamaized.net/4XVhXiATAaZDqXkmDrzopAJgUCA=/0x0:3000x2000/673x379/filters:quality(75):strip_icc():format(webp):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-color-landscape-new.png,573,20,0)/kly-media-production/medias/9366056/original/093270400_1791242185-033A5626.jpg",
+   "id": "1ff17575ce94",
+   "kategori": [
+    "Timnas"
+   ],
+   "gambar_besar": "https://cdn1-production-images-kly.akamaized.net/C_VkUKjWyxxYFdQVuvmyapzmpao=/0x0:3000x2000/1200x675/filters:quality(75):strip_icc():format(jpeg):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-color-landscape-new.png,1100,20,0)/kly-media-production/medias/9366130/original/016498100_1791253536-033A5626.jpg",
+   "penulis": null
+  },
+  {
+   "judul": "Vietnam Menggila di Ranking FIFA, Timnas Indonesia Ikut Naik dan Malaysia Kian Terpuruk",
+   "link": "https://www.viva.co.id/bola/1953678-vietnam-menggila-di-ranking-fifa-timnas-indonesia-ikut-naik-dan-malaysia-kian-terpuruk",
+   "sumber": "VIVA",
+   "waktu": "2026-12-28T13:56:00Z",
+   "ringkasan": "Persaingan sepak bola Asia Tenggara dalam ranking FIFA sepanjang 2026 menghadirkan cerita berbeda bagi sejumlah negara. Vietnam tampil paling menonjol, sementara Malaysia",
+   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/19/6b25e5e62f552-timnas-indonesia-juara-fifa-asean-cup-2026_gemini_665_374.jpg",
+   "id": "a8c3285becf8",
+   "kategori": [
+    "Timnas"
+   ],
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/19/6b25e5e62f552-timnas-indonesia-juara-fifa-asean-cup-2026_gemini_1265_711.jpg",
+   "penulis": "Robbi Yanto"
+  },
+  {
+   "judul": "Arsenal Kurang Insting Membunuh",
+   "link": "https://sport.detik.com/sepakbola/liga-inggris/d-8817356/arsenal-kurang-insting-membunuh",
+   "sumber": "detikSport",
+   "waktu": "2026-12-28T13:40:10Z",
+   "ringkasan": "Arsenal gagal menang atas Crystal Palace meski unggul lebih dulu. Mikel Arteta mengakui Arsenal dihukum setelah menyia-nyiakan peluang.",
+   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/arsenal-1798427520445_169.jpeg?w=640&q=90",
+   "id": "67995927ca53",
+   "kategori": [
+    "Liga Inggris"
+   ],
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/arsenal-1798427520445_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Novitasari Dewi Salusi"
+  },
+  {
+   "judul": "Jadi Salah Satu Pemain Baru yang Dimainkan John Herdman di Timnas Indonesia, Intip Profil dan Rekam Jejak Tim Geypens",
+   "link": "https://www.viva.co.id/bola/1953698-jadi-salah-satu-pemain-baru-yang-dimainkan-john-herdman-di-timnas-indonesia-intip-profil-dan-rekam-jejak-tim-geypens",
+   "sumber": "VIVA",
+   "waktu": "2026-12-28T13:26:24Z",
+   "ringkasan": "Profil Tim Geypens, pemain baru Timnas Indonesia pilihan John Herdman, mulai dari perjalanan karier bersama FC Twente dan FC Emmen di Belanda hingga kiprah di Bali United",
+   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/12/6af528a91f6be-tim-geypens_gemini_665_374.jpg",
+   "id": "71672b62f1e4",
+   "kategori": [
+    "Timnas",
+    "Liga Indonesia"
+   ],
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/12/6af528a91f6be-tim-geypens_gemini_1265_711.jpg",
+   "penulis": "Abdul Aziz Masindo"
+  },
+  {
+   "judul": "Igor Tolic: Waktunya Persib untuk Istirahat",
+   "link": "https://sport.detik.com/sepakbola/liga-indonesia/d-8817358/igor-tolic-waktunya-persib-untuk-istirahat",
+   "sumber": "detikSport",
+   "waktu": "2026-12-28T13:20:15Z",
+   "ringkasan": "Persib Bandung sudah menuntaskan laga-laga di tahun 2026. Kini, Maung Bandung mau beristirahat untuk memulihkan energi.",
+   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/23/pelatih-persib-igor-tolic-1798040292373_169.jpeg?w=640&q=90",
+   "id": "9eb68b7ae9e8",
+   "kategori": [
+    "Liga Indonesia"
+   ],
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/23/pelatih-persib-igor-tolic-1798040292373_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Lucas Aditya"
+  },
+  {
+   "judul": "Pochettino Minta MU Nggak Lihat Klasemen Dulu",
+   "link": "https://sport.detik.com/sepakbola/liga-inggris/d-8817357/pochettino-minta-mu-nggak-lihat-klasemen-dulu",
+   "sumber": "detikSport",
+   "waktu": "2026-12-28T13:00:40Z",
+   "ringkasan": "Manchester United sudah keluar dari zona degradasi. Manajer Mauricio Pochettino minta timnya fokus, jangan lihat-lihat klasemen!",
+   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/mauricio-pochettino-1798441034765_169.jpeg?w=640&q=90",
+   "id": "308e1255d725",
+   "kategori": [
+    "Liga Inggris"
+   ],
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/mauricio-pochettino-1798441034765_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Afif Farhan"
+  },
+  {
+   "judul": "Momen Thom Haye Kembali Main! Persib Ditahan Imbang, Igor Tolic: Tapi Kalian Tidak Mendengarkan ...",
+   "link": "https://enamplus.liputan6.com/bola/read/8361111/momen-thom-haye-kembali-main-persib-ditahan-imbang-igor-tolic-tapi-kalian-tidak-mendengarkan",
+   "sumber": "Liputan6",
+   "waktu": "2026-12-28T13:00:00Z",
+   "ringkasan": "Halo Fans Bola. Duel pekan ke-17 BRI Super League 2026/2027 antara Persib Bandung dan PSIM Yogyakarta di Stadion Gelora Bandung Lautan Api, Minggu (27/12/2026), harus berakhir tanpa gol dengan skor 0-0. Pelatih Persib Bandung, Igor Tolic, tetap menerima hasil penutup tahun 2026 tersebut dan menilai performa timnya jauh lebih baik dibanding saat melawan Bhayangkara FC. Meski dominan dalam…",
+   "gambar": "https://cdn0-production-images-kly.akamaized.net/eruNxXIoNkfxouthbnWSDmObomo=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/thumbnails/9427755/original/035375500_1798442669-persib-vs-psim-0-0-b352a4.png",
+   "id": "1da466a46493",
+   "kategori": [
+    "Liga Indonesia"
+   ],
+   "gambar_besar": null,
+   "penulis": null
+  },
+  {
+   "judul": "Ranking FIFA Timnas Indonesia Melonjak 6 Tingkat Sepanjang 2026, Hasil Kerja John Herdman Mulai Terlihat",
+   "link": "https://www.viva.co.id/bola/1953677-ranking-fifa-timnas-indonesia-melonjak-6-tingkat-sepanjang-2026-hasil-kerja-john-herdman-mulai-terlihat",
+   "sumber": "VIVA",
+   "waktu": "2026-12-28T12:58:00Z",
+   "ringkasan": "Timnas Indonesia menutup kalender sepak bola 2026 dengan catatan positif. Skuad Garuda berhasil memperbaiki posisi dalam ranking FIFA dengan kenaikan enam tingkat dibandi",
+   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/20/6b2731889f2a0-timnas-indonesia_gemini_665_374.jpg",
+   "id": "3e6bcfcf1096",
+   "kategori": [
+    "Timnas"
+   ],
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/20/6b2731889f2a0-timnas-indonesia_gemini_1265_711.jpg",
+   "penulis": "Robbi Yanto"
+  },
+  {
+   "judul": "Imbangi Persib, PSIM Raih Satu Poin Penting",
+   "link": "https://sport.detik.com/sepakbola/liga-indonesia/d-8817340/imbangi-persib-psim-raih-satu-poin-penting",
+   "sumber": "detikSport",
+   "waktu": "2026-12-28T12:45:20Z",
+   "ringkasan": "PSIM Yogyakarta mengemas hasil imbang saat melawat ke markas Persib Bandung. Laskar Mataram disebut memetik satu poin penting.",
+   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/07/19/cahya-supriadi-1784450346009_169.webp?w=640&q=90",
+   "id": "ce3fd687babe",
+   "kategori": [
+    "Liga Indonesia"
+   ],
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/07/19/cahya-supriadi-1784450346009_169.webp?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Lucas Aditya"
+  },
+  {
+   "judul": "Chelsea Dekati Papan Atas? Xabi Alonso: Fokus 10 Hari Dulu",
+   "link": "https://sport.detik.com/sepakbola/liga-inggris/d-8817360/chelsea-dekati-papan-atas-xabi-alonso-fokus-10-hari-dulu",
+   "sumber": "detikSport",
+   "waktu": "2026-12-28T12:30:15Z",
+   "ringkasan": "Chelsea menang 3-1 atas Coventry City. The Blues dinilai punya kans dekati papan atas, tapi manajer Xabi Alonso ogah lihat jauh-jauh.",
+   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/xabi-alonso-1798437530388.jpeg?w=640&q=90",
+   "id": "41979f691896",
+   "kategori": [
+    "Liga Inggris"
+   ],
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/xabi-alonso-1798437530388_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Afif Farhan"
+  },
+  {
+   "judul": "Pochettino Mulai Lihat Sinar Kebangkitan Manchester United, Clean Sheet Jadi Sinyal Positif",
+   "link": "https://www.viva.co.id/bola/1953684-pochettino-mulai-lihat-sinar-kebangkitan-manchester-united-clean-sheet-jadi-sinyal-positif",
+   "sumber": "VIVA",
+   "waktu": "2026-12-28T12:26:32Z",
+   "ringkasan": "Mauricio Pochettino menegaskan Manchester United selangkah lebih maju usai menang 2-0 atas Nottingham Forest, tetapi meminta Setan Merah tidak terlena.",
+   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/21/6b2863a8d271e-pelatih-manchester-united-mauricio-pochettino_gemini_665_374.jpg",
+   "id": "1c38525be23a",
+   "kategori": [
+    "Liga Inggris"
+   ],
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/21/6b2863a8d271e-pelatih-manchester-united-mauricio-pochettino_gemini_1265_711.jpg",
+   "penulis": "Abdul Aziz Masindo"
+  },
+  {
+   "judul": "Igor Tolic Bongkar Masalah Persib Bandung, 34 Laga Bikin Waktu Latihan Tersita",
+   "link": "https://www.viva.co.id/bola/1953681-igor-tolic-bongkar-masalah-persib-bandung-34-laga-bikin-waktu-latihan-tersita",
+   "sumber": "VIVA",
+   "waktu": "2026-12-28T12:22:00Z",
+   "ringkasan": "Pelatih Persib Bandung, Igor Tolic, mengungkapkan tantangan yang dihadapi timnya akibat padatnya jadwal pertandingan sepanjang paruh pertama musim 2026/2027. Bukan hanya",
+   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/24/6b2c39314a25f-pelatih-persib-bandung-igor-tolic_gemini_665_374.jpg",
+   "id": "2b03655adca4",
+   "kategori": [
+    "Liga Indonesia"
+   ],
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/24/6b2c39314a25f-pelatih-persib-bandung-igor-tolic_gemini_1265_711.jpg",
+   "penulis": "Robbi Yanto"
+  },
+  {
+   "judul": "Terpuruk di Zona Degradasi, Persebaya Wajib Bangkit di Putaran 2",
+   "link": "https://sport.detik.com/sepakbola/liga-indonesia/d-8817343/terpuruk-di-zona-degradasi-persebaya-wajib-bangkit-di-putaran-2",
+   "sumber": "detikSport",
+   "waktu": "2026-12-28T12:15:10Z",
+   "ringkasan": "Persebaya Surabaya terpuruk di zona degradasi pada putaran pertama Super League 2026/2027. Bajul Ijo mengusung misi bangkit pada sisa musim ini.",
+   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/11/karteker-persebaya-surabaya-uston-nawawi-1796992963056_169.jpeg?w=640&q=90",
+   "id": "4df1b6003b87",
+   "kategori": [
+    "Liga Indonesia"
+   ],
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/11/karteker-persebaya-surabaya-uston-nawawi-1796992963056_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Lucas Aditya"
+  },
+  {
+   "judul": "Persib Gila-gilaan Sepanjang 2026, 55 Pertandingan Jadi Rekor Klub Indonesia",
+   "link": "https://www.viva.co.id/bola/1953679-persib-gila-gilaan-sepanjang-2026-55-pertandingan-jadi-rekor-klub-indonesia",
+   "sumber": "VIVA",
+   "waktu": "2026-12-28T12:07:41Z",
+   "ringkasan": "Persib Bandung mencatatkan aktivitas luar biasa sepanjang 2026. Maung Bandung menjadi klub Indonesia dengan jumlah pertandingan terbanyak setelah melakoni total 55 laga d",
+   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/27/6b30730602220-persib-bandung_gemini_665_374.jpg",
+   "id": "12ddef8a9fd4",
+   "kategori": [
+    "Liga Indonesia"
+   ],
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/27/6b30730602220-persib-bandung_gemini_1265_711.jpg",
+   "penulis": "Robbi Yanto"
+  },
+  {
+   "judul": "Bintang Crystal Palace Tertarik Gabung Manchester United pada Januari 2027",
+   "link": "https://www.liputan6.com/bola/read/8360813/bintang-crystal-palace-tertarik-gabung-manchester-united-pada-januari-2027",
+   "sumber": "Liputan6",
+   "waktu": "2026-12-28T12:00:59Z",
+   "ringkasan": "Pemain andalan Palace ini berminat menjajaki kepindahan ke Manchester United pada bursa transfer Januari 2027.",
+   "gambar": "https://cdn1-production-images-kly.akamaized.net/_Q7k3w35cdyiEedA2PxjZaQtXKU=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/7129632/original/066458500_1779915493-AP26147737905974.jpg",
+   "id": "510acbb73df7",
+   "kategori": [
+    "Liga Inggris"
+   ],
+   "gambar_besar": "https://cdn1-production-images-kly.akamaized.net/mFSTqliItg9qEF-x-GslIQmn93o=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/7129632/original/066458500_1779915493-AP26147737905974.jpg",
+   "penulis": null
+  },
+  {
+   "judul": "'Marcus Rashford Akan Jadi Sumber Gol Utama Man United'",
+   "link": "https://sport.detik.com/sepakbola/liga-inggris/d-8817345/marcus-rashford-akan-jadi-sumber-gol-utama-man-united",
+   "sumber": "detikSport",
+   "waktu": "2026-12-28T12:00:20Z",
+   "ringkasan": "Marcus Rashford mendapat puja-puji usai tampil sip saat Manchester United mengalahkan Nottingham Forest. Dia diyakini akan menjadi sumber gol utama Setan Merah.",
+   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/27/marcus-rashford-1798310718669_169.jpeg?w=640&q=90",
+   "id": "065e6966400e",
+   "kategori": [
+    "Liga Inggris"
+   ],
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/27/marcus-rashford-1798310718669_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Lucas Aditya"
+  },
+  {
+   "judul": "Thomas Frank Geram! Gol Kai Havertz Disorot, Desak VAR Tambah Kamera",
+   "link": "https://www.inews.id/sport/soccer/thomas-frank-geram-gol-kai-havertz-disorot-desak-var-tambah-kamera",
+   "sumber": "iNews",
+   "waktu": "2026-12-28T12:00:00Z",
+   "ringkasan": "Thomas Frank kritik VAR setelah gol Kai Havertz untuk Arsenal tetap disahkan saat melawan Crystal Palace",
+   "gambar": "https://img.inews.id/media/600/files/inews_new/2026/02/11/thomas_frank_resmi_dipecat_tottenham_hotspur_fot.jpg",
+   "id": "6aeaffd374ec",
+   "kategori": [
+    "Liga Inggris"
+   ],
+   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/02/11/thomas_frank_resmi_dipecat_tottenham_hotspur_fot.jpg",
+   "penulis": "Reynaldi Hermawan"
+  },
+  {
+   "judul": "Beda Nasib Vietnam dan Timnas Indonesia, The Golden Star Bidik Rusia Skuad Garuda Masih Menunggu",
+   "link": "https://www.viva.co.id/bola/1953676-beda-nasib-vietnam-dan-timnas-indonesia-the-golden-star-bidik-rusia-skuad-garuda-masih-menunggu",
+   "sumber": "VIVA",
+   "waktu": "2026-12-28T11:56:04Z",
+   "ringkasan": "Vietnam mulai menunjukkan keseriusannya menyiapkan agenda internasional pada Maret 2027. The Golden Star Warriors berpeluang menghadapi Rusia dalam turnamen persahabatan",
+   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/24/6b2caee295627-timnas-indonesia_gemini_665_374.jpg",
+   "id": "a9fccb7bcbc2",
+   "kategori": [
+    "Timnas"
+   ],
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/24/6b2caee295627-timnas-indonesia_gemini_1265_711.jpg",
+   "penulis": "Robbi Yanto"
+  },
+  {
+   "judul": "Timnas Vietnam Hadapi Rusia di FIFA Matchday Maret 2027",
+   "link": "https://www.viva.co.id/bola/1953675-timnas-vietnam-hadapi-rusia-di-fifa-matchday-maret-2027",
+   "sumber": "VIVA",
+   "waktu": "2026-12-28T11:53:50Z",
+   "ringkasan": "Timnas Vietnam mulai mempersiapkan agenda pertandingan internasional untuk FIFA Matchday Maret 2027. Menariknya, The Golden Star Warriors berpeluang menghadapi Rusia dala",
+   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/08/27/6a8f2265a5e0c-timnas-vietnam-juara-piala-aff-2026-usai-kalahkan-thailand-dengan-agregat-4-2_gemini_665_374.jpg",
+   "id": "9e890a7f19df",
+   "kategori": [],
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/08/27/6a8f2265a5e0c-timnas-vietnam-juara-piala-aff-2026-usai-kalahkan-thailand-dengan-agregat-4-2_gemini_1265_711.jpg",
+   "penulis": "Robbi Yanto"
+  },
+  {
+   "judul": "Jay Idzes dan Maarten Paes Lewat, Ini 5 Pemain Timnas Indonesia Paling Banyak Dimainkan Klub Eropa",
+   "link": "https://www.viva.co.id/bola/1953673-jay-idzes-dan-maarten-paes-lewat-ini-5-pemain-timnas-indonesia-paling-banyak-dimainkan-klub-eropa",
+   "sumber": "VIVA",
+   "waktu": "2026-12-28T11:48:15Z",
+   "ringkasan": "Sejumlah pemain diaspora Timnas Indonesia menunjukkan kontribusi penting bersama klub masing-masing di kompetisi Eropa sepanjang paruh pertama musim 2026/2027. Bek Fortun",
+   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/25/6b2e23d0a571e-justin-hubner_gemini_665_374.jpg",
+   "id": "37cf1feded97",
+   "kategori": [
+    "Timnas"
+   ],
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/25/6b2e23d0a571e-justin-hubner_gemini_1265_711.jpg",
+   "penulis": "Robbi Yanto"
+  },
+  {
+   "judul": "Persib Tambah Kontrak Teja Paku Alam",
+   "link": "https://sport.detik.com/sepakbola/liga-indonesia/d-8817272/persib-tambah-kontrak-teja-paku-alam",
+   "sumber": "detikSport",
+   "waktu": "2026-12-28T11:45:25Z",
+   "ringkasan": "Persib Bandung mengikat Teja Paku Alam lebih lama. Kiper berusia 32 tahun itu mendapat kontrak baru dari Maung Bandung.",
+   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/persib-bandung-1796287827429_169.jpeg?w=640&q=90",
+   "id": "c31ab2df6271",
+   "kategori": [
+    "Liga Indonesia"
+   ],
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/03/persib-bandung-1796287827429_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Lucas Aditya"
+  },
+  {
+   "judul": "Eks Pemain Leeds saja Kaget Lihat Raphinha Sedigdaya Ini",
+   "link": "https://sport.detik.com/sepakbola/liga-spanyol/d-8817274/eks-pemain-leeds-saja-kaget-lihat-raphinha-sedigdaya-ini",
+   "sumber": "detikSport",
+   "waktu": "2026-12-28T11:30:25Z",
+   "ringkasan": "Raphinha lagi perkasa betul bersama Barcelona di musim ini. Eks pemain Leeds yang juga rekannya dulu, Pablo Hernandez ikut kaget!",
+   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/06/2308448093-1796531088683.jpeg?w=640&q=90",
+   "id": "d5b25a1efb29",
+   "kategori": [
+    "Liga Spanyol"
+   ],
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/06/2308448093-1796531088683_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Afif Farhan"
+  },
+  {
+   "judul": "Hasil Super League: Arema FC Bungkam Persita, Careca Jadi Pahlawan",
+   "link": "https://www.inews.id/sport/soccer/hasil-super-league-arema-fc-bungkam-persita-careca-jadi-pahlawan",
+   "sumber": "iNews",
+   "waktu": "2026-12-28T11:28:00Z",
+   "ringkasan": "Arema FC mengalahkan Persita Tangerang 1-0 pada pekan ke-17 Super League",
+   "gambar": "https://img.inews.id/media/600/files/inews_new/2026/12/28/arema_fc.jpg",
+   "id": "a05ed36936d2",
+   "kategori": [
+    "Liga Indonesia"
+   ],
+   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/12/28/arema_fc.jpg",
+   "penulis": "Reynaldi Hermawan"
+  },
+  {
+   "judul": "Pochettino: Rashford Pemain Penting, Semoga Bertahan di MU",
+   "link": "https://sport.detik.com/sepakbola/liga-inggris/d-8817273/pochettino-rashford-pemain-penting-semoga-bertahan-di-mu",
+   "sumber": "detikSport",
+   "waktu": "2026-12-28T11:15:10Z",
+   "ringkasan": "Mauricio Pochettino tak ingin kehilangan Marcus Rashford di tengah rumor transfer yang mencuat. Rashford masih penting untuk Manchester United.",
+   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/marcus-rashford-1798395860660_169.jpeg?w=640&q=90",
+   "id": "baa16a69e53a",
+   "kategori": [
+    "Liga Inggris"
+   ],
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/marcus-rashford-1798395860660_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Novitasari Dewi Salusi"
+  },
+  {
    "judul": "Pesan Menyentuh Maarten Paes di Tengah Persaingan Ketat Ajax",
    "link": "https://www.viva.co.id/bola/1953662-pesan-menyentuh-maarten-paes-di-tengah-persaingan-ketat-ajax",
    "sumber": "VIVA",
    "waktu": "2026-12-28T11:13:22Z",
    "ringkasan": "Kiper Timnas Indonesia, Maarten Paes, memiliki ambisi besar bersama Ajax Amsterdam pada musim 2026/2027. Penjaga gawang berusia 28 tahun itu ingin mengantarkan klub raksa",
    "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/24/6b0526da6507c-maarten-paes_gemini_665_374.jpg",
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/24/6b0526da6507c-maarten-paes_gemini_1265_711.jpg",
+   "penulis": "Robbi Yanto",
    "id": "0406b4df1301",
    "kategori": [
     "Timnas"
-   ],
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/24/6b0526da6507c-maarten-paes_gemini_1265_711.jpg",
-   "penulis": "Robbi Yanto"
+   ]
   },
   {
    "judul": "The Jakmania Tak Mau Persija Sekadar Jadi Runner-up, 9 Tuntutan Disampaikan ke Shin Tae-yong dan Manajemen",
@@ -49,12 +832,12 @@
    "waktu": "2026-12-28T11:10:45Z",
    "ringkasan": "Suporter Persija Jakarta, The Jakmania, menyampaikan sembilan tuntutan kepada manajemen, pelatih, dan pemain Macan Kemayoran menjelang bergulirnya putaran kedua Super Lea",
    "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2019/08/28/5d6664660dd89-jakmania-persija_665_374.jpg",
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2019/08/28/5d6664660dd89-jakmania-persija_1265_711.jpg",
+   "penulis": "Robbi Yanto",
    "id": "776345796741",
    "kategori": [
     "Liga Indonesia"
-   ],
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2019/08/28/5d6664660dd89-jakmania-persija_1265_711.jpg",
-   "penulis": "Robbi Yanto"
+   ]
   },
   {
    "judul": "Timnas Indonesia Masuk 2 Besar ASEAN dalam Ranking FIFA 2026",
@@ -63,12 +846,12 @@
    "waktu": "2026-12-28T11:05:56Z",
    "ringkasan": "Timnas Indonesia menutup 2026 dengan catatan positif dalam persaingan sepak bola Asia Tenggara. Skuad Garuda menjadi negara dengan peningkatan peringkat FIFA terbesar ked",
    "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/26/6b2f486edb285-timnas-indonesia_gemini_665_374.jpg",
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/26/6b2f486edb285-timnas-indonesia_gemini_1265_711.jpg",
+   "penulis": "Robbi Yanto",
    "id": "69e23004050e",
    "kategori": [
     "Timnas"
-   ],
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/26/6b2f486edb285-timnas-indonesia_gemini_1265_711.jpg",
-   "penulis": "Robbi Yanto"
+   ]
   },
   {
    "judul": "Chivu Dibela: Kekurangan Dia Hanya Kurang Pengalaman Bukan Kemampuan",
@@ -77,12 +860,12 @@
    "waktu": "2026-12-28T11:00:45Z",
    "ringkasan": "CEO Inter Milan Beppe Marotta mendukung penuh Cristian Chivu. Pelatih Inter itu belakangan dikritik menyusul laju kurang meyakinkan timnya.",
    "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/19/cristian-chivu-1797634952390_169.jpeg?w=640&q=90",
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/19/cristian-chivu-1797634952390_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Okdwitya Karina Sari",
    "id": "2bdb6c77e791",
    "kategori": [
     "Liga Italia"
-   ],
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/19/cristian-chivu-1797634952390_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Okdwitya Karina Sari"
+   ]
   },
   {
    "judul": "Juventus dan AS Roma Berebut Patrick Dorgu, MU Pasang Syarat Tegas",
@@ -91,13 +874,13 @@
    "waktu": "2026-12-28T11:00:00Z",
    "ringkasan": "Juventus dan AS Roma memburu Patrick Dorgu dari Manchester United",
    "gambar": "https://img.inews.id/media/600/files/inews_new/2026/01/05/pemain_muda_manchester_united_patrick_dorgu.jpg",
+   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/01/05/pemain_muda_manchester_united_patrick_dorgu.jpg",
+   "penulis": "Reynaldi Hermawan",
    "id": "7d844bbabbc6",
    "kategori": [
     "Liga Inggris",
     "Liga Italia"
-   ],
-   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/01/05/pemain_muda_manchester_united_patrick_dorgu.jpg",
-   "penulis": "Reynaldi Hermawan"
+   ]
   },
   {
    "judul": "Setelah 49 Hari, Man United Keluar dari Zona Degradasi",
@@ -106,12 +889,12 @@
    "waktu": "2026-12-28T10:40:45Z",
    "ringkasan": "Manchester United sementara terlepas dari zona degradasi di Liga Inggris. Setan Merah membutuhkan waktu 49 hari untuk meninggalkan zona merah.",
    "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/manchester-united-1798406117248_169.jpeg?w=640&q=90",
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/manchester-united-1798406117248_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Lucas Aditya",
    "id": "9a697f10625a",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/manchester-united-1798406117248_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Lucas Aditya"
+   ]
   },
   {
    "judul": "4 Kali Kalah Beruntun, Arema FC Akhirnya Bangkit dan Bikin Persita Merana",
@@ -120,12 +903,12 @@
    "waktu": "2026-12-28T10:34:15Z",
    "ringkasan": "Arema FC akhirnya bangkit setelah empat kekalahan beruntun dengan menaklukkan Persita Tangerang 1-0 di pekan ke-17 Super League 2026/2027 lewat gol Careca.",
    "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/28/6b323968bc988-laga-arema-fc-vs-persita_gemini_665_374.jpg",
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/28/6b323968bc988-laga-arema-fc-vs-persita_gemini_1265_711.jpg",
+   "penulis": "Abdul Aziz Masindo",
    "id": "b9015d3fd855",
    "kategori": [
     "Liga Indonesia"
-   ],
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/28/6b323968bc988-laga-arema-fc-vs-persita_gemini_1265_711.jpg",
-   "penulis": "Abdul Aziz Masindo"
+   ]
   },
   {
    "judul": "BRI Super League 2026/2027: Arema Akhiri 4 Kekalahan Beruntun, Bekuk Persita",
@@ -134,12 +917,12 @@
    "waktu": "2026-12-28T10:33:44Z",
    "ringkasan": "Careca menjadi pahlawan kemenangan Arema pada laga BRI Super League yang berlangsung di Stadion Kanjuruhan.",
    "gambar": "https://cdn0-production-images-kly.akamaized.net/ddrqYQ2FcHNNoF7-jPgUFtoTbYw=/0x0:0x0/673x379/filters:quality(75):strip_icc():format(webp):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-color-landscape-new.png,573,20,0)/kly-media-production/medias/5315665/original/049375700_1755165938-20250808AA_BRI_Super_League_Persebaya_Surabaya_Vs_PSIM_Yogyakarta__2_of_75_.jpg",
+   "gambar_besar": "https://cdn0-production-images-kly.akamaized.net/PaZqZKzcr_bksoTbTOLI4x0DMM4=/0x0:0x0/1200x675/filters:quality(75):strip_icc():format(jpeg):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-color-landscape-new.png,1100,20,0)/kly-media-production/medias/5315665/original/049375700_1755165938-20250808AA_BRI_Super_League_Persebaya_Surabaya_Vs_PSIM_Yogyakarta__2_of_75_.jpg",
+   "penulis": null,
    "id": "59cdb0fb7a89",
    "kategori": [
     "Liga Indonesia"
-   ],
-   "gambar_besar": "https://cdn0-production-images-kly.akamaized.net/PaZqZKzcr_bksoTbTOLI4x0DMM4=/0x0:0x0/1200x675/filters:quality(75):strip_icc():format(jpeg):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-color-landscape-new.png,1100,20,0)/kly-media-production/medias/5315665/original/049375700_1755165938-20250808AA_BRI_Super_League_Persebaya_Surabaya_Vs_PSIM_Yogyakarta__2_of_75_.jpg",
-   "penulis": null
+   ]
   },
   {
    "judul": "Harry Maguire Sebut Perubahan Permainan Manchester United di Bawah Pochettino",
@@ -148,12 +931,12 @@
    "waktu": "2026-12-28T10:30:59Z",
    "ringkasan": "Harry Maguire menilai Manchester United mulai menunjukkan pola permainan dan intensitas yang diinginkan Mauricio Pochettino.",
    "gambar": "https://cdn1-production-images-kly.akamaized.net/hZyI3YqrPUyfUdVUf_zcaMUIUEg=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/4627074/original/096585400_1698471373-AP23297743459632__1_.jpg",
+   "gambar_besar": "https://cdn1-production-images-kly.akamaized.net/F9BvuUF020Y8QxCXVEUBf76AYvg=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4627074/original/096585400_1698471373-AP23297743459632__1_.jpg",
+   "penulis": null,
    "id": "216462d3da68",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": "https://cdn1-production-images-kly.akamaized.net/F9BvuUF020Y8QxCXVEUBf76AYvg=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4627074/original/096585400_1698471373-AP23297743459632__1_.jpg",
-   "penulis": null
+   ]
   },
   {
    "judul": "Hasil Super League: Arema FC Takukkan Persita 1-0",
@@ -162,12 +945,12 @@
    "waktu": "2026-12-28T10:24:54Z",
    "ringkasan": "Arema FC mampu menaklukkan Persita Tangerang 1-0 dalam lanjutan Super League. Singo Edan menang tipis 1-0 atas Pendekar Cisadane.",
    "gambar": "https://akcdn.detik.net.id/community/media/visual/2025/08/30/logo-bri-superleague-1756516351046_169.jpeg?w=640&q=90",
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2025/08/30/logo-bri-superleague-1756516351046_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Lucas Aditya",
    "id": "761bcbd9b173",
    "kategori": [
     "Liga Indonesia"
-   ],
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2025/08/30/logo-bri-superleague-1756516351046_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Lucas Aditya"
+   ]
   },
   {
    "judul": "Sanksi Transfer Oxford United Tak Berlaku untuk Pemain Gratis, Mitchell Baker Bisa jadi Target",
@@ -176,10 +959,10 @@
    "waktu": "2026-12-28T10:02:28Z",
    "ringkasan": "Oxford United milik Erick Thohir terkena sanksi transfer Januari 2027, tetapi masih bisa merekrut pemain gratis. Mitchell Baker jadi opsi potensial di bursa mendatang.",
    "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/02/6b0f9b20753fb-mitchell-baker_gemini_665_374.jpg",
-   "id": "927cd832f7f5",
-   "kategori": [],
    "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/02/6b0f9b20753fb-mitchell-baker_gemini_1265_711.jpg",
-   "penulis": "Abdul Aziz Masindo"
+   "penulis": "Abdul Aziz Masindo",
+   "id": "927cd832f7f5",
+   "kategori": []
   },
   {
    "judul": "Real Madrid Ragu Bermimpi Duetkan Mbappe-Haaland",
@@ -188,12 +971,12 @@
    "waktu": "2026-12-28T10:00:20Z",
    "ringkasan": "Real Madrid ragu bermimpi untuk menduetkan dua striker terbaik saat ini, Kylian Mbappe dan Erling Haaland. Keduanya dinilai tidak cocok.",
    "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/06/27/haaland-mbappe-1782558103843.jpeg?w=640&q=90",
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/06/27/haaland-mbappe-1782558103843_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Afif Farhan",
    "id": "97779fc8baf1",
    "kategori": [
     "Liga Spanyol"
-   ],
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/06/27/haaland-mbappe-1782558103843_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Afif Farhan"
+   ]
   },
   {
    "judul": "Tak Terduga! STY Tiba-Tiba Bongkar Kebiasaan Buruk Pemain Persija, Malah Puji Kegigihan PSS Sleman",
@@ -202,12 +985,12 @@
    "waktu": "2026-12-28T10:00:00Z",
    "ringkasan": "Shin Tae-yong mengakui pencapaian Persija Jakarta pada putaran pertama BRI Super League 2026/2027 belum sesuai dengan ekspektasinya. Kegagalan meraih status juara paruh musim setelah ditahan imbang PSS Sleman 2-2 membuat pelatih asal Korea Selatan itu merasa kecewa. Persija kini harus turun ke posisi kedua klasemen dengan 36 poin. Shin Tae-yong menegaskan timnya perlu melakukan introspeksi…",
    "gambar": "https://cdn1-production-images-kly.akamaized.net/nO2lUlaYU6l-02nsmj9jWIAO0fE=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/thumbnails/9427744/original/006797600_1798441483-persija-buruk-020d2e.png",
+   "gambar_besar": null,
+   "penulis": null,
    "id": "318f750cea1a",
    "kategori": [
     "Liga Indonesia"
-   ],
-   "gambar_besar": null,
-   "penulis": null
+   ]
   },
   {
    "judul": "Inter Milan Siap Selamatkan Gianluigi Donnarumma dari Mimpi Buruk di Man City",
@@ -216,13 +999,13 @@
    "waktu": "2026-12-28T10:00:00Z",
    "ringkasan": "Inter Milan serius mempertimbangkan transfer Gianluigi Donnarumma dari Manchester City",
    "gambar": "https://img.inews.id/media/600/files/inews_new/2026/12/27/gianluigi_donnarumma.jpg",
+   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/12/27/gianluigi_donnarumma.jpg",
+   "penulis": "Reynaldi Hermawan",
    "id": "42feac34409d",
    "kategori": [
     "Liga Inggris",
     "Liga Italia"
-   ],
-   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/12/27/gianluigi_donnarumma.jpg",
-   "penulis": "Reynaldi Hermawan"
+   ]
   },
   {
    "judul": "Tielemans: MU Solid di Belakang, Kreatif di Depan",
@@ -231,12 +1014,12 @@
    "waktu": "2026-12-28T09:40:45Z",
    "ringkasan": "Manchester United memetik kemenangan atas Nottingham Forest. Youri Tielemans menilai bahwa Setan Merah solid saat bertahan dan kreatif dalam menyerang.",
    "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/11/04/manchester-united-1793746055554_169.jpeg?w=640&q=90",
+   "gambar_besar": null,
+   "penulis": null,
    "id": "6210a702d213",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": null,
-   "penulis": null
+   ]
   },
   {
    "judul": "Timnas Indonesia Tak Perlu Lewati Ronde 1 Kualifikasi Piala Dunia 2030, Begini Formatnya",
@@ -245,12 +1028,12 @@
    "waktu": "2026-12-28T09:30:25Z",
    "ringkasan": "Timnas Indonesia langsung tampil di Ronde 2 Kualifikasi Piala Dunia 2030 tanpa melewati Ronde 1. Simak format, jadwal, dan peluang Garuda menuju putaran final.",
    "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/10/06/6ac4838ec037c-timnas-indonesia-juara-fifa-asean-cup-2026_gemini_665_374.jpg",
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/10/06/6ac4838ec037c-timnas-indonesia-juara-fifa-asean-cup-2026_gemini_1265_711.jpg",
+   "penulis": "Abdul Aziz Masindo",
    "id": "3cad1e3f9ce4",
    "kategori": [
     "Timnas"
-   ],
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/10/06/6ac4838ec037c-timnas-indonesia-juara-fifa-asean-cup-2026_gemini_1265_711.jpg",
-   "penulis": "Abdul Aziz Masindo"
+   ]
   },
   {
    "judul": "Modric Tidak Tua di Mata Amorim",
@@ -259,12 +1042,12 @@
    "waktu": "2026-12-28T09:20:15Z",
    "ringkasan": "Luka Modric berusia 41 tahun tapi masih jadi andalan AC Milan. Pelatih Ruben Amorim tidak melihat usia Modric, tuh!",
    "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/luka-modric-1798440399073.jpeg?w=640&q=90",
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/luka-modric-1798440399073_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Afif Farhan",
    "id": "7c17b1bd0f50",
    "kategori": [
     "Liga Italia"
-   ],
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/luka-modric-1798440399073_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Afif Farhan"
+   ]
   },
   {
    "judul": "Youri Tielemans Ungkap Kunci Kemenangan Manchester United atas Nottingham Forest",
@@ -273,12 +1056,12 @@
    "waktu": "2026-12-28T09:00:34Z",
    "ringkasan": "Youri Tielemans menilai Manchester United mampu mengendalikan permainan dan tampil solid saat menang 2-0 atas Nottingham Forest.",
    "gambar": "https://cdn1-production-images-kly.akamaized.net/kWuM5tAQyYHlH24MUuhdQaDV3Js=/0x89:1024x666/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9427435/original/027136400_1798409186-AP26361681487524.jpg",
+   "gambar_besar": "https://cdn1-production-images-kly.akamaized.net/iAgF_G0t0og3AzLX4Q3rpSYK3HY=/0x89:1024x666/1200x675/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9427435/original/027136400_1798409186-AP26361681487524.jpg",
+   "penulis": null,
    "id": "689baf186059",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": "https://cdn1-production-images-kly.akamaized.net/iAgF_G0t0og3AzLX4Q3rpSYK3HY=/0x89:1024x666/1200x675/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9427435/original/027136400_1798409186-AP26361681487524.jpg",
-   "penulis": null
+   ]
   },
   {
    "judul": "Guardiola ke Klopp: Kamu Itu Sakit Kepalaku",
@@ -287,10 +1070,10 @@
    "waktu": "2026-12-28T09:00:10Z",
    "ringkasan": "Pep Guardiola kirim voice note ke Juergen Klopp. Keduanya dulu rival di lapangan, tapi kini rasa hormat di antaranya masih tinggi.",
    "gambar": "https://akcdn.detik.net.id/community/media/visual/2024/05/20/pep-guardiola-juergen-klopp.jpeg?w=640&q=90",
-   "id": "d3f21380d8c1",
-   "kategori": [],
    "gambar_besar": "https://awsimages.detik.net.id/api/wm/2024/05/20/pep-guardiola-juergen-klopp_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Afif Farhan"
+   "penulis": "Afif Farhan",
+   "id": "d3f21380d8c1",
+   "kategori": []
   },
   {
    "judul": "MU Bisa Pulangkan Scott McTominay dari Napoli, Trabzonspor Jadi Pesaing Serius",
@@ -299,13 +1082,13 @@
    "waktu": "2026-12-28T09:00:00Z",
    "ringkasan": "Manchester United memantau Scott McTominay setelah Napoli memasang harga Rp588,3 miliar.",
    "gambar": "https://img.inews.id/media/600/files/inews_new/2025/05/24/gelandang_napoli_scott_mctominay.jpg",
+   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2025/05/24/gelandang_napoli_scott_mctominay.jpg",
+   "penulis": "Reynaldi Hermawan",
    "id": "60adf68fb9e3",
    "kategori": [
     "Liga Inggris",
     "Liga Italia"
-   ],
-   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2025/05/24/gelandang_napoli_scott_mctominay.jpg",
-   "penulis": "Reynaldi Hermawan"
+   ]
   },
   {
    "judul": "Persib Gagal Tembus 3 Besar Klasemen Super League usai Ditahan Imbang PSIM",
@@ -314,12 +1097,12 @@
    "waktu": "2026-12-28T08:59:48Z",
    "ringkasan": "Klasemen Super League 2026/2027 terbaru usai Persib ditahan PSIM 0-0. Maung Bandung tertahan di posisi keempat, gagal salip Persita dan dibayangi Bali United.",
    "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/27/6b31178aa89f9-laga-persib-vs-psim-jogja_gemini_665_374.jpg",
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/27/6b31178aa89f9-laga-persib-vs-psim-jogja_gemini_1265_711.jpg",
+   "penulis": "Abdul Aziz Masindo",
    "id": "7755753e88de",
    "kategori": [
     "Liga Indonesia"
-   ],
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/27/6b31178aa89f9-laga-persib-vs-psim-jogja_gemini_1265_711.jpg",
-   "penulis": "Abdul Aziz Masindo"
+   ]
   },
   {
    "judul": "Pintu Keluar Marcus Rashford dari MU Sudah Ditutup",
@@ -328,12 +1111,12 @@
    "waktu": "2026-12-28T08:41:13Z",
    "ringkasan": "Mauricio Pochettino menegaskan Marcus Rashford tidak akan meninggalkan Manchester United pada Januari 2027",
    "gambar": "https://cdn1-production-images-kly.akamaized.net/pw8jGOi5gls-30pX1W8k82uOCUU=/0x59:1024x636/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9427436/original/032875900_1798409186-AP26361638511301.jpg",
+   "gambar_besar": "https://cdn1-production-images-kly.akamaized.net/DGcOX8ROzj_q5lWXgrI8v5cj_eM=/0x59:1024x636/1200x675/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9427436/original/032875900_1798409186-AP26361638511301.jpg",
+   "penulis": null,
    "id": "43a7a2d7a428",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": "https://cdn1-production-images-kly.akamaized.net/DGcOX8ROzj_q5lWXgrI8v5cj_eM=/0x59:1024x636/1200x675/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9427436/original/032875900_1798409186-AP26361638511301.jpg",
-   "penulis": null
+   ]
   },
   {
    "judul": "Roy Keane: Rashford Punya Peluang Jadi Pahlawan Man United",
@@ -342,12 +1125,12 @@
    "waktu": "2026-12-28T08:40:25Z",
    "ringkasan": "Marcus Rashford menjadi salah satu penentu kemenangan Manchester United atas Nottingham Forest. Rashy diyakini bisa menjadi pahlawan Setan Merah musim ini.",
    "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/marcus-rashford-1798395860660_169.jpeg?w=640&q=90",
+   "gambar_besar": null,
+   "penulis": null,
    "id": "b67c13b89bcd",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": null,
-   "penulis": null
+   ]
   },
   {
    "judul": "Arsenal Harus Rekrut Penyerang Baru pada Januari 2027",
@@ -356,12 +1139,12 @@
    "waktu": "2026-12-28T08:30:55Z",
    "ringkasan": "Ian Wright menilai Arsenal membutuhkan tambahan pemain di lini serang setelah ditahan imbang Crystal Palace 1-1",
    "gambar": "https://cdn0-production-images-kly.akamaized.net/eoXdle2gBdAnMBQv7GSmQY1xClg=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9344770/original/076002700_1789001443-ARSENAL.jpg",
+   "gambar_besar": "https://cdn0-production-images-kly.akamaized.net/2C8TkQlSbB-4GxEvWu3nmXGbT6A=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9344770/original/076002700_1789001443-ARSENAL.jpg",
+   "penulis": null,
    "id": "8f8e7bb3b96f",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": "https://cdn0-production-images-kly.akamaized.net/2C8TkQlSbB-4GxEvWu3nmXGbT6A=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9344770/original/076002700_1789001443-ARSENAL.jpg",
-   "penulis": null
+   ]
   },
   {
    "judul": "Sedang Berlangsung! Link Live Streaming Arema Vs Persita, Careca dan Ramalingom jadi Andalan",
@@ -370,12 +1153,12 @@
    "waktu": "2026-12-28T08:29:49Z",
    "ringkasan": "Sedang berlangsung Arema FC vs Persita di BRI Super League 2026/2027. Careca dan Ramalingom jadi andalan, simak susunan pemain dan link live streaming di sini.",
    "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/29/6b0c0739b3e73-persib-tumbang-1-2-dari-persita_gemini_665_374.jpg",
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/29/6b0c0739b3e73-persib-tumbang-1-2-dari-persita_gemini_1265_711.jpg",
+   "penulis": "Abdul Aziz Masindo",
    "id": "2fded7430fbd",
    "kategori": [
     "Liga Indonesia"
-   ],
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/29/6b0c0739b3e73-persib-tumbang-1-2-dari-persita_gemini_1265_711.jpg",
-   "penulis": "Abdul Aziz Masindo"
+   ]
   },
   {
    "judul": "Arsenal Dituding Berpuas Diri, Malah Beri Harapan Lawan-lawannya",
@@ -384,12 +1167,12 @@
    "waktu": "2026-12-28T08:20:30Z",
    "ringkasan": "Arsenal dinilai mengendur dan berpuas diri usai diimbangi Crystal Palace. Arsenal pun diwanti-wanti soal fokus yang hilang.",
    "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/arsenal-1798434585788_169.jpeg?w=640&q=90",
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/arsenal-1798434585788_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Novitasari Dewi Salusi",
    "id": "7297a43124c5",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/arsenal-1798434585788_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Novitasari Dewi Salusi"
+   ]
   },
   {
    "judul": "Carlos Pena Tak Mau Persita Terbuai Klasemen, Singgung Tekanan Arema FC",
@@ -398,12 +1181,12 @@
    "waktu": "2026-12-28T08:19:38Z",
    "ringkasan": "Arema FC menghadapi Persita Tangerang di Stadion Kanjuruhan pada pekan ke-17 Super League 2026/2027. Pendekar Cisadane memburu 35 poin, sementara Singo Edan bangkit",
    "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/29/6b0bbd590cbc7-carlos-pena_gemini_665_374.jpg",
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/29/6b0bbd590cbc7-carlos-pena_gemini_1265_711.jpg",
+   "penulis": "Abdul Aziz Masindo",
    "id": "63d52d14ba47",
    "kategori": [
     "Liga Indonesia"
-   ],
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/29/6b0bbd590cbc7-carlos-pena_gemini_1265_711.jpg",
-   "penulis": "Abdul Aziz Masindo"
+   ]
   },
   {
    "judul": "Arema FC Dibayangi 4 Kekalahan Beruntun, Mauricio Souza Tantang Singo Edan Bangkit",
@@ -412,12 +1195,12 @@
    "waktu": "2026-12-28T08:10:17Z",
    "ringkasan": "Arema FC menghadapi Persita Tangerang pada pekan ke-17 Super League 2026/2027. Mauricio Souza berupaya bangkitkan Singo Edan usai empat kekalahan beruntun",
    "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/24/6b2d1cda8960d-pelatih-arema-fc-mauricio-de-souza_gemini_665_374.jpg",
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/24/6b2d1cda8960d-pelatih-arema-fc-mauricio-de-souza_gemini_1265_711.jpg",
+   "penulis": "Abdul Aziz Masindo",
    "id": "0083e6a007f8",
    "kategori": [
     "Liga Indonesia"
-   ],
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/24/6b2d1cda8960d-pelatih-arema-fc-mauricio-de-souza_gemini_1265_711.jpg",
-   "penulis": "Abdul Aziz Masindo"
+   ]
   },
   {
    "judul": "MU Akhirnya Clean Sheet, Ini Kata Harry Maguire",
@@ -426,12 +1209,12 @@
    "waktu": "2026-12-28T08:00:25Z",
    "ringkasan": "Manchester United menang 2-0 atas Nottingham Forest. MU akhirnya clean sheet, Harry Maguire girang!",
    "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/harry-maguire-1798433727391.jpeg?w=640&q=90",
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/harry-maguire-1798433727391_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Afif Farhan",
    "id": "a172c0624113",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/harry-maguire-1798433727391_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Afif Farhan"
+   ]
   },
   {
    "judul": "Dua Raksasa Prancis Berebut Striker Muda Liverpool Jagoan Jurgen Klopp",
@@ -440,12 +1223,12 @@
    "waktu": "2026-12-28T08:00:00Z",
    "ringkasan": "Marseille dan AS Monaco dikabarkan berebut penyerang muda Liverpool",
    "gambar": "https://img.inews.id/media/600/files/inews_new/2026/12/28/jayden_danns.jpg",
+   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/12/28/jayden_danns.jpg",
+   "penulis": "Reynaldi Hermawan",
    "id": "4ff9525a6733",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/12/28/jayden_danns.jpg",
-   "penulis": "Reynaldi Hermawan"
+   ]
   },
   {
    "judul": "Adriano Galliani Pasang Target Gila untuk Roberto Mancini, Italia Wajib Juara Euro 2028!",
@@ -454,10 +1237,10 @@
    "waktu": "2026-12-28T07:58:00Z",
    "ringkasan": "Adriano Galliani menuntut Roberto Mancini membawa Timnas Italia juara Euro 2028",
    "gambar": "https://img.inews.id/media/600/files/inews_new/2025/06/12/roberto_mancini_berharap_bisa_kembali_melatih_timn.jpg",
-   "id": "4f6f1bae4d8a",
-   "kategori": [],
    "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2025/06/12/roberto_mancini_berharap_bisa_kembali_melatih_timn.jpg",
-   "penulis": "Reynaldi Hermawan"
+   "penulis": "Reynaldi Hermawan",
+   "id": "4f6f1bae4d8a",
+   "kategori": []
   },
   {
    "judul": "3 Pemain Naturalisasi Baru yang Berpeluang Debut di Timnas Indonesia pada FIFA Matchday Maret 2027",
@@ -466,12 +1249,12 @@
    "waktu": "2026-12-28T07:47:15Z",
    "ringkasan": "Timnas Indonesia berpeluang diperkuat tiga pemain naturalisasi pada Maret 2027. Taisei Marukawa, Jordy Wehrmann, dan Noah Adnan punya perkembangan berbeda.",
    "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/28/6b3212ceb1bed-taisei-marukawa_gemini_665_374.jpg",
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/28/6b3212ceb1bed-taisei-marukawa_gemini_1265_711.jpg",
+   "penulis": "Ecep Suwardaniyasa",
    "id": "62baf83904f9",
    "kategori": [
     "Timnas"
-   ],
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/28/6b3212ceb1bed-taisei-marukawa_gemini_1265_711.jpg",
-   "penulis": "Ecep Suwardaniyasa"
+   ]
   },
   {
    "judul": "Real Madrid di 2027, Mau Semua Piala!",
@@ -480,12 +1263,12 @@
    "waktu": "2026-12-28T07:40:40Z",
    "ringkasan": "Real Madrid sudah puasa trofi dua musim beruntun. Di tahun 2027 alias pada akhir musim ini, para petinggi klub mau semua trofi!",
    "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/11/25/2306717075-1795557646958.jpeg?w=640&q=90",
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/11/25/2306717075-1795557646958_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Afif Farhan",
    "id": "d404b9d19e8c",
    "kategori": [
     "Liga Spanyol"
-   ],
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/11/25/2306717075-1795557646958_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Afif Farhan"
+   ]
   },
   {
    "judul": "Nasib Marcus Rashford Berubah Usai Bantu Manchester United Gasak Nottingham Forest",
@@ -494,12 +1277,12 @@
    "waktu": "2026-12-28T07:29:19Z",
    "ringkasan": "Rashford baru saja mengakhiri paceklik golnya bersama Manchester United yang sudah berlangsung selama lebih dari dua tahun.",
    "gambar": "https://cdn1-production-images-kly.akamaized.net/d1qgbBjLRv75LXCK9eOFng8nyio=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9342706/original/086664900_1788789616-marcus.jpg",
+   "gambar_besar": "https://cdn1-production-images-kly.akamaized.net/iDaCLGIvdtAWLUxkoivC_qS5IlM=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9342706/original/086664900_1788789616-marcus.jpg",
+   "penulis": null,
    "id": "ad28f6f8a343",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": "https://cdn1-production-images-kly.akamaized.net/iDaCLGIvdtAWLUxkoivC_qS5IlM=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9342706/original/086664900_1788789616-marcus.jpg",
-   "penulis": null
+   ]
   },
   {
    "judul": "Joao Pedro Sang Pembeda",
@@ -508,12 +1291,12 @@
    "waktu": "2026-12-28T07:20:25Z",
    "ringkasan": "Joao Pedro kembali tampil tajam buat Chelsea. Penyerang Brasil itu memang membawa perbedaan besar bagi The Blues.",
    "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/joao-pedrochelseacoventry-city-vs-chelsealiga-inggrispremier-league-1798428167918_169.jpeg?w=640&q=90",
+   "gambar_besar": null,
+   "penulis": null,
    "id": "416e278ad6f7",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": null,
-   "penulis": null
+   ]
   },
   {
    "judul": "5 Pemain Timnas Indonesia yang Diprediksi Jadi Tulang Punggung Garuda di Kualifikasi Piala Dunia 2030",
@@ -522,12 +1305,12 @@
    "waktu": "2026-12-28T07:05:13Z",
    "ringkasan": "Emil Audero, Jay Idzes, Calvin Verdonk, Ole Romeny, dan Mitchell Baker masuk proyeksi tulang punggung Timnas Indonesia menuju Kualifikasi Piala Dunia 2030.",
    "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/28/6b3209746c2b3-mitchell-baker_gemini_665_374.jpg",
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/28/6b3209746c2b3-mitchell-baker_gemini_1265_711.jpg",
+   "penulis": "Ecep Suwardaniyasa",
    "id": "9e8b8fe23cdc",
    "kategori": [
     "Timnas"
-   ],
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/28/6b3209746c2b3-mitchell-baker_gemini_1265_711.jpg",
-   "penulis": "Ecep Suwardaniyasa"
+   ]
   },
   {
    "judul": "Duh! Arsenal 0 Clean Sheet di 9 Laga Terakhir",
@@ -536,12 +1319,12 @@
    "waktu": "2026-12-28T07:00:15Z",
    "ringkasan": "Hasil seri 1-1 melawan Crystal Palace memperpanjang satu tren negatif Arsenal. The Gunners selalu kebobolan dalam sembilan pertandingan terakhirnya.",
    "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/arsenal-1798428816297_169.jpeg?w=640&q=90",
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/arsenal-1798428816297_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Novitasari Dewi Salusi",
    "id": "7134cba7a1f2",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/arsenal-1798428816297_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Novitasari Dewi Salusi"
+   ]
   },
   {
    "judul": "Kejutan John Herdman Soal Naturalisasi Timnas Jelang Kualifikasi Piala Dunia: Pemain dari Eropa ...",
@@ -550,12 +1333,12 @@
    "waktu": "2026-12-28T07:00:00Z",
    "ringkasan": "Pelatih Timnas Indonesia, John Herdman, mulai menyiapkan agenda penting untuk menyambut tahun 2027. Pelatih asal Inggris itu berencana memanggil 25 pemain untuk mengikuti pemusatan latihan (TC) pada Januari mendatang. Menurutnya, ada calon pemain yang berasal dari Eropa yang ingin dilihatnya di TC mendatang. Tahun 2027 akan menjadi periode penting bagi Timnas Indonesia. Skuad Garuda dijadwalkan…",
    "gambar": "https://cdn1-production-images-kly.akamaized.net/aCo2E0XpGcmt8bt_O7O_sf7Mtt8=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/thumbnails/9427602/original/090501500_1798434876-john-naturalisasi-070443.png",
+   "gambar_besar": "https://cdn1-production-images-kly.akamaized.net/Y_AP39xFOv2XJe0WR-T-FWYP6Ug=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/thumbnails/9427602/original/090501500_1798434876-john-naturalisasi-070443.png",
+   "penulis": "Harwanto Bimo Pratomo",
    "id": "e89dddaa9753",
    "kategori": [
     "Timnas"
-   ],
-   "gambar_besar": "https://cdn1-production-images-kly.akamaized.net/Y_AP39xFOv2XJe0WR-T-FWYP6Ug=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/thumbnails/9427602/original/090501500_1798434876-john-naturalisasi-070443.png",
-   "penulis": "Harwanto Bimo Pratomo"
+   ]
   },
   {
    "judul": "Baju Bintang Real Madrid Robek usai Dikerumuni Penonton, Polisi Turun Tangan",
@@ -564,12 +1347,12 @@
    "waktu": "2026-12-28T07:00:00Z",
    "ringkasan": "Yan Diomande dikepung penonton saat menghadiri konser Himra di Pantai Gading",
    "gambar": "https://img.inews.id/media/600/files/inews_new/2026/10/19/real_madrid_kylian_mbappe_yan_diomande.jpg",
+   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/10/19/real_madrid_kylian_mbappe_yan_diomande.jpg",
+   "penulis": "Reynaldi Hermawan",
    "id": "ef318a42233d",
    "kategori": [
     "Liga Spanyol"
-   ],
-   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/10/19/real_madrid_kylian_mbappe_yan_diomande.jpg",
-   "penulis": "Reynaldi Hermawan"
+   ]
   },
   {
    "judul": "Kisah King Polo si Raja Tarkam, Ketika Talenta Lapangan Kampung Mencuri Panggung",
@@ -578,10 +1361,10 @@
    "waktu": "2026-12-28T06:56:30Z",
    "ringkasan": "Di tengah gemerlap sepak bola profesional yang dipenuhi nama-nama besar, pesona sepak bola tarkam (antarkampung) ternyata tak pernah kehilangan daya tarik.",
    "gambar": "https://pict.sindonews.com/dyn/850/pena/news/2026/12/28/11/1787895/kisah-king-polo-si-raja-tarkam-ketika-talenta-lapangan-kampung-mencuri-panggung-pon.jpg",
-   "id": "55d70672dce4",
-   "kategori": [],
    "gambar_besar": "https://pict.sindonews.com/dyn/850/pena/news/2026/12/28/11/1787895/kisah-king-polo-si-raja-tarkam-ketika-talenta-lapangan-kampung-mencuri-panggung-pon.jpg",
-   "penulis": null
+   "penulis": null,
+   "id": "55d70672dce4",
+   "kategori": []
   },
   {
    "judul": "Persib dan Persija Berbagi Panggung, Ini 11 Pemain Termahal di Super League 2026/2027",
@@ -590,12 +1373,12 @@
    "waktu": "2026-12-28T06:56:12Z",
    "ringkasan": "Persib Bandung dan Persija Jakarta berbagi tempat dalam Starting XI pemain termahal Super League 2026/2027. Siapa saja 11 pemain dengan nilai pasar tertinggi?",
    "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/28/6b320735424ab-persija-vs-persib_gemini_665_374.jpg",
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/28/6b320735424ab-persija-vs-persib_gemini_1265_711.jpg",
+   "penulis": "Ecep Suwardaniyasa",
    "id": "cd88a215497d",
    "kategori": [
     "Liga Indonesia"
-   ],
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/28/6b320735424ab-persija-vs-persib_gemini_1265_711.jpg",
-   "penulis": "Ecep Suwardaniyasa"
+   ]
   },
   {
    "judul": "Bobotoh Masih Ingat Federico Barba? Eks Bek Andalan Persib Bawa Palermo Juara Paruh Musim Serie B",
@@ -604,13 +1387,13 @@
    "waktu": "2026-12-28T06:40:48Z",
    "ringkasan": "Federico Barba ikut mengantar Palermo juara paruh musim Serie B 2026/2027. Mantan bek Persib itu semakin dekat dengan peluang promosi ke Serie A musim ini.",
    "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/28/6b3203e914ba9-federico-barba_gemini_665_374.jpg",
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/28/6b3203e914ba9-federico-barba_gemini_1265_711.jpg",
+   "penulis": "Ecep Suwardaniyasa",
    "id": "13a81d947769",
    "kategori": [
     "Liga Indonesia",
     "Liga Italia"
-   ],
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/28/6b3203e914ba9-federico-barba_gemini_1265_711.jpg",
-   "penulis": "Ecep Suwardaniyasa"
+   ]
   },
   {
    "judul": "Cristiano Ronaldo Menuju 1.000 Gol, Kalau Pele Berapa sih Golnya?",
@@ -619,10 +1402,10 @@
    "waktu": "2026-12-28T06:40:10Z",
    "ringkasan": "Cristiano Ronaldo delapan gol lagi menuju 1.000 gol. Kalau gol mendiang Pele, catatannya berbeda-beda dan ada yang sebut sudah 1.000 gol lebih!",
    "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/17/cristiano-ronaldo-1797460630089.jpeg?w=640&q=90",
-   "id": "b9b83e058d1c",
-   "kategori": [],
    "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/17/cristiano-ronaldo-1797460630089_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Afif Farhan"
+   "penulis": "Afif Farhan",
+   "id": "b9b83e058d1c",
+   "kategori": []
   },
   {
    "judul": "Daftar 25 Pemain yang Diprediksi Dipanggil John Herdman ke TC Timnas Indonesia di Bali, Ada Diaspora!",
@@ -631,12 +1414,12 @@
    "waktu": "2026-12-28T06:36:33Z",
    "ringkasan": "John Herdman diprediksi memanggil 25 pemain ke TC Timnas Indonesia di Bali pada Januari 2027. Ada nama diaspora, pemain muda, hingga kejutan di lini depan.",
    "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/28/6b3202f3445e1-taisei-marukawa_gemini_665_374.jpg",
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/28/6b3202f3445e1-taisei-marukawa_gemini_1265_711.jpg",
+   "penulis": "Ecep Suwardaniyasa",
    "id": "696ec0ad09d3",
    "kategori": [
     "Timnas"
-   ],
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/28/6b3202f3445e1-taisei-marukawa_gemini_1265_711.jpg",
-   "penulis": "Ecep Suwardaniyasa"
+   ]
   },
   {
    "judul": "Marcus Rashford dan Sesuatu yang Belum Hilang dari Dirinya",
@@ -645,12 +1428,12 @@
    "waktu": "2026-12-28T06:23:46Z",
    "ringkasan": "Marcus Rashford kembali mencetak gol untuk Manchester United. Roy Keane percaya sang penyerang masih punya kualitas untuk menjadi pahlawan klub.",
    "gambar": "https://cdn1-production-images-kly.akamaized.net/pw8jGOi5gls-30pX1W8k82uOCUU=/0x59:1024x636/673x379/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9427436/original/032875900_1798409186-AP26361638511301.jpg",
+   "gambar_besar": "https://cdn1-production-images-kly.akamaized.net/DGcOX8ROzj_q5lWXgrI8v5cj_eM=/0x59:1024x636/1200x675/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9427436/original/032875900_1798409186-AP26361638511301.jpg",
+   "penulis": null,
    "id": "75f452f8684b",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": "https://cdn1-production-images-kly.akamaized.net/DGcOX8ROzj_q5lWXgrI8v5cj_eM=/0x59:1024x636/1200x675/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9427436/original/032875900_1798409186-AP26361638511301.jpg",
-   "penulis": null
+   ]
   },
   {
    "judul": "MU Dapatkan Momentumnya, Saatnya Glory Glory Lagi",
@@ -659,12 +1442,12 @@
    "waktu": "2026-12-28T06:20:20Z",
    "ringkasan": "Manchester United menang 2-0 atas Nottingham. MU akhirnya memetik tiga poin, keluar dari zona degradasi, dan dapatkan momentumnya!",
    "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/manchester-united-1798432304445.jpeg?w=640&q=90",
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/manchester-united-1798432304445_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Afif Farhan",
    "id": "edbd028fb15b",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/manchester-united-1798432304445_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Afif Farhan"
+   ]
   },
   {
    "judul": "Manchester United, Ancaman Degradasi Itu Belum Benar-benar Pergi",
@@ -673,12 +1456,12 @@
    "waktu": "2026-12-28T06:19:08Z",
    "ringkasan": "Manchester United menang 2-0 atas Nottingham Forest dan keluar dari zona degradasi. Namun, ancaman turun kasta belum benar-benar pergi.",
    "gambar": "https://cdn1-production-images-kly.akamaized.net/N_GDSieOeIdXTQyNlVrcgn2deII=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9427519/original/079902900_1798429986-mu.jpg",
+   "gambar_besar": "https://cdn1-production-images-kly.akamaized.net/tQ_HtyElJiJ44KD--BIBw4rHjGY=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9427519/original/079902900_1798429986-mu.jpg",
+   "penulis": null,
    "id": "469fecebfa96",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": "https://cdn1-production-images-kly.akamaized.net/tQ_HtyElJiJ44KD--BIBw4rHjGY=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9427519/original/079902900_1798429986-mu.jpg",
-   "penulis": null
+   ]
   },
   {
    "judul": "Pengakuan Maarten Paes soal Indonesia, Merasa Seperti Selebritas Saat Jalan di Tanah Air",
@@ -687,12 +1470,12 @@
    "waktu": "2026-12-28T06:04:00Z",
    "ringkasan": "Kiper Timnas Indonesia, Maarten Paes, mengungkapkan pengalaman membela Skuad Garuda memberikan pengaruh besar dalam perjalanan kariernya bersama Ajax Amsterdam. Penjaga",
    "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/30/6b0d152b3387b-maarten-paes_gemini_665_374.jpg",
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/30/6b0d152b3387b-maarten-paes_gemini_1265_711.jpg",
+   "penulis": "Robbi Yanto",
    "id": "6975c5a88cac",
    "kategori": [
     "Timnas"
-   ],
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/30/6b0d152b3387b-maarten-paes_gemini_1265_711.jpg",
-   "penulis": "Robbi Yanto"
+   ]
   },
   {
    "judul": "Maarten Paes Rasakan Sensasi Bak Selebritas di Indonesia",
@@ -701,10 +1484,10 @@
    "waktu": "2026-12-28T06:03:03Z",
    "ringkasan": "Maarten Paes mengaku kerap merasakan perlakuan bak seorang selebritas ketika berada di Indonesia karena begitu besarnya kecintaan masyarakat terhadap sepak bola",
    "gambar": "https://pict.sindonews.com/dyn/850/pena/news/2026/12/28/11/1787851/maarten-paes-rasakan-sensasi-bak-selebritas-di-indonesia-bfl.jpg",
-   "id": "ff752168e287",
-   "kategori": [],
    "gambar_besar": "https://pict.sindonews.com/dyn/850/pena/news/2026/12/28/11/1787851/maarten-paes-rasakan-sensasi-bak-selebritas-di-indonesia-bfl.jpg",
-   "penulis": null
+   "penulis": null,
+   "id": "ff752168e287",
+   "kategori": []
   },
   {
    "judul": "9 Data Fakta Paruh Pertama Super League 2026: Persija Sempurna di Kandang",
@@ -713,12 +1496,12 @@
    "waktu": "2026-12-28T06:00:35Z",
    "ringkasan": "Super League 2026/2027 akan sampai pada paruh pertama musim ini. Ada beberapa data fakta menarik, kesempurnaan Persija Jakarta di kandang salah satunya.",
    "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/12/belum-ada-gol-babak-pertama-persija-vs-bali-united-0-0-1797080295809_169.jpeg?w=640&q=90",
+   "gambar_besar": null,
+   "penulis": null,
    "id": "134bf73412c7",
    "kategori": [
     "Liga Indonesia"
-   ],
-   "gambar_besar": null,
-   "penulis": null
+   ]
   },
   {
    "judul": "AS Roma Incar Alejandro Garnacho, Chelsea Buka Peluang Transfer Permanen",
@@ -727,13 +1510,13 @@
    "waktu": "2026-12-28T06:00:00Z",
    "ringkasan": "AS Roma kembali memburu Alejandro Garnacho",
    "gambar": "https://img.inews.id/media/600/files/inews_new/2026/07/29/alejandro_garnacho.jpg",
+   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/07/29/alejandro_garnacho.jpg",
+   "penulis": "Reynaldi Hermawan",
    "id": "469680b3edd2",
    "kategori": [
     "Liga Inggris",
     "Liga Italia"
-   ],
-   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/07/29/alejandro_garnacho.jpg",
-   "penulis": "Reynaldi Hermawan"
+   ]
   },
   {
    "judul": "Meme Keajaiban Natal, King MU Tak Lagi Juru Kunci Liga Inggris",
@@ -742,12 +1525,12 @@
    "waktu": "2026-12-28T05:40:20Z",
    "ringkasan": "Manchester United keluar zona merah, dan tak lagi jadi juru kunci klasemen Liga Inggris. Meme-meme bertebaran di media sosial, menyebutnya keajaiban natal.",
    "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/meme-manchester-unitedmeme-mumanchester-unitedman-unitedklasemen-liga-inggrisjuru-kuncipremier-league-1798425993751_169.png?w=640&q=90",
+   "gambar_besar": null,
+   "penulis": null,
    "id": "05f9cd53f389",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": null,
-   "penulis": null
+   ]
   },
   {
    "judul": "Kode Merah Hitam dari Endrick, buat AC Milan?",
@@ -756,13 +1539,13 @@
    "waktu": "2026-12-28T05:20:25Z",
    "ringkasan": "Endrick kembali memanaskan spekulasi transfernya jelang bursa transfer musim dingin kali ini. Striker Real Madrid itu bikin kode bernuasa AC Milan.",
    "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/08/11/endrick-1786426221505_169.jpeg?w=640&q=90",
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/08/11/endrick-1786426221505_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Yanu Arifin",
    "id": "bbf494acd567",
    "kategori": [
     "Liga Spanyol",
     "Liga Italia"
-   ],
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/08/11/endrick-1786426221505_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Yanu Arifin"
+   ]
   },
   {
    "judul": "Crystal Palace Vs Arsenal: Frustrasinya Arteta",
@@ -771,12 +1554,12 @@
    "waktu": "2026-12-28T05:00:43Z",
    "ringkasan": "Arsenal gagal menang usai diimbangi tim papan bawah Crystal Palace 1-1. Mikel Arteta frustrasi dengan hasil dan penampilan Arsenal.",
    "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/mikel-arteta-1798424312974_169.jpeg?w=640&q=90",
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/mikel-arteta-1798424312974_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Novitasari Dewi Salusi",
    "id": "a1cb08b9ce33",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/mikel-arteta-1798424312974_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Novitasari Dewi Salusi"
+   ]
   },
   {
    "judul": "Persib Gagal Tutup 2026 dengan Kemenangan, Marc Klok Kirim Pesan ke Bobotoh",
@@ -785,12 +1568,12 @@
    "waktu": "2026-12-28T05:00:00Z",
    "ringkasan": "Marc Klok meminta Persib Bandung tetap optimistis setelah ditahan imbang PSIM",
    "gambar": "https://img.inews.id/media/600/files/inews_new/2026/11/18/kapten_persib_bandung_marc_klok.jpg",
+   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/11/18/kapten_persib_bandung_marc_klok.jpg",
+   "penulis": "Reynaldi Hermawan",
    "id": "93aec9e7e160",
    "kategori": [
     "Liga Indonesia"
-   ],
-   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/11/18/kapten_persib_bandung_marc_klok.jpg",
-   "penulis": "Reynaldi Hermawan"
+   ]
   },
   {
    "judul": "Pelatih yang Bantai Timnas Indonesia 5-1 di Kualifikasi Piala Dunia 2026 Tinggalkan Australia",
@@ -799,12 +1582,12 @@
    "waktu": "2026-12-28T04:54:00Z",
    "ringkasan": "Kabar mengejutkan datang dari sepak bola Australia. resmi meninggalkan jabatan pelatih Timnas Australia setelah berhasil mengantarkan Socceroos lolos ke Piala Dunia 2026.",
    "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2025/01/26/67951d7aaba8f-pelatih-asutralia-tony-popovic_665_374.jpeg",
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2025/01/26/67951d7aaba8f-pelatih-asutralia-tony-popovic_1265_711.jpeg",
+   "penulis": "Robbi Yanto",
    "id": "b18aa6f69130",
    "kategori": [
     "Timnas"
-   ],
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2025/01/26/67951d7aaba8f-pelatih-asutralia-tony-popovic_1265_711.jpeg",
-   "penulis": "Robbi Yanto"
+   ]
   },
   {
    "judul": "Gol-gol Konyol di Boxing Day, 'Kado' Natal buat Lawan",
@@ -813,10 +1596,10 @@
    "waktu": "2026-12-28T04:40:29Z",
    "ringkasan": "Laga boxing day di berbagai divisi Inggris diwarnai sejumlah blunder konyol. Own goal menggelikan jadi 'kado' Natal buat lawan. Duh!",
    "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/ilia-gruev-1798424174501_169.jpeg?w=640&q=90",
-   "id": "cb71ad0e7ea3",
-   "kategori": [],
    "gambar_besar": null,
-   "penulis": null
+   "penulis": null,
+   "id": "cb71ad0e7ea3",
+   "kategori": []
   },
   {
    "judul": "Reaksi Pochettino Usai Manchester United Keluar dari Zona Degradasi",
@@ -825,12 +1608,12 @@
    "waktu": "2026-12-28T04:30:59Z",
    "ringkasan": "Manchester United menang 2-0 atas Nottingham Forest dan keluar dari zona degradasi. Pochettino menilai hasil ini sangat penting bagi timnya.",
    "gambar": "https://cdn1-production-images-kly.akamaized.net/M_WY_wZWwYhCPsYMzAy7V65BYEo=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9423386/original/078931800_1797821150-poch_1.jpg",
+   "gambar_besar": "https://cdn1-production-images-kly.akamaized.net/Nf_jIBlybLUOnczCP1zqxH2M2rY=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9423386/original/078931800_1797821150-poch_1.jpg",
+   "penulis": null,
    "id": "eb5708d0231c",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": "https://cdn1-production-images-kly.akamaized.net/Nf_jIBlybLUOnczCP1zqxH2M2rY=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9423386/original/078931800_1797821150-poch_1.jpg",
-   "penulis": null
+   ]
   },
   {
    "judul": "Persib Tiga Kali Gagal Cetak Gol di GBLA, IGor Tolic Dihantam Masalah Besar",
@@ -839,12 +1622,12 @@
    "waktu": "2026-12-28T04:26:00Z",
    "ringkasan": "Stadion Gelora Bandung Lautan Api (GBLA) biasanya menjadi salah satu tempat paling angker bagi tim tamu. Dukungan penuh Bobotoh kerap membuat Persib Bandung tampil garang",
    "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/21/6b288a6e129b1-mariano-peralta_gemini_665_374.jpg",
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/21/6b288a6e129b1-mariano-peralta_gemini_1265_711.jpg",
+   "penulis": "Robbi Yanto",
    "id": "f0f0320942fc",
    "kategori": [
     "Liga Indonesia"
-   ],
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/21/6b288a6e129b1-mariano-peralta_gemini_1265_711.jpg",
-   "penulis": "Robbi Yanto"
+   ]
   },
   {
    "judul": "Goran Gancev Ungkap Pengalaman Debut di Liga Indonesia, Datang dari Kroasia: Awalnya Skeptis ...",
@@ -853,12 +1636,12 @@
    "waktu": "2026-12-28T04:22:26Z",
    "ringkasan": "Pelatih yang juga eks pemain Arema hingga Persebaya, Goran Gancev mengungkapkan, kabar terbarunya usai pensiun sebagai pemain sepak bola. Kini dia fokus meniti karir kepelatihannya. Gancev, dalam program Bola Break, mengungkapkan pengalamannya selama bermain di Indonesia. Dia menyebut awalnya datang ke Indonesia dengan skeptis.",
    "gambar": "https://cdn1-production-images-kly.akamaized.net/Pk-ClozuO0cLI9TKL6JZWLnIQAY=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/thumbnails/9427540/original/067807000_1798431745-goran-pertama-2c20b2.png",
+   "gambar_besar": "https://cdn1-production-images-kly.akamaized.net/JB0w9pnnYaleWkyhWg-QZWFi38M=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/thumbnails/9427540/original/067807000_1798431745-goran-pertama-2c20b2.png",
+   "penulis": "Harwanto Bimo Pratomo",
    "id": "85a03c7dd259",
    "kategori": [
     "Liga Indonesia"
-   ],
-   "gambar_besar": "https://cdn1-production-images-kly.akamaized.net/JB0w9pnnYaleWkyhWg-QZWFi38M=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/thumbnails/9427540/original/067807000_1798431745-goran-pertama-2c20b2.png",
-   "penulis": "Harwanto Bimo Pratomo"
+   ]
   },
   {
    "judul": "Joao Pedro Cedera Apa Lagi?",
@@ -867,12 +1650,12 @@
    "waktu": "2026-12-28T04:20:35Z",
    "ringkasan": "Joao Pedro bikin hat-trick kemudian cedera saat Chelsea mengalahkan Coventry City. Apa lagi masalahnya?",
    "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/joao-pedrochelseacoventry-city-vs-chelseapremier-leagueliga-inggris-1798396231237_169.jpeg?w=640&q=90",
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/joao-pedrochelseacoventry-city-vs-chelseapremier-leagueliga-inggris-1798396231237_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Yanu Arifin",
    "id": "592256d8ce72",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/joao-pedrochelseacoventry-city-vs-chelseapremier-leagueliga-inggris-1798396231237_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Yanu Arifin"
+   ]
   },
   {
    "judul": "Cahya Supriadi Bikin Persib Gagal Menang di GBLA, Bobotoh Desak Manajemen Rekrut Sang Kiper",
@@ -881,12 +1664,12 @@
    "waktu": "2026-12-28T04:10:19Z",
    "ringkasan": "Penampilan gemilang Cahya Supriadi saat PSIM menahan Persib 0-0 di GBLA membuat Bobotoh ramai meminta manajemen Maung Bandung segera merekrut sang kiper ini.",
    "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/28/6b31df2f497d1-cahya-supriadi_gemini_665_374.jpg",
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/28/6b31df2f497d1-cahya-supriadi_gemini_1265_711.jpg",
+   "penulis": "Ecep Suwardaniyasa",
    "id": "0ec4d1b6591d",
    "kategori": [
     "Liga Indonesia"
-   ],
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/28/6b31df2f497d1-cahya-supriadi_gemini_1265_711.jpg",
-   "penulis": "Ecep Suwardaniyasa"
+   ]
   },
   {
    "judul": "Crystal Palace Vs Arsenal: VAR Dituding Untungkan Havertz",
@@ -895,12 +1678,12 @@
    "waktu": "2026-12-28T04:00:22Z",
    "ringkasan": "Kai Havertz diduga handball saat membobol gawang Crystal Palace. Namun, gol penyerang Arsenal itu tetap disahkan Video Assistant Referee (VAR).",
    "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/kai-havertz-1798421765498_169.jpeg?w=640&q=90",
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/kai-havertz-1798421765498_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Bayu Baskoro",
    "id": "1de09b3be55e",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/kai-havertz-1798421765498_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Bayu Baskoro"
+   ]
   },
   {
    "judul": "Persib Mandul Lawan PSIM, Igor Tolic Gelar Evaluasi Besar",
@@ -909,12 +1692,12 @@
    "waktu": "2026-12-28T04:00:00Z",
    "ringkasan": "PERSIB ditahan PSIM 0-0 di GBLA",
    "gambar": "https://img.inews.id/media/600/files/inews_new/2026/12/28/igor_tolic.jpg",
+   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/12/28/igor_tolic.jpg",
+   "penulis": "Reynaldi Hermawan",
    "id": "7edacd9a523f",
    "kategori": [
     "Liga Indonesia"
-   ],
-   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/12/28/igor_tolic.jpg",
-   "penulis": "Reynaldi Hermawan"
+   ]
   },
   {
    "judul": "Cukup Sebentar Saja King MU Jadi Tim Juru Kunci",
@@ -923,12 +1706,12 @@
    "waktu": "2026-12-28T03:40:13Z",
    "ringkasan": "Manchester United sempat menjadi juru kunci klasemen Liga Inggris saat natal. Setan Merah langsung keluar dari zona merah, jadi sejarah baru.",
    "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/manchester-unitedmanchester-united-vs-nottingham-forestmu-vs-nottingham-forestliga-inggrispremier-leaguemarcus-rashfordbruno-f-1798424255258_169.jpeg?w=640&q=90",
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/manchester-unitedmanchester-united-vs-nottingham-forestmu-vs-nottingham-forestliga-inggrispremier-leaguemarcus-rashfordbruno-f-1798424255258_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Yanu Arifin",
    "id": "565a83653b20",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/manchester-unitedmanchester-united-vs-nottingham-forestmu-vs-nottingham-forestliga-inggrispremier-leaguemarcus-rashfordbruno-f-1798424255258_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Yanu Arifin"
+   ]
   },
   {
    "judul": "Klasemen Liga Inggris: Arsenal Unggul 4 Poin, MU Keluar dari Zona Merah",
@@ -937,12 +1720,12 @@
    "waktu": "2026-12-28T03:20:37Z",
    "ringkasan": "Keunggulan Arsenal atas City di klasemen Liga Inggris terpangkas usai hasil seri melawan Crystal Palace. Sementara itu, MU keluar dari zona degradasi.",
    "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/arsenal-1798427520445_169.jpeg?w=640&q=90",
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/arsenal-1798427520445_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Novitasari Dewi Salusi",
    "id": "8e2bb77c3768",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/arsenal-1798427520445_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Novitasari Dewi Salusi"
+   ]
   },
   {
    "judul": "Setelah Dua Tahun, Marcus Rashford Akhirnya Cetak Gol Lagi untuk MU",
@@ -951,12 +1734,12 @@
    "waktu": "2026-12-28T03:12:00Z",
    "ringkasan": "Marcus Rashford akhirnya kembali mencatatkan namanya di papan skor untuk Manchester United. Penyerang asal Inggris itu mengakhiri penantian panjang setelah lebih dari dua",
    "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/18/6afdcfa36c22e-marcus-rashford_gemini_665_374.jpg",
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/18/6afdcfa36c22e-marcus-rashford_gemini_1265_711.jpg",
+   "penulis": "Robbi Yanto",
    "id": "75e8dddcd694",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/18/6afdcfa36c22e-marcus-rashford_gemini_1265_711.jpg",
-   "penulis": "Robbi Yanto"
+   ]
   },
   {
    "judul": "756 Hari Menunggu, Satu Gol Mengubah Cerita Marcus Rashford di MU",
@@ -965,12 +1748,12 @@
    "waktu": "2026-12-28T03:06:54Z",
    "ringkasan": "756 hari menanti, Marcus Rashford akhirnya kembali mencetak gol untuk MU saat Setan Merah menang 2-0 atas Nottingham Forest di Old Trafford, Senin (28/12/2026)",
    "gambar": "https://pict.sindonews.com/dyn/850/pena/news/2026/12/28/11/1787793/756-hari-menunggu-satu-gol-mengubah-cerita-marcus-rashford-di-mu-vrx.jpg",
+   "gambar_besar": "https://pict.sindonews.com/dyn/850/pena/news/2026/12/28/11/1787793/756-hari-menunggu-satu-gol-mengubah-cerita-marcus-rashford-di-mu-vrx.jpg",
+   "penulis": null,
    "id": "ca06515389e5",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": "https://pict.sindonews.com/dyn/850/pena/news/2026/12/28/11/1787793/756-hari-menunggu-satu-gol-mengubah-cerita-marcus-rashford-di-mu-vrx.jpg",
-   "penulis": null
+   ]
   },
   {
    "judul": "Yan Diomande Nonton Konser, Berakhir Dievakuasi",
@@ -979,12 +1762,12 @@
    "waktu": "2026-12-28T03:00:49Z",
    "ringkasan": "Nasib apes dialami bintang Real Madrid Yan Diomande. Dia terpaksa dievakuasi saat menonton konser di Pantai Gading. Ada apa gerangan?",
    "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/09/01/yan-diomande-1788256821648_169.jpeg?w=640&q=90",
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/09/01/yan-diomande-1788256821648_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Bayu Baskoro",
    "id": "533635897a63",
    "kategori": [
     "Liga Spanyol"
-   ],
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/09/01/yan-diomande-1788256821648_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Bayu Baskoro"
+   ]
   },
   {
    "judul": "Top 3 Berita Bola: Cahya Supriadi Bikin Persib Gagal Menang",
@@ -993,12 +1776,12 @@
    "waktu": "2026-12-28T03:00:39Z",
    "ringkasan": "Persib Bandung kembali gagal menang di BRI Super League 2026/2027. Kali ini Persib ditahan PSIM.",
    "gambar": "https://cdn0-production-images-kly.akamaized.net/ddrqYQ2FcHNNoF7-jPgUFtoTbYw=/0x0:0x0/673x379/filters:quality(75):strip_icc():format(webp):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-color-landscape-new.png,573,20,0)/kly-media-production/medias/5315665/original/049375700_1755165938-20250808AA_BRI_Super_League_Persebaya_Surabaya_Vs_PSIM_Yogyakarta__2_of_75_.jpg",
+   "gambar_besar": "https://cdn0-production-images-kly.akamaized.net/PaZqZKzcr_bksoTbTOLI4x0DMM4=/0x0:0x0/1200x675/filters:quality(75):strip_icc():format(jpeg):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-color-landscape-new.png,1100,20,0)/kly-media-production/medias/5315665/original/049375700_1755165938-20250808AA_BRI_Super_League_Persebaya_Surabaya_Vs_PSIM_Yogyakarta__2_of_75_.jpg",
+   "penulis": null,
    "id": "98361fae93d6",
    "kategori": [
     "Liga Indonesia"
-   ],
-   "gambar_besar": "https://cdn0-production-images-kly.akamaized.net/PaZqZKzcr_bksoTbTOLI4x0DMM4=/0x0:0x0/1200x675/filters:quality(75):strip_icc():format(jpeg):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-color-landscape-new.png,1100,20,0)/kly-media-production/medias/5315665/original/049375700_1755165938-20250808AA_BRI_Super_League_Persebaya_Surabaya_Vs_PSIM_Yogyakarta__2_of_75_.jpg",
-   "penulis": null
+   ]
   },
   {
    "judul": "Gol Kai Havertz Kontroversial, Premier League Rilis Video VAR Arsenal vs Crystal Palace",
@@ -1007,12 +1790,12 @@
    "waktu": "2026-12-28T03:00:00Z",
    "ringkasan": "Premier League merilis rekaman VAR gol Kai Havertz saat Arsenal imbang 1-1 melawan Crystal Palace.",
    "gambar": "https://img.inews.id/media/600/files/inews_new/2026/02/08/pemain_arsenal_kai_havertz.jpg",
+   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/02/08/pemain_arsenal_kai_havertz.jpg",
+   "penulis": "Reynaldi Hermawan",
    "id": "f992ee4d53f2",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/02/08/pemain_arsenal_kai_havertz.jpg",
-   "penulis": "Reynaldi Hermawan"
+   ]
   },
   {
    "judul": "Kalahkan Nottingham, MU Dapat Pemanis di Momen Natal",
@@ -1021,12 +1804,12 @@
    "waktu": "2026-12-28T02:30:17Z",
    "ringkasan": "Manchester United berhasil mengalahkan Nottingham Forest. Hasil ini setidaknya bisa menjadi pemanis Setan Merah di nuansa Natal.",
    "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/manchester-united-1798406117248_169.jpeg?w=640&q=90",
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/manchester-united-1798406117248_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Randy Prasatya",
    "id": "b8f988ff5f77",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/manchester-united-1798406117248_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Randy Prasatya"
+   ]
   },
   {
    "judul": "Bukan Sekadar Membela Timnas, Maarten Paes Ingin Berikan Sesuatu untuk Indonesia",
@@ -1035,12 +1818,12 @@
    "waktu": "2026-12-28T02:30:00Z",
    "ringkasan": "Kiper Timnas Indonesia, Maarten Paes, memiliki ambisi besar bersama Skuad Garuda. Penjaga gawang Ajax Amsterdam itu bermimpi membawa Indonesia tampil di Piala Dunia sekal",
    "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/07/6b15fafa91ec5-kiper-ajax-amsterdam-maarten-paes_gemini_665_374.jpg",
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/07/6b15fafa91ec5-kiper-ajax-amsterdam-maarten-paes_gemini_1265_711.jpg",
+   "penulis": "Robbi Yanto",
    "id": "635096abc7fa",
    "kategori": [
     "Timnas"
-   ],
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/07/6b15fafa91ec5-kiper-ajax-amsterdam-maarten-paes_gemini_1265_711.jpg",
-   "penulis": "Robbi Yanto"
+   ]
   },
   {
    "judul": "Globe Soccer Awards 2026 Bertabur Bintang: Ronaldo, Mbappe, hingga Yamal Siap Hadir di Dubai",
@@ -1049,10 +1832,10 @@
    "waktu": "2026-12-28T02:07:12Z",
    "ringkasan": "Dubai kembali menjadi pusat perhatian dunia sepak bola. Ajang bergengsi Globe Soccer Awards edisi ke-17 akan digelar di Atlantis The Palm, Senin (28/12/2026)",
    "gambar": "https://pict.sindonews.com/dyn/850/pena/news/2026/12/28/11/1787785/globe-soccer-awards-2026-bertabur-bintang-ronaldo-mbappe-hingga-yamal-siap-hadir-di-dubai-znr.jpg",
-   "id": "41a4948d1393",
-   "kategori": [],
    "gambar_besar": "https://pict.sindonews.com/dyn/850/pena/news/2026/12/28/11/1787785/globe-soccer-awards-2026-bertabur-bintang-ronaldo-mbappe-hingga-yamal-siap-hadir-di-dubai-znr.jpg",
-   "penulis": null
+   "penulis": null,
+   "id": "41a4948d1393",
+   "kategori": []
   },
   {
    "judul": "Maarten Paes Kirim Pesan Menyentuh untuk Indonesia, Singgung Mimpi Piala Dunia",
@@ -1061,12 +1844,12 @@
    "waktu": "2026-12-28T02:06:00Z",
    "ringkasan": "Maarten Paes menegaskan Timnas Indonesia pantas tampil di Piala Dunia.",
    "gambar": "https://img.inews.id/media/600/files/inews_new/2026/09/29/maarten_paes.jpg",
+   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/09/29/maarten_paes.jpg",
+   "penulis": "Reynaldi Hermawan",
    "id": "c942a5ead3bc",
    "kategori": [
     "Timnas"
-   ],
-   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/09/29/maarten_paes.jpg",
-   "penulis": "Reynaldi Hermawan"
+   ]
   },
   {
    "judul": "MU Akhirnya Clean Sheet Juga",
@@ -1075,12 +1858,12 @@
    "waktu": "2026-12-28T02:00:40Z",
    "ringkasan": "Manchester United tak kebobolan saat menang atas Nottingham Forest. MU untuk pertama kalinya clean sheet di laga Premier League musim ini. Selamat!",
    "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/diogo-dalot-1798417847845_169.jpeg?w=640&q=90",
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/diogo-dalot-1798417847845_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Bayu Baskoro",
    "id": "33247d06b647",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/28/diogo-dalot-1798417847845_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Bayu Baskoro"
+   ]
   },
   {
    "judul": "Dianggap 3 Kali Lebih Kuat dari PSIM, Persib Justru Gagal Bobol Gawang Cahya Supriadi",
@@ -1089,12 +1872,12 @@
    "waktu": "2026-12-28T02:00:00Z",
    "ringkasan": "Pelatih PSIM Yogyakarta, Risto Vidakovic, mengakui Persib Bandung memiliki kekuatan jauh di atas timnya. Bahkan, dia memperkirakan anggaran Maung Bandung mencapai tiga ka",
    "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/27/6b310aa4b9c88-laga-persib-vs-psim_gemini_665_374.jpg",
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/27/6b310aa4b9c88-laga-persib-vs-psim_gemini_1265_711.jpg",
+   "penulis": "Robbi Yanto",
    "id": "3d7589e474bb",
    "kategori": [
     "Liga Indonesia"
-   ],
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/27/6b310aa4b9c88-laga-persib-vs-psim_gemini_1265_711.jpg",
-   "penulis": "Robbi Yanto"
+   ]
   },
   {
    "judul": "Viral Szoboszlai Kesal Rambutnya Diusap Kerkez",
@@ -1103,12 +1886,12 @@
    "waktu": "2026-12-28T01:30:50Z",
    "ringkasan": "Dominik Szoboszlai tampak kesal ketika Milos Kerkez menyentuh rambutnya saat merayakan gol Liverpool. Videonya viral di medsos dan jadi bahan olok-olok fans.",
    "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/27/dominik-szoboszlai-1798383598833_169.jpeg?w=640&q=90",
+   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/27/dominik-szoboszlai-1798383598833_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+   "penulis": "Bayu Baskoro",
    "id": "7f3c64721f25",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/27/dominik-szoboszlai-1798383598833_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Bayu Baskoro"
+   ]
   },
   {
    "judul": "Saran Mengejutkan Gary Neville untuk Manchester United Jelang Januari 2027",
@@ -1117,12 +1900,12 @@
    "waktu": "2026-12-28T01:29:34Z",
    "ringkasan": "Manchester United mendapat saran dari Neville untuk bursa transfer Januari 2027 yang akan segera dibuka.",
    "gambar": "https://cdn1-production-images-kly.akamaized.net/G55Re8lNtvmHfUK4AhZJWZ54uac=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/4130322/original/005037900_1661039296-000_19T1DR.jpg",
+   "gambar_besar": "https://cdn1-production-images-kly.akamaized.net/480BLxWpGrRxokJ8WT0OZg-tKC0=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4130322/original/005037900_1661039296-000_19T1DR.jpg",
+   "penulis": null,
    "id": "1a87643c9c66",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": "https://cdn1-production-images-kly.akamaized.net/480BLxWpGrRxokJ8WT0OZg-tKC0=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4130322/original/005037900_1661039296-000_19T1DR.jpg",
-   "penulis": null
+   ]
   },
   {
    "judul": "Romansa Mbappe di Maladewa, Natal Istimewa Bersama Ester Exposito",
@@ -1131,12 +1914,12 @@
    "waktu": "2026-12-28T01:20:36Z",
    "ringkasan": "Jeda Natal LaLiga menjadi momen istimewa bagi Kylian Mbappe. Ia menepi sejenak dari hiruk-pikuk sepak bola untuk menikmati liburan romantis bersama sang kekasih, Ester Exposito, di Maladewa",
    "gambar": "https://pict.sindonews.com/dyn/850/pena/news/2026/12/28/11/1787777/romansa-mbappe-di-maladewa-natal-istimewa-bersama-ester-exposito-xth.jpg",
+   "gambar_besar": "https://pict.sindonews.com/dyn/850/pena/news/2026/12/28/11/1787777/romansa-mbappe-di-maladewa-natal-istimewa-bersama-ester-exposito-xth.jpg",
+   "penulis": null,
    "id": "2c41205c97f0",
    "kategori": [
     "Liga Spanyol"
-   ],
-   "gambar_besar": "https://pict.sindonews.com/dyn/850/pena/news/2026/12/28/11/1787777/romansa-mbappe-di-maladewa-natal-istimewa-bersama-ester-exposito-xth.jpg",
-   "penulis": null
+   ]
   },
   {
    "judul": "Masih Berseragam PSIM, Cahya Supriadi Tak Tutup Peluang Gabung Persib Bandung",
@@ -1145,12 +1928,12 @@
    "waktu": "2026-12-28T01:02:00Z",
    "ringkasan": "Kiper PSIM Yogyakarta, Cahya Supriadi, tidak menutup peluang bergabung dengan Persib Bandung pada masa mendatang. Penjaga gawang berusia 23 tahun itu mengaku memiliki kei",
    "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/03/10/69af8601ec70a-pemain-psim-yogyakarta-cahya-supriadi_gemini_665_374.jpg",
+   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/03/10/69af8601ec70a-pemain-psim-yogyakarta-cahya-supriadi_gemini_1265_711.jpg",
+   "penulis": "Robbi Yanto",
    "id": "b6cb9a5185b3",
    "kategori": [
     "Liga Indonesia"
-   ],
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/03/10/69af8601ec70a-pemain-psim-yogyakarta-cahya-supriadi_gemini_1265_711.jpg",
-   "penulis": "Robbi Yanto"
+   ]
   },
   {
    "judul": "Difitnah Kritik Mo Salah Natalan, Oezil Tempuh Jalur Hukum",
@@ -1159,10 +1942,10 @@
    "waktu": "2026-12-28T01:00:48Z",
    "ringkasan": "Mesut Oezil menegaskan tidak pernah bikin pernyataan terkait kehidupan pribadi orang lain. Mantan pesepakbola Jerman itu siap menempuh jalur hukum.",
    "gambar": "https://akcdn.detik.net.id/community/media/visual/2022/05/25/mesut-ozil-bertemu-sandiaga-7_169.jpeg?w=640&q=90",
-   "id": "29c72185cc4d",
-   "kategori": [],
    "gambar_besar": "https://awsimages.detik.net.id/api/wm/2022/05/25/mesut-ozil-bertemu-sandiaga-7_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Randy Prasatya"
+   "penulis": "Randy Prasatya",
+   "id": "29c72185cc4d",
+   "kategori": []
   },
   {
    "judul": "Chelsea Ubah Target Transfer Januari, Fokus Kejar Gelandang Bournemouth",
@@ -1171,12 +1954,12 @@
    "waktu": "2026-12-28T01:00:00Z",
    "ringkasan": "Chelsea tidak lagi memprioritaskan Manu Kon untuk transfer Januari 2027",
    "gambar": "https://img.inews.id/media/600/files/inews_new/2026/09/07/pelatih_chelsea_xabi_alonso.jpg",
+   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/09/07/pelatih_chelsea_xabi_alonso.jpg",
+   "penulis": "Reynaldi Hermawan",
    "id": "f9d688007e93",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/09/07/pelatih_chelsea_xabi_alonso.jpg",
-   "penulis": "Reynaldi Hermawan"
+   ]
   },
   {
    "judul": "Persib Imbang Lagi di GBLA, Tolic Bilang Begini!",
@@ -1353,12 +2136,12 @@
    "waktu": "2026-12-27T22:49:56Z",
    "ringkasan": "Manchester United akhirnya mengakhiri penantian panjang untuk mencatatkan clean sheet pertama di Liga Inggris 2026/2027.",
    "gambar": "https://pict.sindonews.com/dyn/850/pena/news/2026/12/28/11/1787755/hasil-liga-inggris-manchester-united-akhiri-kutukan-clean-sheet-arsenal-ditahan-coventry-lls.jpg",
+   "gambar_besar": "https://pict.sindonews.com/dyn/850/pena/news/2026/12/28/11/1787755/hasil-liga-inggris-manchester-united-akhiri-kutukan-clean-sheet-arsenal-ditahan-coventry-lls.jpg",
+   "penulis": null,
    "id": "ed87969425e4",
    "kategori": [
     "Liga Inggris"
-   ],
-   "gambar_besar": "https://pict.sindonews.com/dyn/850/pena/news/2026/12/28/11/1787755/hasil-liga-inggris-manchester-united-akhiri-kutukan-clean-sheet-arsenal-ditahan-coventry-lls.jpg",
-   "penulis": null
+   ]
   },
   {
    "judul": "Berhasil Keluar dari Zona Degradasi, Pochettino Soroti Peran Rashford di Old Trafford",
@@ -4794,586 +5577,6 @@
    "penulis": "Yanu Arifin",
    "id": "527653b81dba",
    "kategori": []
-  },
-  {
-   "judul": "Rumor Transfer Vinicius Panas (Lagi) di Musim Dingin",
-   "link": "https://sport.detik.com/sepakbola/liga-spanyol/d-8814054/rumor-transfer-vinicius-panas-lagi-di-musim-dingin",
-   "sumber": "detikSport",
-   "waktu": "2026-12-25T22:00:35Z",
-   "ringkasan": "Vinicius Junior santer lagi dikabarkan bakal meninggalkan Real Madrid. Rumor transfer pemain Brasil itu memanas lagi.",
-   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/08/23/vinicius-1787447335887_169.jpeg?w=640&q=90",
-   "gambar_besar": null,
-   "penulis": null,
-   "id": "150ba4186720",
-   "kategori": [
-    "Liga Spanyol"
-   ]
-  },
-  {
-   "judul": "Jadwal PSS vs Persija di Super League Hari Ini, Kick Off Jam Berapa?",
-   "link": "https://www.inews.id/sport/soccer/jadwal-pss-vs-persija-di-super-league-hari-ini-kick-off-jam-berapa",
-   "sumber": "iNews",
-   "waktu": "2026-12-25T22:00:00Z",
-   "ringkasan": "Jadwal PSS vs Persija Jakarta pekan ke-17 Super League 2026/2027",
-   "gambar": "https://img.inews.id/media/600/files/inews_new/2026/12/22/persija_jakarta.jpg",
-   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/12/22/persija_jakarta.jpg",
-   "penulis": "Reynaldi Hermawan",
-   "id": "b4b42c7a44c1",
-   "kategori": [
-    "Liga Indonesia"
-   ]
-  },
-  {
-   "judul": "Manajer Crystal Palace Sebut Arsenal Pegang Kendali Juara",
-   "link": "https://sport.detik.com/sepakbola/liga-inggris/d-8814053/manajer-crystal-palace-sebut-arsenal-pegang-kendali-juara",
-   "sumber": "detikSport",
-   "waktu": "2026-12-25T21:00:08Z",
-   "ringkasan": "Manajer Crystal Palace, Thomas Frank, menyebut Arsenal adalah tim yang berpeluang juara Premier League 2026/2027. Semuanya kini tergantung oleh Meriam London.",
-   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/arsenal-1797185972383_169.jpeg?w=640&q=90",
-   "gambar_besar": null,
-   "penulis": null,
-   "id": "98e48fe68b72",
-   "kategori": [
-    "Liga Inggris"
-   ]
-  },
-  {
-   "judul": "Duh! MU Punya Poin Terendah di Empat Divisi Teratas Sepakbola Inggris!",
-   "link": "https://sport.detik.com/sepakbola/liga-inggris/d-8814052/duh-mu-punya-poin-terendah-di-empat-divisi-teratas-sepakbola-inggris",
-   "sumber": "detikSport",
-   "waktu": "2026-12-25T20:00:02Z",
-   "ringkasan": "Manchester United boleh dibilang jadi tim Inggris terburuk. Bagaimana tidak, perolehan poin Setan Merah jadi yang terendah di empat divisi teratas.",
-   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/manchester-united-1798216282482_169.jpeg?w=640&q=90",
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/25/manchester-united-1798216282482_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Mohammad Resha Pratama",
-   "id": "bedad80f3273",
-   "kategori": [
-    "Liga Inggris"
-   ]
-  },
-  {
-   "judul": "Klub Berganti, Ucapan Natal Mohamed Salah Tetap Dinanti",
-   "link": "https://sport.detik.com/sepakbola/gila-bola/d-8814051/klub-berganti-ucapan-natal-mohamed-salah-tetap-dinanti",
-   "sumber": "detikSport",
-   "waktu": "2026-12-25T19:00:14Z",
-   "ringkasan": "Mohamed Salah kembali mengucapkan selamat natal untuk tahun ini. Sebuah ucapan yang dinanti-nanti meski sang pemain sudah ganti klub.",
-   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/mohamed-salah-natal-ucapan-natal-natal-2026-1798216538451_169.jpeg?w=640&q=90",
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/25/mohamed-salah-natal-ucapan-natal-natal-2026-1798216538451_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Yanu Arifin",
-   "id": "b17a6ae76caf",
-   "kategori": []
-  },
-  {
-   "judul": "Hincapie Begitu Berarti untuk Arsenal",
-   "link": "https://sport.detik.com/sepakbola/liga-inggris/d-8814050/hincapie-begitu-berarti-untuk-arsenal",
-   "sumber": "detikSport",
-   "waktu": "2026-12-25T18:04:00Z",
-   "ringkasan": "Arsenal telah memperpanjang kontrak Piero Hincapie hingga 2032. Meriam London menegaskan bek asal Ekuador itu sangat berarti untuk tim.",
-   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/piero-hincapie-1798212598556_169.jpeg?w=640&q=90",
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/25/piero-hincapie-1798212598556_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Randy Prasatya",
-   "id": "b849713cb57e",
-   "kategori": [
-    "Liga Inggris"
-   ]
-  },
-  {
-   "judul": "Terpopuler: Suporter Minta Klub Jepang Rekrut Emil Audero dan Maarten Paes, Brasil Resmi Hadapi Timnas Futsal Indonesia",
-   "link": "https://www.viva.co.id/bola/1953129-terpopuler-suporter-minta-klub-jepang-rekrut-emil-audero-dan-maarten-paes-brasil-resmi-hadapi-timnas-futsal-indonesia",
-   "sumber": "VIVA",
-   "waktu": "2026-12-25T17:40:54Z",
-   "ringkasan": "Terpopuler VIVA Bola Jumat (25/12/2026): Emil Audero dan Maarten Paes dilirik klub Jepang, Brasil hadapi Timnas Futsal, ranking FIFA Garuda naik, dan Marselino di Persija",
-   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/09/18/6aad0121a0a2c-maarten-paes-vs-emil-audero_gemini_665_374.jpg",
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/09/18/6aad0121a0a2c-maarten-paes-vs-emil-audero_gemini_1265_711.jpg",
-   "penulis": "Abdul Aziz Masindo",
-   "id": "18c1e5708cfd",
-   "kategori": [
-    "Timnas",
-    "Liga Indonesia"
-   ]
-  },
-  {
-   "judul": "Maarten Paes Bongkar Kebiasaan yang Bisa Bikin Konsentrasi Seorang Kiper Menurun",
-   "link": "https://www.viva.co.id/bola/1953125-maarten-paes-bongkar-kebiasaan-yang-bisa-bikin-konsentrasi-seorang-kiper-menurun",
-   "sumber": "VIVA",
-   "waktu": "2026-12-25T17:28:00Z",
-   "ringkasan": "Kiper Maarten Paes mengungkap kebiasaan scrolling ponsel yang bisa mengganggu konsentrasi kiper. Dia juga menjelaskan pentingnya latihan mental dan fisik.",
-   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/08/16/6a80ff2f0f22c-kiper-timnas-indonesia-maarten-paes-di-ajax-amsterdam_gemini_665_374.jpg",
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/08/16/6a80ff2f0f22c-kiper-timnas-indonesia-maarten-paes-di-ajax-amsterdam_gemini_1265_711.jpg",
-   "penulis": "Surya Aditiya",
-   "id": "2816612d40b0",
-   "kategori": []
-  },
-  {
-   "judul": "Sungguh Mulia, Jordi Cruyff Ungkap Sisi Lain Maarten Paes yang Jarang Diketahui Publik",
-   "link": "https://www.viva.co.id/bola/1953121-sungguh-mulia-jordi-cruyff-ungkap-sisi-lain-maarten-paes-yang-jarang-diketahui-publik",
-   "sumber": "VIVA",
-   "waktu": "2026-12-25T17:10:00Z",
-   "ringkasan": "Jordi Cruyff mengungkap sisi lain Maarten Paes di Ajax yang jarang diketahui. Meski jarang tampil, kiper Timnas Indonesia itu aktif membantu rekan setim dan pemain baru.",
-   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/30/6b0d152b3387b-maarten-paes_gemini_665_374.jpg",
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/30/6b0d152b3387b-maarten-paes_gemini_1265_711.jpg",
-   "penulis": "Surya Aditiya",
-   "id": "654d9615f300",
-   "kategori": [
-    "Timnas"
-   ]
-  },
-  {
-   "judul": "Jarang Tampil di Ajax, Maarten Paes Ternyata Punya Tugas Penting di Balik Layar",
-   "link": "https://www.viva.co.id/bola/1953117-jarang-tampil-di-ajax-maarten-paes-ternyata-punya-tugas-penting-di-balik-layar",
-   "sumber": "VIVA",
-   "waktu": "2026-12-25T17:04:00Z",
-   "ringkasan": "Maarten Paes tetap berkontribusi untuk Ajax meski jarang tampil. Kiper Timnas Indonesia itu membantu analisis lawan hingga mendampingi pemain baru beradaptasi.",
-   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/06/10/6a28d2fc783bf-kiper-timnas-indonesia-maarten-paes_gemini_665_374.jpg",
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/06/10/6a28d2fc783bf-kiper-timnas-indonesia-maarten-paes_gemini_1265_711.jpg",
-   "penulis": "Surya Aditiya",
-   "id": "c840b5dae135",
-   "kategori": [
-    "Timnas"
-   ]
-  },
-  {
-   "judul": "Rizky Ridho Belum Menyerah Kejar Mimpi Abroad, Masih Tunggu Kesempatan Kedua",
-   "link": "https://www.viva.co.id/bola/1953111-rizky-ridho-belum-menyerah-kejar-mimpi-abroad-masih-tunggu-kesempatan-kedua",
-   "sumber": "VIVA",
-   "waktu": "2026-12-25T17:02:00Z",
-   "ringkasan": "Rizky Ridho belum menyerah mengejar karier di luar negeri setelah gagal bergabung dengan Port FC. Bek Persija itu masih berharap kesempatan abroad kembali datang.",
-   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/24/6b2cb38a9d864-rizky-ridho_gemini_665_374.jpg",
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/24/6b2cb38a9d864-rizky-ridho_gemini_1265_711.jpg",
-   "penulis": "Surya Aditiya",
-   "id": "4dd25fe42e38",
-   "kategori": [
-    "Liga Indonesia"
-   ]
-  },
-  {
-   "judul": "Java United Termotivasi 'Jegal' Dewa United",
-   "link": "https://sport.detik.com/sepakbola/liga-indonesia/d-8814033/java-united-termotivasi-jegal-dewa-united",
-   "sumber": "detikSport",
-   "waktu": "2026-12-25T17:00:45Z",
-   "ringkasan": "Java United sangat termotivasi untuk 'menjegal' Dewa United di laga terakhir putaran pertama Super League 2026/27. Kepodang Emas ingin meraih hasil manis.",
-   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/java-united-1798213930222_169.jpeg?w=640&q=90",
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/25/java-united-1798213930222_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Muhammad Robbani",
-   "id": "9dfe0540e053",
-   "kategori": [
-    "Liga Indonesia"
-   ]
-  },
-  {
-   "judul": "Kisah Unik Brighton pada Natal 1940: Rekrut Penonton untuk Hadapi Norwich City",
-   "link": "https://www.liputan6.com/bola/read/8360120/kisah-unik-brighton-pada-natal-1940-rekrut-penonton-untuk-hadapi-norwich-city",
-   "sumber": "Liputan6",
-   "waktu": "2026-12-25T16:30:49Z",
-   "ringkasan": "Brighton kekurangan pemain saat hadapi Norwich City. Mereka lalu merekrut lima penonton untuk melengkapi tim.",
-   "gambar": "https://cdn0-production-images-kly.akamaized.net/CYqFti1Z7fEfSHgHKndOI1WtQWY=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/3141328/original/089590400_1591067292-200528_Sepak_bola01.jpg",
-   "gambar_besar": "https://cdn0-production-images-kly.akamaized.net/waqRpOIVQHn7cS8gHOCC6r0Re8U=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3141328/original/089590400_1591067292-200528_Sepak_bola01.jpg",
-   "penulis": null,
-   "id": "55025a6bea0f",
-   "kategori": [
-    "Liga Inggris"
-   ]
-  },
-  {
-   "judul": "Bali United Bidik 3 Poin Lawan Persebaya yang Sedang Rapuh",
-   "link": "https://sport.detik.com/sepakbola/liga-indonesia/d-8813937/bali-united-bidik-3-poin-lawan-persebaya-yang-sedang-rapuh",
-   "sumber": "detikSport",
-   "waktu": "2026-12-25T16:00:45Z",
-   "ringkasan": "Bali United membidik tiga poin saat menjamu Persebaya Surabaya yang sedang rapuh. Sang tamu dalam kondisi tidak ideal setelah kalah enam laga beruntun.",
-   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/11/28/bali-united-pesta-gol-ke-gawang-bhayangkara-fc-dalam-pekan-ke-11-super-league-20262027-di-stadion-kapten-i-wayan-dipta-gianyar-1795868116423_169.jpeg?w=640&q=90",
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/11/28/bali-united-pesta-gol-ke-gawang-bhayangkara-fc-dalam-pekan-ke-11-super-league-20262027-di-stadion-kapten-i-wayan-dipta-gianyar-1795868116423_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Muhammad Robbani",
-   "id": "304a11e23032",
-   "kategori": [
-    "Liga Indonesia"
-   ]
-  },
-  {
-   "judul": "Szoboszlai Digeser Jadi Bek Bukan karena Tampil Buruk di Tengah",
-   "link": "https://sport.detik.com/sepakbola/liga-inggris/d-8813936/szoboszlai-digeser-jadi-bek-bukan-karena-tampil-buruk-di-tengah",
-   "sumber": "detikSport",
-   "waktu": "2026-12-25T15:30:19Z",
-   "ringkasan": "Andoni Iraola menggeser Dominik Szoboszlai jadi bek kanan bukan tak puas performanya tengah. Ia menilai Szoboszlai bermain sama baiknya di berbagai posisi.",
-   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/11/23/dominik-szoboszlai-1795386411427_169.jpeg?w=640&q=90",
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/11/23/dominik-szoboszlai-1795386411427_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Putra Rusdi K",
-   "id": "07296599e087",
-   "kategori": []
-  },
-  {
-   "judul": "Jadwal Padat Liga Inggris: Manchester United Paling Tersiksa",
-   "link": "https://www.liputan6.com/bola/read/8360184/jadwal-padat-liga-inggris-manchester-united-paling-tersiksa",
-   "sumber": "Liputan6",
-   "waktu": "2026-12-25T15:00:43Z",
-   "ringkasan": "Manchester United mendapat tantangan lain dalam usaha meninggalkan posisi buncit Liga Inggris",
-   "gambar": "https://cdn1-production-images-kly.akamaized.net/ARnbqqeQdyz8T12w9oKlAPYMrVI=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9423379/original/038887500_1797821130-poch_2.jpg",
-   "gambar_besar": "https://cdn1-production-images-kly.akamaized.net/2NLGTRIMvB3qBd0XXdUXRn2YuVc=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9423379/original/038887500_1797821130-poch_2.jpg",
-   "penulis": null,
-   "id": "9a72e978cae1",
-   "kategori": [
-    "Liga Inggris"
-   ]
-  },
-  {
-   "judul": "Kematangan Cubarsi Setara Bek Berusia 28 Tahun",
-   "link": "https://sport.detik.com/juara-bola-dunia-2026/liga-spanyol/d-8813928/kematangan-cubarsi-setara-bek-berusia-28-tahun",
-   "sumber": "detikSport",
-   "waktu": "2026-12-25T15:00:36Z",
-   "ringkasan": "Legenda Timnas Spanyol, Fernando Hierro, memuji kematangan dari Pau Cubarsi. Ia menilai Cubarsi seperti bek berusia 28 tahun padahal usianya masih 19 tahun.",
-   "gambar": "https://akcdn.detik.net.id/community/media/visual/2025/02/13/2197234529_169.jpeg?w=640&q=90",
-   "gambar_besar": null,
-   "penulis": null,
-   "id": "06af77059105",
-   "kategori": []
-  },
-  {
-   "judul": "Marselino Ferdinan Belum Bisa Debut di Persija, Shin Tae-yong Ungkap Alasannya",
-   "link": "https://www.inews.id/sport/soccer/marselino-ferdinan-belum-bisa-debut-di-persija-shin-tae-yong-ungkap-alasannya",
-   "sumber": "iNews",
-   "waktu": "2026-12-25T15:00:00Z",
-   "ringkasan": "Shin Tae-yong memastikan Marselino Ferdinan belum bisa bermain saat Persija menghadapi PSS Sleman",
-   "gambar": "https://img.inews.id/media/600/files/inews_new/2026/11/18/pelatih_persija_jakarta_shin_tae_yong.jpg",
-   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/11/18/pelatih_persija_jakarta_shin_tae_yong.jpg",
-   "penulis": "Reynaldi Hermawan",
-   "id": "b550416e8c4a",
-   "kategori": [
-    "Liga Indonesia"
-   ]
-  },
-  {
-   "judul": "Sosok Kiper Rp8,6 Miliar yang Masuk Radar Persib Bandung, Catat 129 Clean Sheet",
-   "link": "https://www.viva.co.id/bola/1953110-sosok-kiper-rp86-miliar-yang-masuk-radar-persib-bandung-catat-129-clean-sheet",
-   "sumber": "VIVA",
-   "waktu": "2026-12-25T14:52:55Z",
-   "ringkasan": "Kenan Piric dikabarkan masuk radar Persib Bandung untuk bursa transfer Januari 2027. Kiper Bosnia ini punya pengalaman di Liga Champions dan 129 clean sheet sepanjang kar",
-   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/25/6b2e2d0d2293b-kenan-piric_gemini_665_374.jpg",
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/25/6b2e2d0d2293b-kenan-piric_gemini_1265_711.jpg",
-   "penulis": "Surya Aditiya",
-   "id": "baa8a397c6ad",
-   "kategori": [
-    "Liga Indonesia",
-    "Liga Champions"
-   ]
-  },
-  {
-   "judul": "114 Laga Bersama Persib, Teja Paku Alam Lampaui Rekor Legenda Maung Bandung",
-   "link": "https://www.viva.co.id/bola/1953109-114-laga-bersama-persib-teja-paku-alam-lampaui-rekor-legenda-maung-bandung",
-   "sumber": "VIVA",
-   "waktu": "2026-12-25T14:50:49Z",
-   "ringkasan": "Kiper Persib, Teja Paku Alam resmi melampaui rekor I Made Wirawan di Persib Bandung dengan 114 penampilan. Kiper Maung Bandung itu kini cetak sejarah baru.",
-   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/05/31/6a1c2f5a6a26f-teja-paku-alam_gemini_665_374.jpg",
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/05/31/6a1c2f5a6a26f-teja-paku-alam_gemini_1265_711.jpg",
-   "penulis": "Abdul Aziz Masindo",
-   "id": "525d724e8593",
-   "kategori": [
-    "Liga Indonesia"
-   ]
-  },
-  {
-   "judul": "PSS Vs Persija: Super Elang Jawa Tak Silau meski Underdog",
-   "link": "https://sport.detik.com/sepakbola/liga-indonesia/d-8813873/pss-vs-persija-super-elang-jawa-tak-silau-meski-underdog",
-   "sumber": "detikSport",
-   "waktu": "2026-12-25T14:30:41Z",
-   "ringkasan": "PSS Sleman akan menjamu Persija Jakarta pada laga pamungkas Super League 2026/2027. Super Elang Jawa sadar timnya underdog, tapi tidak silau dengan tim tamu.",
-   "gambar": "https://akcdn.detik.net.id/community/media/visual/2022/01/17/logo-pss-sleman_169.jpeg?w=640&q=90",
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2022/01/17/logo-pss-sleman_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Putra Rusdi K",
-   "id": "57ddcec87ddb",
-   "kategori": [
-    "Liga Indonesia"
-   ]
-  },
-  {
-   "judul": "Raphinha Ungkap Pemain Barcelona Paling Mengejutkan Musim Ini",
-   "link": "https://sport.detik.com/sepakbola/liga-spanyol/d-8813755/raphinha-ungkap-pemain-barcelona-paling-mengejutkan-musim-ini",
-   "sumber": "detikSport",
-   "waktu": "2026-12-25T14:00:27Z",
-   "ringkasan": "Raphinha memuji perkembangan pesat salah satu pemain Barcelona di musim ini. Bukan Lamine Yamal, melainkan...",
-   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/fermin-lopez-raphinha-1798194765832_169.jpeg?w=640&q=90",
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/25/fermin-lopez-raphinha-1798194765832_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Adhi Prasetya",
-   "id": "029977564844",
-   "kategori": [
-    "Liga Spanyol"
-   ]
-  },
-  {
-   "judul": "Highlights Borneo Pesta 4 Gol Ke Gawang Arema, Banjir Gocekan dan Tembakan Jarak Jauh Indah",
-   "link": "https://enamplus.liputan6.com/bola/read/8360118/highlights-borneo-pesta-4-gol-ke-gawang-arema-banjir-gocekan-dan-tembakan-jarak-jauh-indah",
-   "sumber": "Liputan6",
-   "waktu": "2026-12-25T14:00:00Z",
-   "ringkasan": "Hasil sempurna diraih oleh Borneo FC Samarinda saat menjamu Arema FC dalam laga pekan ke-16 BRI Super League 2026/2027. Laga yang berlangsung di Stadion Segiri, Samarinda, Kalimantan Timur, Kamis (24/12) itu berakhir dengan 4-0 untuk tuan rumah. Kemenangan besar 4-0 yang diraih oleh Borneo FC Samarinda ini membuat Pesut Etam masuk kembali ke 10 besar. Tepatnya di peringkat kedelapan dengan 23…",
-   "gambar": "https://cdn1-production-images-kly.akamaized.net/xR6rhV90slo0FNxnIJhDS542QAE=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/thumbnails/9426544/original/011905600_1798191103-borneo-vs-arema-b328e3.jpg",
-   "gambar_besar": null,
-   "penulis": null,
-   "id": "06e6d823e591",
-   "kategori": [
-    "Liga Indonesia"
-   ]
-  },
-  {
-   "judul": "Jean-Philippe Mateta Tertarik Gabung MU, Crystal Palace Pasang Tembok!",
-   "link": "https://www.inews.id/sport/soccer/jean-philippe-mateta-tertarik-gabung-mu-crystal-palace-pasang-tembok",
-   "sumber": "iNews",
-   "waktu": "2026-12-25T14:00:00Z",
-   "ringkasan": "Manchester United dikabarkan telah berbicara dengan perwakilan Jean-Philippe Mateta",
-   "gambar": "https://img.inews.id/media/600/files/inews_new/2025/12/29/jean_philippe_mateta.jpg",
-   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2025/12/29/jean_philippe_mateta.jpg",
-   "penulis": "Reynaldi Hermawan",
-   "id": "7aaab2af0a9d",
-   "kategori": [
-    "Liga Inggris"
-   ]
-  },
-  {
-   "judul": "Vinicius Akan Jadi Perekrutan Box Office untuk Arsenal",
-   "link": "https://sport.detik.com/sepakbola/liga-inggris/d-8813689/vinicius-akan-jadi-perekrutan-box-office-untuk-arsenal",
-   "sumber": "detikSport",
-   "waktu": "2026-12-25T13:30:55Z",
-   "ringkasan": "Vinicius Junior dirumorkan kembali diincar Arsenal. Winger Real Madrid itu dinilai tak cuma bagus untuk The Gunners, namun juga Premier League.",
-   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/vinicius-junior-1797212574236_169.jpeg?w=640&q=90",
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/14/vinicius-junior-1797212574236_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Adhi Prasetya",
-   "id": "dfe89b1e3241",
-   "kategori": [
-    "Liga Inggris",
-    "Liga Spanyol"
-   ]
-  },
-  {
-   "judul": "Real Madrid Bidik Kiper yang Pernah Disia-siakan Klub Liga Inggris",
-   "link": "https://www.liputan6.com/bola/read/8359765/real-madrid-bidik-kiper-yang-pernah-disia-siakan-klub-liga-inggris",
-   "sumber": "Liputan6",
-   "waktu": "2026-12-25T13:29:00Z",
-   "ringkasan": "Real Madrid mulai mencari pengganti Thibaut Courtois.",
-   "gambar": "https://cdn0-production-images-kly.akamaized.net/41kuKb2o30um4yf6S0aankW2fgM=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/5429428/original/084429000_1764586226-Girona_vs_Real_Madrid-7.jpg",
-   "gambar_besar": "https://cdn0-production-images-kly.akamaized.net/4Iw2LFgU62UauCU3uQWReKJrhA4=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/5429428/original/084429000_1764586226-Girona_vs_Real_Madrid-7.jpg",
-   "penulis": null,
-   "id": "5d9abd3e2cce",
-   "kategori": [
-    "Liga Inggris",
-    "Liga Spanyol"
-   ]
-  },
-  {
-   "judul": "Emil Audero Bicara Masa Depan di Rayo Vallecano, Pilih Fokus Jalani Musim",
-   "link": "https://www.viva.co.id/bola/1953099-rumor-emil-audero-ke-persib-menguat-kiper-timnas-indonesia-beri-sinyal-soal-masa-depannya",
-   "sumber": "VIVA",
-   "waktu": "2026-12-25T13:23:58Z",
-   "ringkasan": "Rumor Emil Audero ke Persib Bandung mencuat. Kiper Timnas Indonesia itu buka suara soal masa depan di Rayo Vallecano dan catatan 39 penyelamatan di La Liga.",
-   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/09/01/6a96e87c2fc0a-kiper-timnas-indonesia-emil-audero_gemini_665_374.jpg",
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/09/01/6a96e87c2fc0a-kiper-timnas-indonesia-emil-audero_gemini_1265_711.jpg",
-   "penulis": "Abdul Aziz Masindo",
-   "id": "b50202f4cd94",
-   "kategori": [
-    "Timnas",
-    "Liga Indonesia",
-    "Liga Spanyol"
-   ]
-  },
-  {
-   "judul": "Harvey Elliott Minta Keluar Valencia, tapi Tak Lagi Diinginkan Liverpool",
-   "link": "https://sport.detik.com/sepakbola/liga-inggris/d-8813685/harvey-elliott-minta-keluar-valencia-tapi-tak-lagi-diinginkan-liverpool",
-   "sumber": "detikSport",
-   "waktu": "2026-12-25T13:00:17Z",
-   "ringkasan": "Harvey Elliott meminta masa peminjamannya di Valencia diputus lebih cepat. Namun Liverpool juga tak memerlukan jasa gelandang 23 tahun tersebut.",
-   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/harvey-elliott-1798183314709_169.jpeg?w=640&q=90",
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/25/harvey-elliott-1798183314709_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Adhi Prasetya",
-   "id": "0cfaba94bd62",
-   "kategori": [
-    "Liga Inggris",
-    "Liga Spanyol"
-   ]
-  },
-  {
-   "judul": "Persijap Jepara Tunjuk Andres Garcia, Misi Berat Putus 8 Kekalahan Beruntun",
-   "link": "https://www.inews.id/sport/soccer/persijap-jepara-tunjuk-andres-garcia-misi-berat-putus-8-kekalahan-beruntun",
-   "sumber": "iNews",
-   "waktu": "2026-12-25T13:00:00Z",
-   "ringkasan": "Persijap Jepara resmi menunjuk Andres Garcia",
-   "gambar": "https://img.inews.id/media/600/files/inews_new/2026/12/25/andres_garcia.jpg",
-   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/12/25/andres_garcia.jpg",
-   "penulis": "Reynaldi Hermawan",
-   "id": "98f4856b13a2",
-   "kategori": []
-  },
-  {
-   "judul": "Rizky Ridho Ungkap Penyebab Gagal Abroad Padahal Sudah Ditawar Klub Luar Negeri",
-   "link": "https://www.viva.co.id/bola/1953094-rizky-ridho-ungkap-penyebab-gagal-abroad-padahal-sudah-ditawar-klub-luar-negeri",
-   "sumber": "VIVA",
-   "waktu": "2026-12-25T12:46:33Z",
-   "ringkasan": "Rizky Ridho mengungkap alasan gagal abroad meski sempat ditawar Port FC. Perubahan regulasi Liga Thailand dan pertimbangan Persija menghambat transfernya.",
-   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/27/6b096a8bb0b88-kapten-timnas-persija_gemini_665_374.jpg",
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/27/6b096a8bb0b88-kapten-timnas-persija_gemini_1265_711.jpg",
-   "penulis": "Surya Aditiya",
-   "id": "d6e31089baf9",
-   "kategori": [
-    "Liga Indonesia"
-   ]
-  },
-  {
-   "judul": "Kane Berkembang Luar dan Dalam di Bayern",
-   "link": "https://sport.detik.com/sepakbola/liga-jerman/d-8813650/kane-berkembang-luar-dan-dalam-di-bayern",
-   "sumber": "detikSport",
-   "waktu": "2026-12-25T12:40:50Z",
-   "ringkasan": "Harry Kane mengungkap berkembang sangat pesat di dalam dan luar lapangan sejak bergabung dengan Bayern Munich. Ia tak pernah menyesal merapat ke Die Roten.",
-   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/11/03/harry-kane-1793639850064_169.jpeg?w=640&q=90",
-   "gambar_besar": null,
-   "penulis": null,
-   "id": "5b3254f8435f",
-   "kategori": [
-    "Liga Jerman"
-   ]
-  },
-  {
-   "judul": "MU, Liverpool hingga Arsenal Bergerak, Ini Daftar Rumor Transfer Panas Eropa Januari 2027",
-   "link": "https://www.viva.co.id/bola/1953089-mu-liverpool-hingga-arsenal-bergerak-ini-daftar-rumor-transfer-panas-eropa-januari-2027",
-   "sumber": "VIVA",
-   "waktu": "2026-12-25T12:26:52Z",
-   "ringkasan": "Rumor transfer Januari 2027 mengaitkan Manchester United dengan Darwin Nunez dan Folarin Balogun, sementara Liverpool membidik Ismaelo Ganiou dan Lamine Camara.",
-   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/05/6aec0c32bb531-bintang-real-madrid-vinicius-junior-tengah-dibayangi-bek-aek-athens-lazaros-rota-kiri_gemini_665_374.jpg",
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/05/6aec0c32bb531-bintang-real-madrid-vinicius-junior-tengah-dibayangi-bek-aek-athens-lazaros-rota-kiri_gemini_1265_711.jpg",
-   "penulis": "Surya Aditiya",
-   "id": "a15815d6f648",
-   "kategori": [
-    "Liga Inggris"
-   ]
-  },
-  {
-   "judul": "Rizky Ridho Bocorkan Kisah PDKT dengan Klub Thailand",
-   "link": "https://www.inews.id/sport/soccer/rizky-ridho-bocorkan-kisah-pdkt-dengan-klub-thailand",
-   "sumber": "iNews",
-   "waktu": "2026-12-25T12:24:00Z",
-   "ringkasan": "Rizky Ridho mengungkap pernah mendapat tawaran dari Port FC,",
-   "gambar": "https://img.inews.id/media/600/files/inews_new/2026/10/27/bek_persija_jakarta_rizky_ridho.jpg",
-   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/10/27/bek_persija_jakarta_rizky_ridho.jpg",
-   "penulis": "Reynaldi Hermawan",
-   "id": "5d982e8c581a",
-   "kategori": []
-  },
-  {
-   "judul": "Persijap Masih Tanpa Kemenangan, Kini di Ambang Rekor Buruk!",
-   "link": "https://sport.detik.com/sepakbola/liga-indonesia/d-8813618/persijap-masih-tanpa-kemenangan-kini-di-ambang-rekor-buruk",
-   "sumber": "detikSport",
-   "waktu": "2026-12-25T12:20:27Z",
-   "ringkasan": "Persijap Jepara sudah 16 laga tanpa kemenangan di Super League 2026/2027. Lawan PSM menjadi kesempatan terakhir menghindari rekor buruk.",
-   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/pemain-persijap-jepara-1797214250943_169.jpeg?w=640&q=90",
-   "gambar_besar": null,
-   "penulis": null,
-   "id": "64c1ffc98734",
-   "kategori": [
-    "Liga Indonesia"
-   ]
-  },
-  {
-   "judul": "Peta Persaingan Grup F Piala Asia 2027, Jepang dan Qatar Jadi Ancaman Terbesar Timnas Indonesia",
-   "link": "https://www.viva.co.id/bola/1953068-peta-persaingan-grup-f-piala-asia-2027-jepang-dan-qatar-jadi-ancaman-terbesar-timnas-indonesia",
-   "sumber": "VIVA",
-   "waktu": "2026-12-25T12:10:00Z",
-   "ringkasan": "Peta persaingan Grup F Piala Asia 2027, Timnas Jepang dan Timnas Qatar jadi ancaman terbesar Timnas Indonesia. Simak peluang skuad Garuda lolos ke babak 16 besar.",
-   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/10/16/6ad1f6298d9e0-piala-asia-2027_gemini_665_374.jpg",
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/10/16/6ad1f6298d9e0-piala-asia-2027_gemini_1265_711.jpg",
-   "penulis": "Abdul Aziz Masindo",
-   "id": "28143d30752b",
-   "kategori": [
-    "Timnas"
-   ]
-  },
-  {
-   "judul": "43 Gol dalam Setahun, Raphinha Jadi Mesin Gol Barcelona",
-   "link": "https://sports.sindonews.com/read/1787277/11/43-gol-dalam-setahun-raphinha-jadi-mesin-gol-barcelona-1798193540",
-   "sumber": "SINDOnews",
-   "waktu": "2026-12-25T12:09:09Z",
-   "ringkasan": "Di tengah gemerlap bintang sepak bola dunia, nama Raphinha kini semakin bersinar. Penyerang asal Brasil itu sedang menikmati periode terbaik sepanjang kariernya bersama Barcelona.",
-   "gambar": "https://pict.sindonews.com/dyn/850/pena/news/2026/12/25/11/1787277/43-gol-dalam-setahun-raphinha-jadi-mesin-gol-barcelona-gvl.jpg",
-   "gambar_besar": "https://pict.sindonews.com/dyn/850/pena/news/2026/12/25/11/1787277/43-gol-dalam-setahun-raphinha-jadi-mesin-gol-barcelona-gvl.jpg",
-   "penulis": null,
-   "id": "dfcfd782103e",
-   "kategori": [
-    "Liga Spanyol"
-   ]
-  },
-  {
-   "judul": "Pesan Bos FIGC ke Mancini: Bawa Italia Juara Eropa Lagi",
-   "link": "https://sport.detik.com/sepakbola/liga-italia/d-8813444/pesan-bos-figc-ke-mancini-bawa-italia-juara-eropa-lagi",
-   "sumber": "detikSport",
-   "waktu": "2026-12-25T12:00:50Z",
-   "ringkasan": "Presiden FIGC Adriano Galliani meminta pelatih Roberto Mancini untuk kembali membawa Italia menjadi juara Piala Eropa 2028.",
-   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/adriano-galliani-1798183314576_169.jpeg?w=640&q=90",
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/12/25/adriano-galliani-1798183314576_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Adhi Prasetya",
-   "id": "a1ff2fb64ff7",
-   "kategori": []
-  },
-  {
-   "judul": "Tradisi Natal Manchester United Tunjukkan Sisi Lembut Sir Alex Ferguson",
-   "link": "https://www.liputan6.com/bola/read/8360116/tradisi-natal-manchester-united-tunjukkan-sisi-lembut-sir-alex-ferguson",
-   "sumber": "Liputan6",
-   "waktu": "2026-12-25T12:00:20Z",
-   "ringkasan": "Selama 26 tahun menangani Manchester United, Sir Alex Ferguson memiliki tradisi unik pada Natal.",
-   "gambar": "https://cdn1-production-images-kly.akamaized.net/vdf6y4-a0eGyrvPGg3HYDXnQcqk=/673x379/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/5318983/original/026750400_1755501155-sir_alex.jpg",
-   "gambar_besar": "https://cdn1-production-images-kly.akamaized.net/XjQ4q2V_DWd_KUmFOkGJZuJF92E=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/5318983/original/026750400_1755501155-sir_alex.jpg",
-   "penulis": null,
-   "id": "cb80ef99cb08",
-   "kategori": [
-    "Liga Inggris"
-   ]
-  },
-  {
-   "judul": "Diambang Degradasi, Scholes Sarankan Manchester United Rekrut Robert Lewandowski",
-   "link": "https://www.viva.co.id/bola/1953084-diambang-degradasi-scholes-sarankan-manchester-united-rekrut-robert-lewandowski",
-   "sumber": "VIVA",
-   "waktu": "2026-12-25T11:54:44Z",
-   "ringkasan": "Paul Scholes menyarankan Manchester United meminjam Robert Lewandowski pada Januari 2027 untuk memperkuat lini depan di tengah ancaman degradasi Liga Inggris.",
-   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/04/12/69db284cc8826-marcus-rashford-dan-robert-lewandowski_gemini_665_374.jpg",
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/04/12/69db284cc8826-marcus-rashford-dan-robert-lewandowski_gemini_1265_711.jpg",
-   "penulis": "Surya Aditiya",
-   "id": "acbd4ea883ab",
-   "kategori": [
-    "Liga Inggris"
-   ]
-  },
-  {
-   "judul": "Justin Hubner Masuk Nominasi Bek Terbaik Eredivisie, Saingi Benteng Ajax dan PSV",
-   "link": "https://www.inews.id/sport/soccer/justin-hubner-masuk-nominasi-bek-terbaik-eredivisie-saingi-benteng-ajax-dan-psv",
-   "sumber": "iNews",
-   "waktu": "2026-12-25T11:47:00Z",
-   "ringkasan": "Justin Hubner masuk nominasi bek tengah sisi kiri terbaik paruh musim Eredivisie 2026-2027",
-   "gambar": "https://img.inews.id/media/600/files/inews_new/2026/01/12/justin_hubner.jpg",
-   "gambar_besar": "https://img.inews.id/media/1200/files/inews_new/2026/01/12/justin_hubner.jpg",
-   "penulis": "Reynaldi Hermawan",
-   "id": "f5e68d4780df",
-   "kategori": []
-  },
-  {
-   "judul": "Kabar Baik buat Tottenham Hotspur! Xavi Simons Latihan Lagi usai 243 Hari",
-   "link": "https://sport.detik.com/juara-bola-dunia-2026/liga-inggris/d-8813430/kabar-baik-buat-tottenham-hotspur-xavi-simons-latihan-lagi-usai-243-hari",
-   "sumber": "detikSport",
-   "waktu": "2026-12-25T11:30:33Z",
-   "ringkasan": "Xavi Simons kembali berlatih dengan bola setelah 243 hari absen akibat cedera ACL. Tottenham masih menunggu pemulihan sang gelandang.",
-   "gambar": "https://akcdn.detik.net.id/community/media/visual/2026/04/27/xavi-simons-1777289227046_169.jpeg?w=640&q=90",
-   "gambar_besar": "https://awsimages.detik.net.id/api/wm/2026/04/27/xavi-simons-1777289227046_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-   "penulis": "Kris FW",
-   "id": "77872c83ef8d",
-   "kategori": [
-    "Liga Inggris"
-   ]
-  },
-  {
-   "judul": "Raphinha Bidik Rekor 50 Gol Messi, Barcelona Punya Misi Besar di Liga Champions",
-   "link": "https://www.viva.co.id/bola/1953062-raphinha-bidik-rekor-50-gol-messi-barcelona-punya-misi-besar-di-liga-champions",
-   "sumber": "VIVA",
-   "waktu": "2026-12-25T11:20:00Z",
-   "ringkasan": "Raphinha membidik rekor 50 gol Lionel Messi di LaLiga 2026/2027 sekaligus berambisi membawa Barcelona mengakhiri penantian gelar Liga Champions sejak 2015.",
-   "gambar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/09/10/6aa219f5ecb1f-penyerang-barcelona-asal-brasil-bernomor-punggung-11-raphinha_gemini_665_374.jpg",
-   "gambar_besar": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/09/10/6aa219f5ecb1f-penyerang-barcelona-asal-brasil-bernomor-punggung-11-raphinha_gemini_1265_711.jpg",
-   "penulis": "Abdul Aziz Masindo",
-   "id": "4bc7f83da7e9",
-   "kategori": [
-    "Liga Spanyol",
-    "Liga Champions"
-   ]
   }
  ]
 }
