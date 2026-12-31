@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-31T14:26:50Z",
+ "diperbarui": "2026-12-31T21:43:31Z",
  "kompetisi": [
   {
    "slug": "liga-indonesia",
@@ -2912,6 +2912,39 @@
      "status": "jadwal",
      "kandang": "fd-64",
      "tamu": "fd-62",
+     "skor": null,
+     "stadion": "",
+     "pekan": 23
+    },
+    {
+     "id": "fd-560764",
+     "waktu": "2027-01-30T15:00:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-67",
+     "tamu": "fd-397",
+     "skor": null,
+     "stadion": "",
+     "pekan": 23
+    },
+    {
+     "id": "fd-560771",
+     "waktu": "2027-01-30T15:00:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-58",
+     "tamu": "fd-349",
+     "skor": null,
+     "stadion": "",
+     "pekan": 23
+    },
+    {
+     "id": "fd-560768",
+     "waktu": "2027-01-30T17:30:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-61",
+     "tamu": "fd-351",
      "skor": null,
      "stadion": "",
      "pekan": 23
@@ -7226,6 +7259,61 @@
      "status": "jadwal",
      "kandang": "fd-16",
      "tamu": "fd-19",
+     "skor": null,
+     "stadion": "",
+     "pekan": 19
+    },
+    {
+     "id": "fd-565938",
+     "waktu": "2027-01-30T14:30:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-719",
+     "tamu": "fd-18",
+     "skor": null,
+     "stadion": "",
+     "pekan": 19
+    },
+    {
+     "id": "fd-565940",
+     "waktu": "2027-01-30T14:30:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-15",
+     "tamu": "fd-7",
+     "skor": null,
+     "stadion": "",
+     "pekan": 19
+    },
+    {
+     "id": "fd-565941",
+     "waktu": "2027-01-30T14:30:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-721",
+     "tamu": "fd-12",
+     "skor": null,
+     "stadion": "",
+     "pekan": 19
+    },
+    {
+     "id": "fd-565944",
+     "waktu": "2027-01-30T14:30:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-17",
+     "tamu": "fd-29",
+     "skor": null,
+     "stadion": "",
+     "pekan": 19
+    },
+    {
+     "id": "fd-565946",
+     "waktu": "2027-01-30T17:30:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-5",
+     "tamu": "fd-6",
      "skor": null,
      "stadion": "",
      "pekan": 19
