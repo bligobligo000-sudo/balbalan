@@ -1,5 +1,5 @@
 {
- "diperbarui": "2027-01-01T17:28:51Z",
+ "diperbarui": "2027-01-01T23:32:12Z",
  "kompetisi": [
   {
    "slug": "liga-indonesia",
@@ -1137,6 +1137,20 @@
     },
     {
      "posisi": 4,
+     "tim": "fd-341",
+     "main": 19,
+     "menang": 9,
+     "seri": 6,
+     "kalah": 4,
+     "gm": 30,
+     "gk": 15,
+     "sg": 15,
+     "poin": 33,
+     "form": [],
+     "grup": null
+    },
+    {
+     "posisi": 5,
      "tim": "fd-64",
      "main": 18,
      "menang": 9,
@@ -1146,20 +1160,6 @@
      "gk": 19,
      "sg": 10,
      "poin": 33,
-     "form": [],
-     "grup": null
-    },
-    {
-     "posisi": 5,
-     "tim": "fd-341",
-     "main": 18,
-     "menang": 8,
-     "seri": 6,
-     "kalah": 4,
-     "gm": 27,
-     "gk": 14,
-     "sg": 13,
-     "poin": 30,
      "form": [],
      "grup": null
     },
@@ -1278,13 +1278,13 @@
     {
      "posisi": 14,
      "tim": "fd-62",
-     "main": 18,
+     "main": 19,
      "menang": 4,
      "seri": 7,
-     "kalah": 7,
-     "gm": 18,
-     "gk": 25,
-     "sg": -7,
+     "kalah": 8,
+     "gm": 19,
+     "gk": 28,
+     "sg": -9,
      "poin": 19,
      "form": [],
      "grup": null
@@ -7641,6 +7641,17 @@
      "status": "jadwal",
      "kandang": "fd-4",
      "tamu": "fd-2",
+     "skor": null,
+     "stadion": "",
+     "pekan": 19
+    },
+    {
+     "id": "fd-565942",
+     "waktu": "2027-01-31T18:30:00Z",
+     "jam_pasti": true,
+     "status": "jadwal",
+     "kandang": "fd-1",
+     "tamu": "fd-10",
      "skor": null,
      "stadion": "",
      "pekan": 19
