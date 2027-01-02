@@ -1,5 +1,5 @@
 {
- "diperbarui": "2027-01-01T23:32:12Z",
+ "diperbarui": "2027-01-02T06:06:50Z",
  "kompetisi": [
   {
    "slug": "liga-indonesia",
@@ -2499,10 +2499,13 @@
      "id": "fd-560724",
      "waktu": "2027-01-01T20:00:00Z",
      "jam_pasti": true,
-     "status": "jadwal",
+     "status": "selesai",
      "kandang": "fd-341",
      "tamu": "fd-62",
-     "skor": null,
+     "skor": [
+      3,
+      1
+     ],
      "stadion": "",
      "pekan": 19
     },
